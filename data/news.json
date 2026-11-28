@@ -1,10 +1,130 @@
 {
-  "lastUpdated": "2026-11-28T14:37:21.734Z",
+  "lastUpdated": "2026-11-28T23:00:28.696Z",
   "items": [
+    {
+      "id": "cr-cmVtaWVyZQ",
+      "title": "WIT Studio's Original Anime LONA Premieres in April 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/11/28/lona-wit-studio-original-anime-april-2027-premiere",
+      "description": "Seven new cast members were also announced",
+      "pubDate": "2026-11-28T17:34:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1801x1013/0b6725ec62/lona.png"
+    },
+    {
+      "id": "ann-Ly4yNDM5MjA",
+      "title": "Fuyu Yukimiya Launches Girl Meets Cakeboy Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-11-28/fuyu-yukimiya-launches-girl-meets-cakeboy-manga/.243920",
+      "description": "Series from Sakura's Dedication manga creator debuts on December 24",
+      "pubDate": "2026-11-28T17:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gXR/cms/news.10/243920/girl-meets-cakeboy.jpg"
+    },
+    {
+      "id": "ann-LjI0MzcwNw",
+      "title": "Samurai Ballerina -L'étoile de Paris en fleur- Anime Movie Review",
+      "link": "https://www.animenewsnetwork.com/review/samurai-ballerina-letoile-de-paris-en-fleur/anime-movie/.243707",
+      "description": "It’s essentially “cultural cross-pollination – the anime,” which doesn’t sound initially exciting, but it’s very entertaining!",
+      "pubDate": "2026-11-28T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gRB/cms/review.2/243707/samurai-ballerina-promo.jpg"
+    },
+    {
+      "id": "cr-ZXItdmlzdWFs",
+      "title": "Mobile Suit Gundam SEED FREEDOM ZERO Anime Film Releases Main Trailer, Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/11/28/mobile-suit-gundam-seed-freedom-zero-anime-film-main-trailer-visual",
+      "description": "The latest Gundam Seed movie opens in Japan on January 15, 2027",
+      "pubDate": "2026-11-28T16:42:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1200x675/aedd5f9762/mobile-suit-gundam-seed-freedom-zero.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQwODM",
+      "title": "Sty's The Sorcery Emperor's Aide Breaks the Second Catastrophe Novels Get Manga Adaptation",
+      "link": "https://www.animenewsnetwork.com/news/2026-11-28/sty-the-sorcery-emperor-aide-breaks-the-second-catastrophe-novels-get-manga-adaptation/.244083",
+      "description": "Raku Okuda launched manga adaptation on Thursday",
+      "pubDate": "2026-11-28T16:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Novels",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPF/cms/news.10/244083/emperor.jpg"
+    },
+    {
+      "id": "cr-LXRyYWlsZXI",
+      "title": "The Eminence in Shadow: Phantom Echoes Game Release Date Announced",
+      "link": "https://crunchyroll.com/news/latest/2026/11/28/the-eminence-in-shadow-phantom-echoes-game-release-date-trailer",
+      "description": "New trailer showcased ahead of May 13, 2027 launch",
+      "pubDate": "2026-11-28T16:04:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x539/57612f1cea/eminence-in-shadow-game-pv.jpg"
+    },
+    {
+      "id": "cr-LWFzLWEtY2F0",
+      "title": "A Deep Dive into Godzilla’s History as a Cat",
+      "link": "https://crunchyroll.com/news/features/2026/11/28/a-deep-dive-into-godzilla-s-history-as-a-cat",
+      "description": "Godzilla is known to respond to a rousing chorus of “pspspspsps”",
+      "pubDate": "2026-11-28T16:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Features",
+      "image": "https://a.storyblok.com/f/178900/960x542/7176fa4b64/godzilla.png"
+    },
+    {
+      "id": "cr-YXMtem9ta28",
+      "title": "#I'm Looking For a Zombie Anime Casts Natsune Inui as Zomko",
+      "link": "https://crunchyroll.com/news/latest/2026/11/28/im-looking-for-a-zombie-anime-casts-natsune-inui-as-zomko",
+      "description": "New character joins official artwork and opening / ending animation sequences",
+      "pubDate": "2026-11-28T15:34:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/f79936b4da/im_looking_for_a_zombie_zomko_header.jpg"
+    },
+    {
+      "id": "cr-by12aXN1YWw",
+      "title": "Black Clover Season 2 Anime Visual Has Yuno Ready to Finish the Fight",
+      "link": "https://crunchyroll.com/news/latest/2026/11/28/black-clover-season-2-anime-yuno-visual",
+      "description": "Yuno shows his fighting spirit as he takes on Zenon",
+      "pubDate": "2026-11-28T15:17:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/0b602c212e/yuno-black-clovers2.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Free Fire Daybreak' Unveils Main Cast, Third Promo",
+      "link": "https://myanimelist.net/news/74992690?_location=rss",
+      "description": "The Free Fire World Series Global Finals 2026 event revealed the main cast and a third promotional video for the television anime Free Fire Daybreak on Saturday. The anime series will premiere in April 2027. Voice actors Kana Ichinose (Sousou no Frieren) and Seiichirou Yamashita (Kage no Jitsuryokusha ni Naritakute!) are starring as Kelly and Hayato, respectively. Ken Takahashi is directing the anime at Studio CANDY BOX, with Hotaru Asafuji (Azur Lane: Bisoku Zenshin! Ni!!) handling the series...",
+      "pubDate": "2026-11-28T15:11:00.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1795878610-296fb40614df20ebb9bc09c18c798d08.jpeg"
+    },
+    {
+      "id": "ann-Ly4yNDQyNjk",
+      "title": "Natsune Inui Joins Cast of #I'm Looking For a Zombie Anime",
+      "link": "https://www.animenewsnetwork.com/news/2026-11-28/natsune-inui-joins-cast-of-im-looking-for-a-zombie-anime/.244269",
+      "description": "Inui joins cast as non-aggressive zombie Zomko",
+      "pubDate": "2026-11-28T15:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK6/cms/news.10/244269/zomko-charactervisual.jpg"
+    },
+    {
+      "id": "cr-dHJhaWxlcg",
+      "title": "The Eminence in Shadow: Lost Echoes Anime Film Confirms May 2027 Premiere and Cast Addition in New Visual and Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/11/28/the-eminence-in-shadow-lost-echoes-anime-film-may-2027-cast-addition-visual-trailer",
+      "description": "Streaming plans also announced for the feature",
+      "pubDate": "2026-11-28T14:56:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/b1cb19613c/the-eminence-in-shadow-lost-echoes-hero.png"
+    },
     {
       "id": "ann-LjI0NDI1OA",
       "title": "Texas' Anime Frontier to Screen World Premiere of Maiden Blood Anime",
-      "link": "https://www.animenewsnetwork.com/news/2026-11-27/texas-anime-frontier-to-screen-world-premiere-of-maiden-blood-anime/.244258",
+      "link": "https://www.animenewsnetwork.com/news/2026-11-28/texas-anime-frontier-to-screen-world-premiere-of-maiden-blood-anime/.244258",
       "description": "Director Seiji Kishi, producer Toshiya Kitabayashi attend screening as guests on December 5 in Fort Worth, Texas",
       "pubDate": "2026-11-28T14:30:00.000Z",
       "source": "Anime News Network",
@@ -459,7 +579,7 @@
       "pubDate": "2026-11-27T06:19:02.000Z",
       "source": "Anime News Network",
       "category": "Live-Action",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL9/cms/news.10/244238/solitary-gourmet-10.jfif.jpeg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQyMzk",
@@ -469,7 +589,7 @@
       "pubDate": "2026-11-27T05:58:51.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHT/cms/news.10/244239/hinagiku01.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -480,126 +600,6 @@
       "source": "MyAnimeList",
       "category": "News",
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1795758777-a1440c631cc52bae3a507afa180e3d90.jpeg"
-    },
-    {
-      "id": "cr-Zm9vdGFnZQ",
-      "title": "Daisy’s Life Anime Film Unveils 2027 Release, Scene Stills, and First Footage",
-      "link": "https://crunchyroll.com/news/latest/2026/11/27/daisys-life-anime-film-2027-release-scene-stills-first-footage",
-      "description": "Masaaki Yuasa is working on the Japanese-French co-production film",
-      "pubDate": "2026-11-27T05:05:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/059a08944c/daisy-s-life-header.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Hinagiku no Jinsei' Announces Additional Staff, 2027 Delay",
-      "link": "https://myanimelist.net/news/74986874?_location=rss",
-      "description": "Animation studio ame pippin revealed additional staff members and still images (pictured) for the anime movie adaptation of Banana Yoshimoto's Hinagiku no Jinsei (Daisy's Life) novel on Friday. The anime, previously scheduled for 2026, is now planned for a 2027 opening. Staff Character Design: Izumi Murakami (All You Need Is Kill) Art Director: Tomotaka Kubo (Promare) Visual Development: Batiste Perron (Yoru wa Mijikashi Arukeyo Otome director of photography) In-Between Animation Dire...",
-      "pubDate": "2026-11-27T04:40:50.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1795754400-c74fee1c85f1320cb56fd6cef67a2118.jpeg"
-    },
-    {
-      "id": "cr-ZXktdmlzdWFs",
-      "title": "Mobile Suit Gundam ZZ Anime Unveils 40th Anniversary Key Visual",
-      "link": "https://crunchyroll.com/news/latest/2026/11/27/mobile-suit-gundam-zz-anime-40th-anniversary-key-visual",
-      "description": "The 3rd Gundam TV series is available on Crunchyroll",
-      "pubDate": "2026-11-27T04:30:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/f678174049/gundam-zz-40th-anniversary-header.jpg"
-    },
-    {
-      "id": "ann-ZS8uMjQ0MjM2",
-      "title": "Live-Action This World is Worth Fighting For Series Casts Ikoi Hayase",
-      "link": "https://www.animenewsnetwork.com/news/2026-11-26/live-action-this-world-is-worth-fighting-for-series-casts-ikoi-hayase/.244236",
-      "description": "Hayase plays Ikoi Hayase, a teenager left running a liquor store after family tragedy",
-      "pubDate": "2026-11-27T02:25:39.000Z",
-      "source": "Anime News Network",
-      "category": "Live-Action",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF3/cms/news.10/244236/ikoi-hayase.jpg"
-    },
-    {
-      "id": "ann-dC8uMjQ0MjM3",
-      "title": "The Fall 2026 Anime Preview Guide - Fool Night",
-      "link": "https://www.animenewsnetwork.com/preview-guide/2026/fall/fool-night/.244237",
-      "description": "Just when you thought The Fall 2026 Anime Preview Guide was done for good, we're back for one last ride with Fool Night!",
-      "pubDate": "2026-11-27T02:10:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH9/cms/preview-guide/244237/foolnight-ep1-re3.jpg"
-    },
-    {
-      "id": "ann-MS8uMjQ0MTEw",
-      "title": "No Longer Heroine's Momoko Kōda Launches New Manga on December 21",
-      "link": "https://www.animenewsnetwork.com/news/2026-11-26/no-longer-heroine-momoko-koda-launches-new-manga-on-december-21/.244110",
-      "description": "Kono Oto, Myaku Ari desu ka? romantic comedy follows novel-writing girl, playboy doctor",
-      "pubDate": "2026-11-27T02:01:11.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "cr-ZGVvLWFkbw",
-      "title": "Ado Shares Devils’ Crest Anime Opening Song Music Video",
-      "link": "https://crunchyroll.com/news/latest/2026/11/27/devils-crest-anime-opening-song-music-video-ado",
-      "description": "The song debuted at number 8 on the weekly chart",
-      "pubDate": "2026-11-27T01:39:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/466c7bc2ac/ado-shinka-mv.png"
-    },
-    {
-      "id": "ann-LjI0NDExMw",
-      "title": "Isekai Affair Writer Masakazu Ooi Launches New Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-11-26/isekai-affair-writer-masakazu-ooi-launches-new-manga/.244113",
-      "description": "Ooi launched Ma Mama Musō~Maō no Mama ni Amae Makuttara Saikyō ni! Saijaku Skill \"Amaenbō\" de Musōshite Akugyaku Yūsha ni Fukushūshimasu on November 20",
-      "pubDate": "2026-11-27T01:38:19.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDIzNQ",
-      "title": "'Ask and You Will Receive' Boys-Love Manga Gets Live-Action Series",
-      "link": "https://www.animenewsnetwork.com/news/2026-11-26/ask-and-you-will-receive-boys-love-manga-gets-live-action-series/.244235",
-      "description": "Rei Sawamura, Ryūdai Onikura star in January 2027 series",
-      "pubDate": "2026-11-27T01:09:15.000Z",
-      "source": "Anime News Network",
-      "category": "Live-Action",
-      "image": null
-    },
-    {
-      "id": "cr-Zy1kYW5jZQ",
-      "title": "Are You a Landmine, Chihara-san? Anime Music Project Releases 5th Music Video \"Darling Dance\"",
-      "link": "https://crunchyroll.com/news/latest/2026/11/27/are-you-a-landmine-chihara-san-anime-music-project-5th-music-video-darling-dance",
-      "description": "The TV anime is set to premiere on January 7, 2027",
-      "pubDate": "2026-11-27T00:55:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/297b464802/mai-chihara-darling-dance-mv.jpg"
-    },
-    {
-      "id": "cr-LW1lbWJlcnM",
-      "title": "Darwin's Game Live-Action Film Unveils Main Trailer, Visual, New Cast Members",
-      "link": "https://crunchyroll.com/news/latest/2026/11/27/darwins-game-live-action-film-main-trailer-visual-new-cast-members",
-      "description": "The adaptation hits Japanese theaters on March 12, 2027",
-      "pubDate": "2026-11-27T00:22:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/8749d35163/darwins-game-live-action-header.jpg"
-    },
-    {
-      "id": "cr-dC1tZW1iZXJz",
-      "title": "Fool Night Anime Announces Three New Cast Members",
-      "link": "https://crunchyroll.com/news/latest/2026/11/26/fool-night-anime-announces-three-new-cast-members",
-      "description": "Nobuo Tobita, Akiko Yajima and Yumiko Kobayashi join the cast",
-      "pubDate": "2026-11-26T23:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/885b0a8543/fool-night-pv3.jpeg"
     }
   ]
 }
