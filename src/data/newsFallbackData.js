@@ -1,7 +1,37 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-11-28T23:00:28.696Z",
+  "lastUpdated": "2026-11-29T04:06:43.069Z",
   "items": [
+    {
+      "id": "ann-Ly4yNDQyNjA",
+      "title": "Pokémon Wind/Wave Starter Plushes Land Next Saturday",
+      "link": "https://www.animenewsnetwork.com/interest/2026-11-28/pokemon-wind-wave-starter-plushes-land-next-saturday/.244260",
+      "description": "Which will be your starter for the next generation?",
+      "pubDate": "2026-11-29T04:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Merch",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHJ/cms/interest.3/244260/pokemon-wind-waves-starter-plushes.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQyODM",
+      "title": "Free Fire: Daybreak TV Anime Confirms April 2027 Debut in 2nd Trailer",
+      "link": "https://www.animenewsnetwork.com/news/2026-11-28/free-fire-daybreak-tv-anime-confirms-april-2027-debut-in-2nd-trailer/.244283",
+      "description": "Ken Takahashi directs anime at Candy Box based on battle royale shooting game",
+      "pubDate": "2026-11-29T02:56:33.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ9/youtube/y1rbze4vCI0.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQyNzQ",
+      "title": "The Eminence in Shadow: Phantom Echoes Game to Launch on May 13",
+      "link": "https://www.animenewsnetwork.com/news/2026-11-28/the-eminence-in-shadow-phantom-echoes-game-to-launch-on-may-13/.244274",
+      "description": "Game to run on PS5, Switch 2, PC",
+      "pubDate": "2026-11-29T00:45:45.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGD/youtube/dKYMMUQgzjU.jpg"
+    },
     {
       "id": "cr-cmVtaWVyZQ",
       "title": "WIT Studio's Original Anime LONA Premieres in April 2027",
@@ -530,7 +560,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-11-27T10:14:01.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gWG/cms/news.10/244248/kazetsugu-kvpos-day-rgb.jpg"
+      "image": null
     },
     {
       "id": "cr-bWUtc29uZw",
@@ -560,7 +590,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-11-27T09:13:17.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ9/cms/news.10/244247/koma-01.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQyNDE",
@@ -570,37 +600,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-11-27T09:10:25.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHA/cms/news.10/244241/monogatari-kv.png.jpg"
-    },
-    {
-      "id": "ann-bC8uMjQ0MjM4",
-      "title": "Solitary Gourmet Live-Action Series Gets 10th Straight New Year's Eve Special",
-      "link": "https://www.animenewsnetwork.com/news/2026-11-27/solitary-gourmet-live-action-series-gets-10th-straight-new-year-eve-special/.244238",
-      "description": "New special will be set in Thailand",
-      "pubDate": "2026-11-27T06:19:02.000Z",
-      "source": "Anime News Network",
-      "category": "Live-Action",
       "image": null
-    },
-    {
-      "id": "ann-Ly4yNDQyMzk",
-      "title": "Masaaki Yuasa's Daisy's Life Anime Film Reveals Clip, 2027 Delay",
-      "link": "https://www.animenewsnetwork.com/news/2026-11-27/masaaki-yuasa-daisy-life-anime-film-reveals-clip-2027-delay/.244239",
-      "description": "2 new screenshots, more staff also unveiled for film",
-      "pubDate": "2026-11-27T05:58:51.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Additional Cast for 'Shuiro no Kamen' Announced",
-      "link": "https://myanimelist.net/news/74987017?_location=rss",
-      "description": "The official website for the television anime adaptation of Dr.Poro and Nabana Naba's Shuiro no Kamen (The Vermilion Mask) manga announced five additional cast members on Friday. The anime series began airing on October 10 at 5:30 p.m. on Yomiuri TV and Nippon TV, with the second part will air in April 2027. Cast Kaku: Kazuyuki Okitsu (The Fable) Suzume: Yuu Hayashi (Tokyo Revengers) Biran: Katsuyuki Konishi (Kimetsu no Yaiba) Liberal: Yukana (Code Geass: Hangyaku no Lelouch) Zeguma: Tomok...",
-      "pubDate": "2026-11-27T05:54:55.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1795758777-a1440c631cc52bae3a507afa180e3d90.jpeg"
     }
   ]
 };
