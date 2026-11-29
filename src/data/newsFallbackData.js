@@ -1,7 +1,77 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-11-29T14:37:58.982Z",
+  "lastUpdated": "2026-11-29T23:24:12.495Z",
   "items": [
+    {
+      "id": "ann-Ly4yNDQzMDI",
+      "title": "From Far Away ‒ Episodes 8-9",
+      "link": "https://www.animenewsnetwork.com/review/from-far-away/episodes-8-9/.244302",
+      "description": "And so the series' worst kept secret is at last fully in the open.",
+      "pubDate": "2026-11-29T18:31:15.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/episode-review.5/244302/far-away-8-9.png.jpg"
+    },
+    {
+      "id": "ann-LjI0Mzc3MA",
+      "title": "Village in the Shade Game Review",
+      "link": "https://www.animenewsnetwork.com/review/game/village-in-the-shade/.243770",
+      "description": "Village in the Shade combines a cozy tale of life in the countryside with something else entirely.",
+      "pubDate": "2026-11-29T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPP/cms/game-review/243770/village-in-the-shade1.jpeg"
+    },
+    {
+      "id": "ann-LjI0NDI5Mw",
+      "title": "Japan's Video Game Rankings, November 16-22",
+      "link": "https://www.animenewsnetwork.com/news/2026-11-29/japan-video-game-rankings-november-16-22/.244293",
+      "description": "Grand Theft Auto VI debuts at #1 with 200,759 copies sold",
+      "pubDate": "2026-11-29T16:15:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH1/cms/news.10/244293/gta.jpg"
+    },
+    {
+      "id": "cr-dy12aXN1YWw",
+      "title": "Magical Sisters Lulutto Lilly Anime Prepares for Final Episode with New Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/11/29/magical-sisters-lulutto-lilly-anime-prepares-for-final-episode-with-new-visual",
+      "description": "Plus, a new pop-up shop debuts newly-drawn art of the show's idols",
+      "pubDate": "2026-11-29T16:14:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x1033/fada6da7b3/magical-sisters-lulutto-lilly-climax-visual.png"
+    },
+    {
+      "id": "cr-dGNoLW9yZGVy",
+      "title": "How to Watch Sword Art Online in Order",
+      "link": "https://crunchyroll.com/news/guides/2026/11/29/sword-art-online-watch-order",
+      "description": "Time to enter the world of SAO",
+      "pubDate": "2026-11-29T16:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Guides",
+      "image": "https://a.storyblok.com/f/178900/1504x846/2a6685e7ed/sword-art-online-episode-13-kirito.jpg"
+    },
+    {
+      "id": "cr-ZXJlLWRhdGU",
+      "title": "Mobgao Reijo Light Anime Adaptation Announced for January 7",
+      "link": "https://crunchyroll.com/news/latest/2026/11/29/mobgao-reijo-light-anime-adaptation-announcement-cast-trailer-premiere-date",
+      "description": "IMAGICA Infos adapts the otome game isekai story",
+      "pubDate": "2026-11-29T15:35:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/0903e3dfa3/mobgao-reijo-hero.png"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Kono Light Novel ga Sugoi!' 2027 Rankings Revealed",
+      "link": "https://myanimelist.net/news/74996933?_location=rss",
+      "description": "The Kono Light Novel ga Sugoi! (This Light Novel is Amazing!) guidebook has revealed its annual light novel rankings for 2027. This list includes the ten most popular series and illustrators as polled by readers between September 2025 and October 2026. Light Novels &ensp;1. Make Heroine ga Oosugiru! &ensp;2. Asobi no Kankei &ensp;3. Omae dake wa Erabanai &ensp;4. Fushi Tantei Reidou Momiji &ensp;5. Shuu ni Ichido Classmate wo Kau Hanashi: Futari no Jikan, Iiwake no 5000-en &ensp;6. Ouja no Banku...",
+      "pubDate": "2026-11-29T14:55:44.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1795962890-8d1b8a5bcdac8c57686dea3163f53aa3.jpeg"
+    },
     {
       "id": "cr-ZXItY2FzdA",
       "title": "Oblivion Battery Season 2 Anime Broadcasts in April 2027",
@@ -24,7 +94,7 @@ export const INITIAL_NEWS_DATA = {
     },
     {
       "id": "mal-YXRpb249cnNz",
-      "title": "'Umineko no Naku Koro ni' Gets New Anime",
+      "title": "Visual Novel 'Umineko no Naku Koro ni' Gets New Anime",
       "link": "https://myanimelist.net/news/74996463?_location=rss",
       "description": "The 07th Expansion official fan meeting, Birthday of the Golden Witch event announced a new anime for Ryukishi07's Umineko no Naku Koro ni (Umineko: When They Cry) visual novel on Sunday, revealing an announcement promotional video. Produced by Studio Deen, the 26-episode television anime aired in Summer 2009. DVD and Blu-ray specials featuring parody dubbing by the original cast were released from October 2009 to October 2010. NIS America licensed the television anime in July 2012 and rel...",
       "pubDate": "2026-11-29T12:23:15.000Z",
@@ -54,7 +124,7 @@ export const INITIAL_NEWS_DATA = {
     },
     {
       "id": "mal-YXRpb249cnNz",
-      "title": "'Boukyaku Battery (TV) 2nd Season' Reveals Additional Cast, New Staff, Teaser Promo for Spring 2027",
+      "title": "'Boukyaku Battery 2nd Season' Reveals Additional Cast, New Staff, Teaser Promo for Spring 2027",
       "link": "https://myanimelist.net/news/74996342?_location=rss",
       "description": "The Boukyaku Battery special event \"Boukyaku Festa 2026\" Night Game revealed additional cast, new staff, and a teaser promotional video for the second season on Sunday. The anime series adapting Eco Mikawa's baseball manga will premiere on TV Tokyo in April 2027. Cast Shouta Hidaka: Yoshitsugu Matsuoka (Sword Art Online) Ataru Hinomoto: Junya Enoki (Jujutsu Kaisen) Tsuda: Reiji Kawashima (Yozakura-san Chi no Daisakusen) Daiki Nishihara (Boukyaku Battery (TV) animation director) is...",
       "pubDate": "2026-11-29T11:33:48.000Z",
@@ -76,7 +146,7 @@ export const INITIAL_NEWS_DATA = {
       "id": "mal-YXRpb249cnNz",
       "title": "'Dengeki Daisy' Reveals Additional Cast, Theme Songs, Second Promo",
       "link": "https://myanimelist.net/news/74996152?_location=rss",
-      "description": "The stage event for the television anime adaptation of Kyousuke Motomi's Dengeki Daisy manga at the Kitakyushu Pop Culture Festival 2026 Day 2 revealed additional cast, the theme songs, a second promotional video on Sunday. The anime series will run for two consecutive cours beginning on January 9 at 11:30 p.m. on Tokyo MX, Tochigi TV, Gunma TV, and other stations. Cast Kazumasa Andou: Rikiya Koyama (Fate/Zero) Rena Ichinose: Sally Amaki (Needy Girl Overdose) Kiyoshi Hasegawa: Hiiro Ishiba...",
+      "description": "The stage event for the television anime adaptation of Kyousuke Motomi's Dengeki Daisy manga at the Kitakyushu Pop Culture Festival 2026 Day 2 revealed additional cast, the theme songs, and a second promotional video on Sunday. The anime series will run for two consecutive cours beginning on January 9 at 11:30 p.m. on Tokyo MX, Tochigi TV, Gunma TV, and other stations. Cast Kazumasa Andou: Rikiya Koyama (Fate/Zero) Rena Ichinose: Sally Amaki (Needy Girl Overdose) Kiyoshi Hasegawa: Hiiro Is...",
       "pubDate": "2026-11-29T09:56:10.000Z",
       "source": "MyAnimeList",
       "category": "News",
@@ -96,7 +166,7 @@ export const INITIAL_NEWS_DATA = {
       "id": "mal-YXRpb249cnNz",
       "title": "'Yozakura-san Chi no Daisakusen 2nd Season Part 2' Reveals Supporting Cast Pair, Character Promo",
       "link": "https://myanimelist.net/news/74996119?_location=rss",
-      "description": "The official website of the Yozakura-san Chi no Daisakusen (Mission: Yozakura Family) television anime revealed a supporting cast pair, and character promo for the season two part two on Sunday. The second part premiered on October 11 at 5.00 p.m. on MBS/TBS Network, followed by BS Nippon Television and AT-X on October 21. Crystal Noda and Macho Aoki are joining the cast for the Spy Bodybuilding World Championship. Takahiro Nakatsugawa (Ragna Crimson animation director) returns to direct the sec...",
+      "description": "The official website of the Yozakura-san Chi no Daisakusen (Mission: Yozakura Family) television anime revealed a supporting cast pair, a key visual (pictured), and character promo for the season two part two on Sunday. The second part premiered on October 11 at 5.00 p.m. on MBS/TBS Network, followed by BS Nippon Television and AT-X on October 21. Crystal Noda and Macho Aoki are joining the cast for the Spy Bodybuilding World Championship. Takahiro Nakatsugawa (Ragna Crimson animation director)...",
       "pubDate": "2026-11-29T09:30:48.000Z",
       "source": "MyAnimeList",
       "category": "News",
@@ -453,6 +523,16 @@ export const INITIAL_NEWS_DATA = {
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g96/cms/news.10/244246/portraitsofdelusion-pre-teaser.png.jpg"
     },
     {
+      "id": "ann-Ly4yNDQyNTA",
+      "title": "Japanese Animation TV Ranking, November 16-22",
+      "link": "https://www.animenewsnetwork.com/news/2026-11-28/japanese-animation-tv-ranking-november-16-22/.244250",
+      "description": "The Apothecary Diaries season 3 earns 3.6% rating",
+      "pubDate": "2026-11-28T06:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/encyc/A37931-397630352.1789645121.jpg"
+    },
+    {
       "id": "cr-YXphcmFzaGk",
       "title": "Amazarashi Drops Suikoden: The Anime Opening Theme Song Music Video",
       "link": "https://crunchyroll.com/news/latest/2026/11/28/suikoden-the-anime-opening-song-music-video-amazarashi",
@@ -521,86 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Korean",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gB6/cms/review.2/243392/father-i-don-t-want.jpg"
-    },
-    {
-      "id": "cr-LXRyYWlsZXI",
-      "title": "Pokémon Horizons Anime Confirms New Season Starting October 2027 in Latest Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/11/27/pokemon-horizons-anime-new-season-october-2027-trailer",
-      "description": "The current arc ends in three episodes",
-      "pubDate": "2026-11-27T16:54:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/d4c88a4486/pokemon-new-season-hero.png"
-    },
-    {
-      "id": "cr-ZGVyLWd1aWRl",
-      "title": "How to Watch Tonkatsu DJ Agetaro in Order",
-      "link": "https://crunchyroll.com/news/guides/2026/11/27/tonkatsu-dj-agetaro-watch-order-guide",
-      "description": "Maximize your chill and don’t be a fool",
-      "pubDate": "2026-11-27T16:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Guides",
-      "image": "https://a.storyblok.com/f/178900/1200x675/5c143c0638/agetaro4.jpeg"
-    },
-    {
-      "id": "ann-Ly4yNDQyMDk",
-      "title": "The World's Strongest Witch ‒ Episode 8",
-      "link": "https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-8/.244209",
-      "description": "Like every prior episode, this week's The World’s Strongest Witch is cute and pokes fun at video games in a genuinely clever way. I’m glad it's become part of my regular routine this fall.",
-      "pubDate": "2026-11-27T14:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD0/cms/episode-review.5/244209/world-s-strongest-with-ep-8-review-image.jpg"
-    },
-    {
-      "id": "ann-cy8uMjQ0MDg1",
-      "title": "PelleK: From Posting Anime Covers on YouTube, to Singing Skeleton Knight's Openings",
-      "link": "https://www.animenewsnetwork.com/interview/2026-11-27/pellek-from-posting-anime-covers-on-youtube-to-singing-skeleton-knight-openings/.244085",
-      "description": "How does some guy in Norway—who doesn't speak fluent Japanese—go from doing anime covers on YouTube to actually singing anime openings?",
-      "pubDate": "2026-11-27T14:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA3/cms/interview/244085/pellek-thumbnail.jpg"
-    },
-    {
-      "id": "ann-OC8uMjQ0MjA4",
-      "title": "Ranma ½ Season 3 ‒ Episode 8",
-      "link": "https://www.animenewsnetwork.com/review/ranma-season-3/episode-8/.244208",
-      "description": "With Ukyo and Tsubasa, Takahashi returns to a plot contrivance she used in her previous series, Urusei Yatsura",
-      "pubDate": "2026-11-27T13:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIM/cms/episode-review.5/244208/ranma-8.6.png.jpg"
-    },
-    {
-      "id": "cr-cGVyZm9ybWVy",
-      "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition Anime Reveals Opening Theme Song Performer",
-      "link": "https://crunchyroll.com/news/latest/2026/11/27/welcome-to-demon-school-iruma-kun-irumafia-edition-anime-opening-theme-song-performer",
-      "description": "Adaptation of spin-off manga debuts in Japan on January 4",
-      "pubDate": "2026-11-27T12:47:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1280x720/a6c92deb5b/welcome_to_demon_school_irumakun_irumafia_edition_header3.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQxNzI",
-      "title": "Nia Liston: The Merciless Maiden ‒ Episode 8",
-      "link": "https://www.animenewsnetwork.com/review/nia-liston-the-merciless-maiden/episode-8/.244172",
-      "description": "I love that this silly show can make me feel so seen.",
-      "pubDate": "2026-11-27T12:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFC/cms/episode-review.5/244172/nia-liston-ep-8-review-image.jpg"
-    },
-    {
-      "id": "ann-LjI0NDI1Nw",
-      "title": "Pokémon Anime Gets New Season Featuring Liko, Roy in October 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-11-27/pokemon-anime-gets-new-season-featuring-liko-roy-in-october-2027/.244257",
-      "description": "Separate new Pokémon program to air starting on January 8",
-      "pubDate": "2026-11-27T11:45:46.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
     }
   ]
 };
