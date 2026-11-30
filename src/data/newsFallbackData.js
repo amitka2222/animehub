@@ -1,7 +1,77 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-11-29T23:24:12.495Z",
+  "lastUpdated": "2026-11-30T04:41:21.013Z",
   "items": [
+    {
+      "id": "cr-ZW1lLXNvbmc",
+      "title": "Golden Kamuy Live-Action Drama Karafuto Pursuit Arc Releases New Teaser Trailer Featuring B'z Theme Song",
+      "link": "https://crunchyroll.com/news/latest/2026/11/30/golden-kamuy-live-action-drama-karafuto-pursuit-arc-new-teaser-trailer-bz-theme-song",
+      "description": "The 7-episode series will premiere on January 24, 2027",
+      "pubDate": "2026-11-30T04:32:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/d6a359d85e/golden-kamuy-karafuto-arc-teaser-trailer.png"
+    },
+    {
+      "id": "ann-Zy8uMjQ0MzEy",
+      "title": "Live-Action Golden Kamuy Series' Karafuto Pursuit Arc Teaser Unveils B'z Song",
+      "link": "https://www.animenewsnetwork.com/news/2026-11-29/live-action-golden-kamuy-series-karafuto-pursuit-arc-teaser-unveils-bz-song/.244312",
+      "description": "Rock duo pens song for 1st tie-in with live-action project on WOWOW TV service",
+      "pubDate": "2026-11-30T03:56:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHG/youtube/Vduh5CfNYGA.jpg"
+    },
+    {
+      "id": "ann-aS8uMjQ0MzEx",
+      "title": "The World's Strongest Witch Anime Casts Minami Takahashi",
+      "link": "https://www.animenewsnetwork.com/news/2026-11-29/the-world-strongest-witch-anime-casts-minami-takahashi/.244311",
+      "description": "Takahashi starts playing critical character Marlireen in episode 9 on Wednesday",
+      "pubDate": "2026-11-30T03:34:44.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEJ/cms/news.10/244311/04-1.png.jpg"
+    },
+    {
+      "id": "cr-cnktdmlkZW8",
+      "title": "Inu x Boku Secret Service Anime Releases 15th Anniversary Video Packed with Memorable Scenes",
+      "link": "https://crunchyroll.com/news/latest/2026/11/30/inu-x-boku-secret-service-anime-15th-anniversary-video",
+      "description": "15th anniversary stage also streaming now",
+      "pubDate": "2026-11-30T02:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/b2843af471/inu-boku-secret-service-15th-anniversary-video.jpg"
+    },
+    {
+      "id": "ann-LjI0NDMwNw",
+      "title": "Live-Action Watashitachi wa Mutsū Renai ga Shitai Series Unveils Cast, Staff, January 31 Global Amazon Prime Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-11-29/live-action-watashitachi-wa-mutsu-renai-ga-shitai-series-unveils-cast-staff-january-31-global-/.244307",
+      "description": "Former AKB idol Rina Kawaei (Spirited Away play) stars in show about romance in modern era",
+      "pubDate": "2026-11-30T01:29:22.000Z",
+      "source": "Anime News Network",
+      "category": "Live-Action",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/news.10/244307/935986765-18115592294363622-1732771629025746598-n.jpg"
+    },
+    {
+      "id": "cr-ci12aXN1YWw",
+      "title": "MASHLE: MAGIC AND MUSCLES Season 3 Anime Shares Lévis Rosequartz Character Trailer, Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/11/30/mashle-magic-and-muscles-season-3-anime-levis-rosequartz-character-trailer-visual",
+      "description": "The new arc will be available on Crunchyroll, starting on January 9",
+      "pubDate": "2026-11-30T01:12:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/bd2a1f6aba/mashle-levis-rosequartz-character-trailer.png"
+    },
+    {
+      "id": "cr-dHJhaWxlcg",
+      "title": "Free Fire: Daybreak Anime Announces April 2027 Premiere in New Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/11/30/free-fire-daybreak-anime-april-2027-premiere-new-trailer",
+      "description": "The world premiere screening will be held at Comic Con Experience 2026",
+      "pubDate": "2026-11-30T00:23:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/5d2261b2fb/free-fire-daybreak-trailer-2.png"
+    },
     {
       "id": "ann-Ly4yNDQzMDI",
       "title": "From Far Away ‒ Episodes 8-9",
@@ -180,7 +250,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-11-29T09:20:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY2/cms/news.9/241961/dengeki-daisy-kv.jpeg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDI4MQ",
@@ -200,7 +270,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-11-29T04:00:00.000Z",
       "source": "Anime News Network",
       "category": "Merch",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHJ/cms/interest.3/244260/pokemon-wind-waves-starter-plushes.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQyODM",
@@ -250,7 +320,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-11-28T17:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gRB/cms/review.2/243707/samurai-ballerina-promo.jpg"
+      "image": null
     },
     {
       "id": "cr-ZXItdmlzdWFs",
@@ -350,7 +420,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-11-28T14:30:00.000Z",
       "source": "Anime News Network",
       "category": "Events",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g89/cms/news.9/240806/maiden-blood-teaserkeyvisual-logo-c-jp.jpg"
+      "image": null
     },
     {
       "id": "ann-Ny8uMjQ0Mjc4",
@@ -410,7 +480,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-11-28T12:45:11.000Z",
       "source": "Anime News Network",
       "category": "People",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH0/herald/203418/divorce.jpg"
+      "image": null
     },
     {
       "id": "ann-dS8uMjQ0MjQw",
@@ -420,7 +490,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-11-28T12:30:00.000Z",
       "source": "Anime News Network",
       "category": "Korean",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGA/youtube/8bQiyYGAElk.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -460,7 +530,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-11-28T10:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIL/cms/news.10/244266/character-visual.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -480,7 +550,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-11-28T09:28:57.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFG/cms/news.10/244270/kv-3b.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -500,7 +570,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-11-28T09:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gTB/youtube/M2V-XWp49WM.jpg"
+      "image": null
     },
     {
       "id": "ann-by8uMjQ0MjY4",
@@ -510,7 +580,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-11-28T09:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK5/cms/news.10/244268/fix-re.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDI0Ng",
@@ -520,7 +590,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-11-28T07:30:00.000Z",
       "source": "Anime News Network",
       "category": "Korean",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g96/cms/news.10/244246/portraitsofdelusion-pre-teaser.png.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQyNTA",
@@ -530,77 +600,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-11-28T06:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/encyc/A37931-397630352.1789645121.jpg"
-    },
-    {
-      "id": "cr-YXphcmFzaGk",
-      "title": "Amazarashi Drops Suikoden: The Anime Opening Theme Song Music Video",
-      "link": "https://crunchyroll.com/news/latest/2026/11/28/suikoden-the-anime-opening-song-music-video-amazarashi",
-      "description": "Crunchyroll streams the adaptation of Suikoden II",
-      "pubDate": "2026-11-28T02:20:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/ae5674ff4d/amazarashi-kanashimi-sae-otonabite-mv.jpg"
-    },
-    {
-      "id": "cr-bWVtYmVycw",
-      "title": "The Vermilion Mask Anime Reveals 5 New Voice Cast Members",
-      "link": "https://crunchyroll.com/news/latest/2026/11/28/the-vermilion-mask-anime-new-voice-cast-members",
-      "description": "The action fantasy series is available on Crunchyroll",
-      "pubDate": "2026-11-28T01:11:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/4f53a6be79/vermilion-mask-additional-cast.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQyNjM",
-      "title": "New Live-Action Hana-Kimi Series Unveils More Cast, New Trailer",
-      "link": "https://www.animenewsnetwork.com/news/2026-11-27/new-live-action-hana-kimi-series-unveils-more-cast-new-trailer/.244263",
-      "description": "Kei Hosogai, Miu Arai, Ryōko Yūi, Yūto Adachi join series debuting next Saturday",
-      "pubDate": "2026-11-28T00:18:43.000Z",
-      "source": "Anime News Network",
-      "category": "Live-Action",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG5/youtube/OkvGVdSZIl8.jpg"
-    },
-    {
-      "id": "cr-LXRyYWlsZXI",
-      "title": "Overgeared Anime Releases Action-Packed Special Trailer Ahead of Climax",
-      "link": "https://crunchyroll.com/news/latest/2026/11/28/overgeared-anime-special-climax-trailer",
-      "description": "Crunchyroll is currently streaming the manhwa adaptation",
-      "pubDate": "2026-11-28T00:15:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/1240ae5b96/overgeared-climax-pv.jpg"
-    },
-    {
-      "id": "cr-bm5vdW5jZWQ",
-      "title": "Moru Morumotto Short Anime Announced",
-      "link": "https://crunchyroll.com/news/latest/2026/11/27/moru-morumotto-short-anime-announced",
-      "description": "The first installment is now available to watch on YouTube",
-      "pubDate": "2026-11-27T17:01:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x504/2ea33d130f/moru-morumotto-hero.png"
-    },
-    {
-      "id": "cr-YXJlLXlvdS0",
-      "title": "Which Member of Desir’s Party Are You in A Returner's Magic Should Be Special?",
-      "link": "https://crunchyroll.com/news/quizzes/2026/11/27/which-member-of-desir-s-party-are-you-",
-      "description": "Find out which A Returner’s Magic Should Be Special character is the most like you",
-      "pubDate": "2026-11-27T17:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Quizzes",
-      "image": "https://a.storyblok.com/f/178900/960x540/97ea34291f/a-returners-magic.png"
-    },
-    {
-      "id": "ann-Ly4yNDMzOTI",
-      "title": "Father, I Don't Want This Marriage Volumes 1-4 K-Comic Review",
-      "link": "https://www.animenewsnetwork.com/review/father-i-dont-want-this-marriage/volumes-1-4/.243392",
-      "description": "Father, I Don’t Want This Marriage rapidly becomes a case of misunderstandings fueling misconceptions in delightful romcom fashion, albeit with a dark underbelly.",
-      "pubDate": "2026-11-27T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gB6/cms/review.2/243392/father-i-don-t-want.jpg"
+      "image": null
     }
   ]
 };
