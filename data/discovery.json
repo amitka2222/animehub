@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T09:33:52.887Z",
+  "lastUpdated": "2026-12-03T13:56:51.034Z",
   "topWeekly": [
     {
       "mal_id": "12",
@@ -974,7 +974,7 @@
       },
       "url": "https://kitsu.io/anime/one-piece-wit",
       "poster": "https://media.kitsu.app/anime/48322/poster_image/large-b96991c34b6b9c9c6fd12a65fef68970.jpeg",
-      "cover": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/48322/cover_image/157a80f6489ea804dba2b219a63f5aab.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261202%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261202T093352Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=69ca59a79f9be4e2af67bad2b1941cd7e5f30412e5bfe94af589f3674a1dc3af",
+      "cover": "https://kitsu-production-media.s3.us-west-002.backblazeb2.com/anime/48322/cover_image/157a80f6489ea804dba2b219a63f5aab.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=002d6013655cdc00000000003%2F20261203%2Fus-west-002%2Fs3%2Faws4_request&X-Amz-Date=20261203T135650Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=9c8698d73a974b1afe1974df1c042a013bcd9dc3d247575697466d3a8db32bdf",
       "images": {
         "webp": {
           "large_image_url": "https://media.kitsu.app/anime/48322/poster_image/large-b96991c34b6b9c9c6fd12a65fef68970.jpeg",
@@ -986,7 +986,7 @@
       "episodes": 7,
       "rank": 4,
       "season": "TV",
-      "startDate": "2027-02-28",
+      "startDate": "2027-02-04",
       "year": "2027",
       "status": "upcoming",
       "hasSub": true,
@@ -1073,7 +1073,7 @@
       "episodes": null,
       "rank": 7,
       "season": "TV",
-      "startDate": "2027-01-31",
+      "startDate": "2027-01-13",
       "year": "2027",
       "status": "upcoming",
       "hasSub": true,
