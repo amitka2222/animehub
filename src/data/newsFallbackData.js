@@ -1,7 +1,97 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-05T14:46:48.907Z",
+  "lastUpdated": "2026-12-05T23:31:29.736Z",
   "items": [
+    {
+      "id": "cr-cnQtY2FzdA",
+      "title": "MURCIÉLAGO Anime Reveals January 9, 2027 Premiere in New Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/5/murcielago-anime-january-9-2027-premiere-main-trailer-key-art-cast",
+      "description": "New key art, cast and opening theme song info were also announced",
+      "pubDate": "2026-12-05T20:51:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/860646e533/murcielago_header3.jpg"
+    },
+    {
+      "id": "cr-ZS1vcmRlcnM",
+      "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle I Deluxe Edition Blu-ray Launches on February 23",
+      "link": "https://crunchyroll.com/news/latest/2026/12/5/demon-slayer-infinity-castle-1-deluxe-edition-blu-ray-launch-date-pre-orders",
+      "description": "Pre-orders now open at the Crunchyroll Store",
+      "pubDate": "2026-12-05T20:38:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/0368e9e305/demon-slayer-deluxe-blu-ray0.jpg"
+    },
+    {
+      "id": "ann-dC8uMjQ0NTAy",
+      "title": "Murciélago Anime's New Video Unveils More Cast, Theme Songs, January 9 Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-05/murcielago-anime-new-video-unveils-more-cast-theme-songs-january-9-debut/.244502",
+      "description": "Nichika Ōmori, Yō Taichi join cast",
+      "pubDate": "2026-12-05T18:40:44.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": null
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Murciélago' Unveils Supporting Cast, Main Promo, Opening Theme",
+      "link": "https://myanimelist.net/news/75022603?_location=rss",
+      "description": "The official website of the Murci&eacute;lago television anime revealed two supporting cast, a key visual (pictured), the main promo, and opening theme on Sunday. The anime series adapting Kana Yoshimura's girls love manga will air on January 9, 2027 at 10:30 p.m. on Tokyo MX and BS11, followed by Kansai TV. Voice actresses Nichika Oomori (Jashin-chan Dropkick) and You Taichi (Princess Principal) are joining the cast as Rinko Asagi and Reiko Kuchiba, respectively. Jazz funk band ALI is perf...",
+      "pubDate": "2026-12-05T18:30:02.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796493281-4917644b2ece8692193e9e6cc0086931.jpeg"
+    },
+    {
+      "id": "ann-NC8uMjQ0NTA2",
+      "title": "The Ramparts of Ice Season 2 ‒ Episode 24",
+      "link": "https://www.animenewsnetwork.com/review/the-ramparts-of-ice-season-2/episode-24/.244506",
+      "description": "I'm not against Koyuki and Minato getting together at all, but I can't be the only one that thinks it's way too soon for this to happen right?",
+      "pubDate": "2026-12-05T18:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": null
+    },
+    {
+      "id": "cr-bm5vdW5jZWQ",
+      "title": "Onegai AiPri Season 2 Anime Announced",
+      "link": "https://crunchyroll.com/news/latest/2026/12/5/onegai-aipri-season-2-anime-announced",
+      "description": "A Buzzlume Live is scheduled for February 27, 2027",
+      "pubDate": "2026-12-05T17:23:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/ce0282d00b/onegai-aipri-season-2-anime.png"
+    },
+    {
+      "id": "cr-bWludXRlcw",
+      "title": "Takopi's Original Sin -Arigato, Mata Ashita- Anime Compilation Film Shares New Visual, First 13 Minutes",
+      "link": "https://crunchyroll.com/news/latest/2026/12/5/takopis-original-sin-compilation-film-first-13-minutes",
+      "description": "The movie opened in Japan onNovember 27",
+      "pubDate": "2026-12-05T17:17:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/8b96105d27/takopis-original-sin-movie-hero.png"
+    },
+    {
+      "id": "ann-ZS8uMjQzOTYz",
+      "title": "That Time I Got Reincarnated as a Slime Season 4 Episodes 85-96 Anime Review",
+      "link": "https://www.animenewsnetwork.com/review/that-time-i-got-reincarnated-as-a-slime-season-4-episodes-85-96/anime/.243963",
+      "description": "Not only is this the best arc of the series so far, but it also makes many of the weaker arcs better in retrospect.",
+      "pubDate": "2026-12-05T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": null
+    },
+    {
+      "id": "ann-OC8uMjQ0NTAx",
+      "title": "The Apothecary Diaries Season 3 ‒ Episode 58",
+      "link": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-58/.244501",
+      "description": "Maomao is  present in the western capital as the princess of the La clan. To say that this annoys her may be understating the matter.",
+      "pubDate": "2026-12-05T15:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": null
+    },
     {
       "id": "ann-LjI0NDQ5Nw",
       "title": "Magic Knight Rayearth ‒ Episode 9",
@@ -10,7 +100,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T14:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH8/cms/episode-review.5/244497/rayearth-3.jpg"
+      "image": null
     },
     {
       "id": "cr-LXRyYWlsZXI",
@@ -30,7 +120,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T13:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPE/cms/episode-review.5/244456/fxfk101.jpg"
+      "image": null
     },
     {
       "id": "cr-Z3MtY2FzdA",
@@ -50,7 +140,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T13:18:33.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIE/youtube/ArgPiBXOZew.jpg"
+      "image": null
     },
     {
       "id": "cr-aGVtZS1zb25n",
@@ -70,13 +160,13 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T12:25:48.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/youtube/-l5ICqh3cc0.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
       "title": "'Akazukin, Tabi no Tochuu de Shitai to Deau.' Reveals Additional Cast, Theme Songs, Second Promo",
       "link": "https://myanimelist.net/news/75021593?_location=rss",
-      "description": "The livestream event for the television anime adaptation of Aito Aoyagi's Akazukin, Tabi no Tochuu de Shitai to Deau. (Red Riding Hood: A Detective Story) novel revealed additional cast, theme songs, a second key visual (pictured), and a second promotional video on Saturday. The anime is scheduled to premiere on Tokyo MX on January 11 at 11 p.m., followed by BS-NTV and Yomiuri TV. Cast Hilde Hilde: Youko Hikasa (Super no Ura de Yani Suu Futari) Snow White: Reina Ueda (Mao) Hansel: Sumire M...",
+      "description": "The livestream event for the television anime adaptation of Aito Aoyagi's Akazukin, Tabi no Tochuu de Shitai to Deau. (Red Riding Hood: A Detective Story) novel revealed additional cast, theme songs, a second key visual (pictured), and a second promotional video on Saturday. The anime is scheduled to premiere on Tokyo MX and BS-NTV on January 11 at 11 p.m., followed by Yomiuri TV. Cast Hilde Hilde: Youko Hikasa (Super no Ura de Yani Suu Futari) Snow White: Reina Ueda (Mao) Hansel: Sumire M...",
       "pubDate": "2026-12-05T11:20:00.000Z",
       "source": "MyAnimeList",
       "category": "News",
@@ -90,7 +180,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T11:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK4/cms/news.10/244488/pv-cut-6.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQ0ODA",
@@ -100,7 +190,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T10:15:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ6/cms/news.10/244480/261204-ginva-pr.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -120,7 +210,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T09:15:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL3/cms/news.10/244486/261204-cover-pairing-gear.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDQ4NQ",
@@ -130,7 +220,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T08:15:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD7/cms/news.10/244485/gmrtbj-cnf.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LS8uMjQ0NDg0",
@@ -140,7 +230,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T07:15:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g9I/cms/news.10/244484/food-on-the-frontier-cover-front.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDQ4Mw",
@@ -150,7 +240,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T05:50:32.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEG/cms/news.10/244483/lona-jpn-teaserart-2000x3000.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDQ3NQ",
@@ -160,7 +250,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T04:59:00.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g7E/youtube/BFgw9QV2GSE.jpg"
+      "image": null
     },
     {
       "id": "cr-bC10cmFpbGVy",
@@ -180,7 +270,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T01:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHF/cms/episode-review.5/244458/suikoden89.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDM0NA",
@@ -190,7 +280,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T01:21:45.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA0/cms/news.10/244344/hycltudasaa0ueu.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQzMDE",
@@ -200,7 +290,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T00:57:58.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY8/cms/news.10/244301/81xnb-scmcl.sl1500.jpg"
+      "image": null
     },
     {
       "id": "cr-bmctdGhlbWU",
@@ -214,13 +304,13 @@ export const INITIAL_NEWS_DATA = {
     },
     {
       "id": "ann-LjI0NDQ1Nw",
-      "title": "Suikoden: The Anime ‒ Episode 7",
+      "title": "Suikoden: The Anime �� Episode 7",
       "link": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episode-7/.244457",
       "description": "I understand the intent behind these game-style stylizations, but they didn't look good and robbed the battle of any sense of scale.",
       "pubDate": "2026-12-05T00:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEJ/cms/episode-review.5/244457/suikoden7.png.jpeg"
+      "image": null
     },
     {
       "id": "ann-Mi8uMjQ0NDgx",
@@ -240,7 +330,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T22:15:00.000Z",
       "source": "Anime News Network",
       "category": "Korean",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/244467/kakaotalk-20250908-173000909-02.jpg"
+      "image": null
     },
     {
       "id": "ann-cy8uMjQ0NDY2",
@@ -250,7 +340,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T20:15:00.000Z",
       "source": "Anime News Network",
       "category": "Korean",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g81/encyc/A32905-1863106313.1720336141.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQzNDc",
@@ -260,7 +350,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T18:15:00.000Z",
       "source": "Anime News Network",
       "category": "Live-Action",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ1/cms/news.10/244347/manahiro-ishikawa.jpg"
+      "image": null
     },
     {
       "id": "cr-bWUtc29uZw",
@@ -290,7 +380,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T17:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/cms/review.2/244081/mashle1-cover.png.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQzNTg",
@@ -300,7 +390,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T16:15:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGB/cms/news.10/244358/roar.jpg"
+      "image": null
     },
     {
       "id": "ann-cy8uMjQ0MzUx",
@@ -310,7 +400,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T15:00:00.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gII/cms/this-week-in-games/244351/satsuki-thumbnail.png.jpg"
+      "image": null
     },
     {
       "id": "cr-YW5ub3VuY2Vk",
@@ -330,7 +420,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T14:15:00.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gM4/youtube/HMdg9Q3O2j0.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQyMDU",
@@ -340,7 +430,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T14:00:00.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGF/youtube/s-OJ0zxVCaY.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQ0Njg",
@@ -350,7 +440,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T13:15:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gM7/youtube/yk2DuNPSTWY.jpg"
+      "image": null
     },
     {
       "id": "ann-dC8uMjQ0NDcw",
@@ -360,7 +450,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T12:15:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ2/cms/news.10/244470/hagureidol-kv.jpg"
+      "image": null
     },
     {
       "id": "ann-ZS8uMjQ0NDc4",
@@ -370,7 +460,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T11:51:01.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH8/cms/news.10/244478/sotsugyo-anime.jfif.jpeg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -390,7 +480,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T11:14:31.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPF/youtube/5mxvOqtVwzs.jpg"
+      "image": null
     },
     {
       "id": "cr-dHJhaWxlcg",
@@ -410,7 +500,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T10:23:22.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJA/youtube/ixjvREWEhko.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -511,96 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Anime",
       "image": null
-    },
-    {
-      "id": "ann-Ly4yNDQ0NTI",
-      "title": "My Sword Saint Master Is Too Cute to Live With! Anime's New Video Unveils Theme Songs, January 3 Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-03/my-sword-saint-master-is-too-cute-to-live-with-anime-new-video-unveils-theme-songs-january-3-debut/.244452",
-      "description": "Hinano Sakikawa, Tomomi Jiena Sumi perform opening, ending songs",
-      "pubDate": "2026-12-04T04:05:15.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDQ1MQ",
-      "title": "The Iceblade Sorcerer Shall Rule the World Season 2 Casts Jun Fukuyama",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-03/the-iceblade-sorcerer-shall-rule-the-world-season-2-casts-jun-fukuyama/.244451",
-      "description": "Fukuyama plays Freesia Rosenkreuz who debuted in episode 9",
-      "pubDate": "2026-12-04T04:02:05.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDQ1MA",
-      "title": "Giant Ojosama Anime's Video Reveals More Cast, Opening Song, January 11 TV Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-03/giant-ojosama-anime-video-reveals-more-cast-opening-song-january-11-tv-debut/.244450",
-      "description": "Ryōtarō Okiayu, Miyuri Shimabukuro join cast; Masayoshi Ōishi performs opening song",
-      "pubDate": "2026-12-04T03:53:30.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Senren*Banka' Reveals Production Staff, Spring 2027 Debut",
-      "link": "https://myanimelist.net/news/75017103?_location=rss",
-      "description": "WWWave Corporation's Deregula animation label opened an official website for the television anime adaptation of the Senren*Banka visual novel on Friday, revealing the production staff and a teaser visual (pictured). The anime series will premiere in April 2027. Staff Director: Hiroshi Negishi (Tenchi Muyou!) Series Composition: Motofumi Nakajou (Ushiro no Shoumen Kamui-san) Character Design: Yoshihiro Watanabe (Frontier One) (Boku wa Tomodachi ga Sukunai) Sub-character Design: Nana Hiiragi...",
-      "pubDate": "2026-12-04T03:34:53.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796355238-655ef1d297de9be9ef0d58a4ec0deef6.jpeg"
-    },
-    {
-      "id": "cr-c2hpa2F3YQ",
-      "title": "Nami Tamaki and Takanori Nishikawa Perform Duet for Mobile Suit Gundam SEED FREEDOM ZERO Anime Film Insert Song",
-      "link": "https://crunchyroll.com/news/latest/2026/12/4/mobile-suit-gundam-seed-freedom-zero-anime-film-insert-song-nami-tamaki-takanori-nishikawa",
-      "description": "The CD single will be available on March 10, 2027",
-      "pubDate": "2026-12-04T02:50:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/60d37aa633/nami-tamaki-header.jpg"
-    },
-    {
-      "id": "cr-YW4tMjAyNg",
-      "title": "Kenshi Yonezu’s Chainsaw Man - The Movie: Reze Arc Theme Tops Billboard Japan 2026 Year-End Song Chart",
-      "link": "https://crunchyroll.com/news/latest/2026/12/4/kenshi-yonezu-chainsaw-man-reze-arc-anime-film-theme-song-billboard-japan-2026",
-      "description": "\"IRIS OUT\" has reached number one on eight charts in total",
-      "pubDate": "2026-12-04T01:59:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/033c0b3960/kenshi-yonezu-iris-out-billboard-japan.jpg"
-    },
-    {
-      "id": "ann-LjI0NDQ0OQ",
-      "title": "Izumi Takemoto's Kuru Hi mo Neko Meewaku Manga Gets TV Anime Next Spring",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-03/izumi-takemoto-kuru-hi-mo-neko-meewaku-manga-gets-tv-anime-next-spring/.244449",
-      "description": "Apocalypse Hotel designer's manga about college student & sentient cats from future",
-      "pubDate": "2026-12-04T01:26:10.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-LXZpc3VhbA",
-      "title": "Doom Breaker Anime Adaptation Announced for 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/4/doom-breaker-anime-adaptation-announced-for-2027-trailer-staff-visual",
-      "description": "The series adapts Blue-Deep's webtoon series",
-      "pubDate": "2026-12-04T01:06:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/6b48baf733/doom-breaker.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Webtoon 'Doom Breaker' Gets Anime Adaptation in 2027",
-      "link": "https://myanimelist.net/news/75016749?_location=rss",
-      "description": "Production company Bandai Namco Filmworks opened an official website for an anime adaptation of Cheongdam's Doom Breaker webtoon on Friday, revealing the main staff, a super teaser visual (pictured), and super teaser promotional video. The anime will premiere under the Japanese title Toushin Tenseiki in 2027. Staff Director: Gou Kurosaki (Shikizakura) Series Composition: Toshiya Oono (86) Music: Yuki Kajiura (Sword Art Online) Studio: Sublimation Cheongdam began serializing the action fanta...",
-      "pubDate": "2026-12-04T01:04:10.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796346184-76aa70083d916c6b4110da1f8ba8ac72.jpeg"
     }
   ]
 };
