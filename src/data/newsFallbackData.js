@@ -1,7 +1,167 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-05T04:51:24.939Z",
+  "lastUpdated": "2026-12-05T14:46:48.907Z",
   "items": [
+    {
+      "id": "ann-LjI0NDQ5Nw",
+      "title": "Magic Knight Rayearth ‒ Episode 9",
+      "link": "https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-9/.244497",
+      "description": "This feels less like the moment we’ve all been waiting for, and more like the moment that just sort of happened.",
+      "pubDate": "2026-12-05T14:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH8/cms/episode-review.5/244497/rayearth-3.jpg"
+    },
+    {
+      "id": "cr-LXRyYWlsZXI",
+      "title": "Mercedes and the Waning Moon Anime Reveals Theme Song Performers in Third Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/5/mercedes-and-the-waning-moon-anime-theme-song-performers-third-trailer",
+      "description": "Adaptation based on isekai fantasy light novel series premieres on January 10",
+      "pubDate": "2026-12-05T13:47:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/e2ca7fa4ca/mercedes_and_the_waning_moon_header3.jpg"
+    },
+    {
+      "id": "ann-MC8uMjQ0NDU2",
+      "title": "FX Fighter Kurumi-chan ‒ Episode 10",
+      "link": "https://www.animenewsnetwork.com/review/fx-fighter-kurumi-chan/episode-10/.244456",
+      "description": "Thing is, I'm someone who loves characters who are lovable to hate, and I am thriving with Mochiko.",
+      "pubDate": "2026-12-05T13:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPE/cms/episode-review.5/244456/fxfk101.jpg"
+    },
+    {
+      "id": "cr-Z3MtY2FzdA",
+      "title": "Red Riding Hood: A Detective Story Anime Reveals January 11 Premiere Date in New Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/5/red-riding-hood-a-detective-story-anime-premiere-date-trailer-theme-songs-cast",
+      "description": "New key visual, cast members and theme song info unveiled for fantasy mystery adaptation",
+      "pubDate": "2026-12-05T13:21:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/65cc2d0256/red_riding_hood_a_detective_story_header3.jpg"
+    },
+    {
+      "id": "ann-dC8uMjQ0NDk2",
+      "title": "Red Riding Hood: A Detective Story Anime's 2nd Video Unveils More Cast, Songs, January 11 Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-05/red-riding-hood-a-detective-story-anime-2nd-video-unveils-more-cast-songs-january-11-debut/.244496",
+      "description": "Sumire Morohoshi, Hiromi Igarashi, Yōko Hikasa, more join cast",
+      "pubDate": "2026-12-05T13:18:33.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIE/youtube/ArgPiBXOZew.jpg"
+    },
+    {
+      "id": "cr-aGVtZS1zb25n",
+      "title": "Doraemon the Movie: Nobita's Steam-Powered Time Machine Reveals Poster, Theme Song Artist",
+      "link": "https://crunchyroll.com/news/latest/2026/12/5/doraemon-the-movie-nobitas-steam-powered-time-machine-poster-theme-song",
+      "description": "back number performs song for 46th film in the series",
+      "pubDate": "2026-12-05T13:14:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/bad8b27796/doraemon_the_movie_nobitas_steam_powered_time_machine_header2.jpg"
+    },
+    {
+      "id": "ann-LjI0NDQ5NQ",
+      "title": "Onegai AiPri TV Anime Gets 2nd Season",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-05/onegai-aipri-tv-anime-gets-2nd-season/.244495",
+      "description": "New characters hinted in teaser",
+      "pubDate": "2026-12-05T12:25:48.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/youtube/-l5ICqh3cc0.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Akazukin, Tabi no Tochuu de Shitai to Deau.' Reveals Additional Cast, Theme Songs, Second Promo",
+      "link": "https://myanimelist.net/news/75021593?_location=rss",
+      "description": "The livestream event for the television anime adaptation of Aito Aoyagi's Akazukin, Tabi no Tochuu de Shitai to Deau. (Red Riding Hood: A Detective Story) novel revealed additional cast, theme songs, a second key visual (pictured), and a second promotional video on Saturday. The anime is scheduled to premiere on Tokyo MX on January 11 at 11 p.m., followed by BS-NTV and Yomiuri TV. Cast Hilde Hilde: Youko Hikasa (Super no Ura de Yani Suu Futari) Snow White: Reina Ueda (Mao) Hansel: Sumire M...",
+      "pubDate": "2026-12-05T11:20:00.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796469496-275ce22511b189177c2d2a04a347f86e.jpeg"
+    },
+    {
+      "id": "ann-Ly4yNDQ0ODg",
+      "title": "Mercedes and the Waning Moon TV Anime Reveals 3rd Promo Video, Theme Song Artists",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-05/mercedes-and-the-waning-moon-tv-anime-reveals-3rd-promo-video-theme-song-artists/.244488",
+      "description": "East of Eden, Nagi Yanagi perform themes for series debuting on January 10",
+      "pubDate": "2026-12-05T11:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK4/cms/news.10/244488/pv-cut-6.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQ0ODA",
+      "title": "emaqi Adds Ginva, Don't Call It Blue, 4 More Manga in December",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-05/emaqi-adds-ginva-dont-call-it-blue-4-more-manga-in-december/.244480",
+      "description": "The Daishowa Robot Investigations, Heisei Holdout Sumire-chan, A Nobody Like Me Could Never Deserve the Prince's Proposal! more debut in English digitally",
+      "pubDate": "2026-12-05T10:15:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ6/cms/news.10/244480/261204-ginva-pr.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Tougen Anki: Nikko Kegon no Taki-hen' Announces Supporting Cast Pair",
+      "link": "https://myanimelist.net/news/75021462?_location=rss",
+      "description": "The official website for the Tougen Anki: Nikko Kegon no Taki-hen (Tougen Anki: Nikko Kegon Falls Arc) television anime announced supporting cast pair on Saturday. The first part of the second season adapting Yura Urushibara's action fantasy manga premiered on October 2 at 11.30 p.m. on Nippon Television's Friday Anime Night programming block, followed by BS Nippon Television. Voice actors Shinnosuke Tokudome (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season: 2-nensei-hen 1 G...",
+      "pubDate": "2026-12-05T09:45:45.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796463834-742463d9481720a5ada8e33a98b6578b.jpeg"
+    },
+    {
+      "id": "ann-cy8uMjQ0NDg2",
+      "title": "New N. American-Based Yuri Manga Publisher Prism Shell Announces 1st 3 Licenses",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-05/new-n-american-based-yuri-manga-publisher-prism-shell-announces-1st-3-licenses/.244486",
+      "description": "Publisher to release 2 anthologies, Rei Kyouso's Pairing Gear manga in spring 2027",
+      "pubDate": "2026-12-05T09:15:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL3/cms/news.10/244486/261204-cover-pairing-gear.png.jpg"
+    },
+    {
+      "id": "ann-LjI0NDQ4NQ",
+      "title": "Independent Manga Alliance to Launch Crowdfunding Campaign to Release Shuho Sato's Give My Regards to Black Jack Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-05/independent-manga-alliance-to-launch-crowdfunding-campaign-to-release-shuho-sato-give-my-regards-to-/.244485",
+      "description": "Campaign to launch in early 2027",
+      "pubDate": "2026-12-05T08:15:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD7/cms/news.10/244485/gmrtbj-cnf.png.jpg"
+    },
+    {
+      "id": "ann-LS8uMjQ0NDg0",
+      "title": "Manga Mavericks Licenses Mata Yuki's Food on the Frontier, Ohtori's Master Soushen the Spirit Medium Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-05/manga-mavericks-licenses-mata-yuki-food-on-the-frontier-ohtori-master-soushen-the-spirit-medium-/.244484",
+      "description": "Both manga debut digitally in early 2027",
+      "pubDate": "2026-12-05T07:15:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g9I/cms/news.10/244484/food-on-the-frontier-cover-front.png.jpg"
+    },
+    {
+      "id": "ann-LjI0NDQ4Mw",
+      "title": "HIDIVE to Stream Wit Studio's Original TV Anime LONA, The Dangers in My Heart Season 3 Anime in Spring 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-05/hidive-to-stream-wit-studio-original-tv-anime-lona-the-dangers-in-my-heart-season-3-anime-in-spring-/.244483",
+      "description": "Service to stream both series in U.S., Canada, U.K., Ireland, Australia, New Zealand",
+      "pubDate": "2026-12-05T05:50:32.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEG/cms/news.10/244483/lona-jpn-teaserart-2000x3000.jpg"
+    },
+    {
+      "id": "ann-LjI0NDQ3NQ",
+      "title": "Star Detective Precure's Cure Mystique Joins Street Fighter 6 Posing",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-04/star-detective-precure-cure-mystique-joins-street-fighter-6-posing/.244475",
+      "description": "Cure Answer had her turn. Now it's time for her partner",
+      "pubDate": "2026-12-05T04:59:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g7E/youtube/BFgw9QV2GSE.jpg"
+    },
     {
       "id": "cr-bC10cmFpbGVy",
       "title": "The Apothecary Diaries: The Late Lady’s Treasure Anime Film Releases Final Trailer",
@@ -290,7 +450,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T08:07:55.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gOB/cms/news.10/244454/sagamisan.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -310,7 +470,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T05:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFD/cms/news.10/243178/ab2-kv-english-r-sm.jpg"
+      "image": null
     },
     {
       "id": "cr-eXN0aXF1ZQ",
@@ -330,7 +490,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T04:59:00.000Z",
       "source": "Anime News Network",
       "category": "Events",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHL/cms/interest.3/244444/one-piece-tokyo-tower-2026-05.jpg"
+      "image": null
     },
     {
       "id": "cr-ZXItdmlzdWFs",
@@ -350,7 +510,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T04:08:15.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD5/cms/news.10/244453/senrenbanka-animekv01.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQ0NTI",
@@ -360,7 +520,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T04:05:15.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE8/youtube/d5Xox91max8.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDQ1MQ",
@@ -370,7 +530,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T04:02:05.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA4/cms/news.9/240752/iceblade-ii-kv.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDQ1MA",
@@ -380,7 +540,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T03:53:30.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH4/youtube/YxPhhpgovlk.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -420,7 +580,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T01:26:10.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g4G/cms/news.10/244449/kuruhimonekomeewaku.jpg"
+      "image": null
     },
     {
       "id": "cr-LXZpc3VhbA",
@@ -441,166 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "MyAnimeList",
       "category": "News",
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796346184-76aa70083d916c6b4110da1f8ba8ac72.jpeg"
-    },
-    {
-      "id": "cr-aW4tY2FzdA",
-      "title": "Mera × Death: The Strange Love Between Me and the Reaper Anime Unveils New Trailer, Main Cast",
-      "link": "https://crunchyroll.com/news/latest/2026/12/4/mera-death-the-strange-love-between-me-and-the-reaper-anime-new-trailer-main-cast",
-      "description": "Music project Midnight Grand Orchestra provides the opening theme",
-      "pubDate": "2026-12-04T00:45:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/89f815849e/mera-death-second-trailer.png"
-    },
-    {
-      "id": "ann-Ny8uMjQ0NDM1",
-      "title": "Doom Breaker Action Fantasy Webtoon Gets Anime in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-03/doom-breaker-action-fantasy-webtoon-gets-anime-in-2027/.244435",
-      "description": "Gō Kurosaki directs series at Sublimation; video game adaptation also announced",
-      "pubDate": "2026-12-04T00:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGH/cms/news.10/244435/visual.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "North American Anime & Manga Releases for December",
-      "link": "https://myanimelist.net/news/75015912?_location=rss",
-      "description": "Here are the North American anime, manga, and light novel releases for December. Week 1: December 1 - 7 Anime Releases Akujiki Reijou to Kyouketsu Koushaku (Pass the Monster Meat, Milady!) Blu-ray Gate: Jieitai Kanochi nite, Kaku Tatakaeri (incl. Part 2) Complete Collection Blu-ray Kakuriyo no Yadomeshi Ni (Kakuriyo: Bed and Breakfast for Spirits 2) Blu-ray One Piece Season 14 Voyage 11 [incl. episodes 1013-1024] Sozai Saishuka no Isekai Ryokouki (A Gatherer's Adventure in Isekai) Blu-ray T...",
-      "pubDate": "2026-12-03T19:17:27.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796316784-07aaee579af3bf392acc003d6c965bd1.jpeg"
-    },
-    {
-      "id": "ann-Ly4yNDQ0MjI",
-      "title": "Firefly Wedding's Oreco Tachibana's New Manga Launches in December",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-03/firefly-wedding-oreco-tachibana-new-manga-launches-in-december/.244422",
-      "description": "Ikusaotome to Ryūtei debuts on Manga ONE on December 14",
-      "pubDate": "2026-12-03T19:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gII/cms/news.10/244422/hykkinvb0aagt03.jpg"
-    },
-    {
-      "id": "ann-LjI0NDM5Mg",
-      "title": "Men of the Harem Live-Action Series Set for 2027 Netflix Release",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-03/men-of-the-harem-live-action-series-set-for-2027-netflix-release/.244392",
-      "description": "Suzy was first reported to be considering the lead role of Latil",
-      "pubDate": "2026-12-03T18:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY5/cms/news.8/224365/28625f15b3c559dfcb70ad1617b26da9364edb9a.webp"
-    },
-    {
-      "id": "cr-b3ItdmlzdWFs",
-      "title": "Dark Gathering Season 2 Anime Adds Koji Yusa to Cast",
-      "link": "https://crunchyroll.com/news/latest/2026/12/3/dark-gathering-season-2-anime-koji-yusa-cast-fourth-horror-visual",
-      "description": "Fourth horror visual also arrives to highlight F Park",
-      "pubDate": "2026-12-03T17:58:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/78af2ac176/dark-gathering-koji-yusa.jpeg"
-    },
-    {
-      "id": "cr-bC1yZWxlYXNl",
-      "title": "Shonen Jump+ Shorts to Animate 3 One-Shots for a 2027 Release",
-      "link": "https://crunchyroll.com/news/latest/2026/12/3/shonen-jump-plus-shorts-2027-theatrical-release",
-      "description": "Production I.G, Contrail, WIT Studio will animate the three one-shots into one collection",
-      "pubDate": "2026-12-03T17:58:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1414x795/bedd515467/jump-shorts.png"
-    },
-    {
-      "id": "cr-LXVwZGF0ZQ",
-      "title": "MY HERO ACADEMIA: All’s Justice Game Adds Nezu as Playable DLC Character",
-      "link": "https://crunchyroll.com/news/latest/2026/12/3/my-hero-academia-alls-justice-game-nezu-dlc-spinner-free-update",
-      "description": "Paid DLC 4 arrives alongside latest free update",
-      "pubDate": "2026-12-03T17:39:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x538/84dca4d354/nezu-dlc-mha.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQzOTM",
-      "title": "Webtoon-Based Live-Action Series Study Group Season 2 Set for 2027 Release",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-03/webtoon-based-live-action-series-study-group-season-2-set-for-2027-release/.244393",
-      "description": "Study Group follows martial arts expert who hides his abilities to focus on getting good grades",
-      "pubDate": "2026-12-03T17:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": null
-    },
-    {
-      "id": "cr-YXRvLXplcm8",
-      "title": "Space Battleship Yamato Remake Series Continues with Final Yamato Zero Project",
-      "link": "https://crunchyroll.com/news/latest/2026/12/3/space-battleship-yamato-remake-series-continues-with-final-yamato-zero",
-      "description": "Sequel to mark 15th anniversary of the Yamato remakes",
-      "pubDate": "2026-12-03T17:03:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/e4c652333c/yamato-zero-logo.jpeg"
-    },
-    {
-      "id": "cr-dGVydmlldw",
-      "title": "GROTESQQQUE Director Atsushi Nighigori Brings His Admiration of 90s OVAs to the Big Screen",
-      "link": "https://crunchyroll.com/news/interviews/2026/12/3/grotesqqque-anime-film-director-atsushi-nishigori-interview",
-      "description": "Crunchyroll News spoke with Nishigori at the Tokyo International Film Festival",
-      "pubDate": "2026-12-03T17:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Interviews",
-      "image": "https://a.storyblok.com/f/178900/1509x852/b1d73f871a/grotesqqque.png"
-    },
-    {
-      "id": "ann-LjI0MzgyNQ",
-      "title": "Star Blazers: Be Forever Yamato - Rebel 3199 Episode 23-26 Anime Review",
-      "link": "https://www.animenewsnetwork.com/review/star-blazers/be-forever-yamato-rebel-3199/episode-23-26/.243825",
-      "description": "You can’t have a proper Space Battleship Yamato season without at least one planet exploding.",
-      "pubDate": "2026-12-03T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Jump+ Shorts' Anime Movie Adapts Three One-Shot Manga in 2027",
-      "link": "https://myanimelist.net/news/75015384?_location=rss",
-      "description": "Production company Aniplex opened an official website for an anime movie titled Jump+ Shorts, adapting three one-shot manga published on Shounen Jump+: Kiss shitai Otoko, King, and Utsurou Kanojo-tachi on Friday. The website also revealed the animation studios, a teaser visual (pictured), and super teaser promotional video. The anime movie is scheduled to premiere theatrically in 2027. Kiss shitai Otoko Animation studio WIT Studio is handling the animation production of Kiss shitai Otoko. Taizan...",
-      "pubDate": "2026-12-03T16:34:18.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796314769-b58076aa429ea858ddce20cedb31b441.jpeg"
-    },
-    {
-      "id": "cr-LXRyYWlsZXI",
-      "title": "Detective Conan the Movie: The Two Great Detectives Anime Film Reveals 1st Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/3/detective-conan-the-movie-the-two-great-detectives-anime-film-1st-trailer",
-      "description": "The upcoming Detective Conan movies opens on April 16, 2027 in Japan",
-      "pubDate": "2026-12-03T16:25:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1280x720/9edd4e9a96/detective_conan_the_movie_the_two_great_detectives_teaser_header.jpg"
-    },
-    {
-      "id": "ann-YS8uMjQ0NDQ2",
-      "title": "Dark Gathering Season 2 Casts Kōji Yusa",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-03/dark-gathering-season-2-casts-koji-yusa/.244446",
-      "description": "Yusa plays Kyūsaku Tamamura in series premiering next year",
-      "pubDate": "2026-12-03T16:22:02.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDM1OQ",
-      "title": "Matcha Made in Heaven Manga Resumes Serialization on December 28",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-03/matcha-made-in-heaven-manga-resumes-serialization-on-december-28/.244359",
-      "description": "Manga went on hiatus in December 2025 due to author Umebachi Yamanaka's maternity leave",
-      "pubDate": "2026-12-03T16:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
     }
   ]
 };
