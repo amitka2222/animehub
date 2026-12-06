@@ -1,7 +1,77 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-06T14:45:38.395Z",
+  "lastUpdated": "2026-12-06T23:40:38.633Z",
   "items": [
+    {
+      "id": "cr-LXN0cmVhbQ",
+      "title": "Crunchyroll to Stream SPY x FAMILY Season 4, I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season and More",
+      "link": "https://crunchyroll.com/news/announcements/2026/12/6/spy-x-family-season-4-i-got-a-cheat-skill-in-another-world-season-2-crunchyroll-stream",
+      "description": "The announcement follows Crunchyroll’s panel at CCXP Brazil",
+      "pubDate": "2026-12-06T17:45:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Announcements",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/58004bdd54/i-got-a-cheat-skill-season-2-kv-wide.png"
+    },
+    {
+      "id": "cr-LXZpc3VhbA",
+      "title": "New Galaxy Express 999 Anime Film Reveals Teaser Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/12/6/new-galaxy-express-999-anime-movie-teaser-visual",
+      "description": "Toei Animation animates latest adaptation based on Leiji Matsumoto's manga",
+      "pubDate": "2026-12-06T17:34:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/2e485d85f0/999-logo.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQ0MDk",
+      "title": "Because I, the True Saint, was Banished, that Country is Done For! Volumes 1-6 Manga Review",
+      "link": "https://www.animenewsnetwork.com/review/because-i-the-true-saint-was-banished-that-country-is-done-for/volumes-1-6/.244409",
+      "description": "It probably won’t charm jaded fans who have had it up to here with saints and their storylines, but it’s a remarkably comfortable story.",
+      "pubDate": "2026-12-06T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gQC/cms/review.2/244409/because-i-the-true-saint.png.jpg"
+    },
+    {
+      "id": "cr-ZXItdmlzdWFs",
+      "title": "Undead Unluck Season 2 Anime Confirms 2028 Premiere with Super Teaser Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/12/6/undead-unluck-season-2-anime-2028-premiere-super-teaser-visual",
+      "description": "The continuation was announced earlier this year",
+      "pubDate": "2026-12-06T16:21:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/750x422/cb2caa2aa4/undead-unluck_chara0.jpeg"
+    },
+    {
+      "id": "cr-bm91bmNlZA",
+      "title": "ONE PIECE Mini-Anime CHOPPER's Season 2 Announced",
+      "link": "https://crunchyroll.com/news/latest/2026/12/6/one-piece-mini-anime-choppers-season-2-announced",
+      "description": "A teaser visual depicts the Straw Hat Pirates' reindeer medic",
+      "pubDate": "2026-12-06T16:09:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x973/339ef6cffb/chopper-ikue-otani.png"
+    },
+    {
+      "id": "cr-dXMtcXVpeg",
+      "title": "How Well Do You Know Beerus, the God of Destruction?",
+      "link": "https://crunchyroll.com/news/quizzes/2026/12/6/dragon-ball-super-beerus-quiz",
+      "description": "Are you an expert on the God of Destruction?",
+      "pubDate": "2026-12-06T16:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Quizzes",
+      "image": "https://a.storyblok.com/f/178900/960x540/aa07f21116/dragon-ball-super-beerus.png"
+    },
+    {
+      "id": "ann-LjI0NDUyNA",
+      "title": "Undead Unluck Anime Season 2 to Air in 2028",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-06/undead-unluck-anime-season-2-to-air-in-2028/.244524",
+      "description": "The official website for the television anime of Yoshifumi Tozuka's Undead Unluck manga posted an early teaser visual for the second anime season on Monday....",
+      "pubDate": "2026-12-06T15:18:12.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/news.10/244524/visual06-full.jpg"
+    },
     {
       "id": "ann-ZC8uMjQ0NDY1",
       "title": "Cover Corporation Invests in Korean Virtual Idol Agency VRECORD",
@@ -430,7 +500,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T04:59:00.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g7E/youtube/BFgw9QV2GSE.jpg"
+      "image": null
     },
     {
       "id": "cr-bC10cmFpbGVy",
@@ -450,7 +520,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T01:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHF/cms/episode-review.5/244458/suikoden89.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDM0NA",
@@ -530,76 +600,6 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-04T18:15:00.000Z",
       "source": "Anime News Network",
       "category": "Live-Action",
-      "image": null
-    },
-    {
-      "id": "cr-bWUtc29uZw",
-      "title": "The Apothecary Diaries Season 3 Anime Releases Collab Music Video Featuring Yorushika Opening Song",
-      "link": "https://crunchyroll.com/news/latest/2026/12/4/the-apothecary-diaries-season-3-anime-music-video-yorushika-opening-theme-song",
-      "description": "Crunchyroll streams the series and will distribute the upcoming film",
-      "pubDate": "2026-12-04T17:41:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x537/f5ce1de752/apothecary-diaries-s3-mv.jpg"
-    },
-    {
-      "id": "cr-bmNlLWFuaW1l",
-      "title": "10 Historical Romance Anime That’ll Make You Swoon",
-      "link": "https://crunchyroll.com/news/features/2026/12/4/historical-romance-anime",
-      "description": "Love is timeless",
-      "pubDate": "2026-12-04T17:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Features",
-      "image": "https://a.storyblok.com/f/178900/960x540/e16c4b1fc2/firefly-wedding.jpg"
-    },
-    {
-      "id": "ann-OS8uMjQ0MDgx",
-      "title": "Mashle: Magic and Muscles Volumes 1-9 Manga Review",
-      "link": "https://www.animenewsnetwork.com/review/mashle/magic-and-muscles/volumes-1-9/.244081",
-      "description": "Mash Burnedead has absolutely no magical ability, but he does have something else: muscles. Are muscles and a love for cream puffs enough to survive in an increasingly hostile world?",
-      "pubDate": "2026-12-04T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDQzNTg",
-      "title": "Ai Okaue's Roar: A Star in the Abyss Manga Resumes After Almost 2 Years",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-04/ai-okaue-roar-a-star-in-the-abyss-manga-resumes-after-almost-2-years/.244358",
-      "description": "Manga went on hiatus in 2025 for Okaue to focus on son's college exams, her injured hand's rehabilitation",
-      "pubDate": "2026-12-04T16:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-cy8uMjQ0MzUx",
-      "title": "This Week in Games - Generating Problems",
-      "link": "https://www.animenewsnetwork.com/this-week-in-games/2026-12-04/generating-problems/.244351",
-      "description": "Generative AI may be ruining everything for everyone, but at least we know why American Kirby is so angry.",
-      "pubDate": "2026-12-04T15:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "cr-YW5ub3VuY2Vk",
-      "title": "Sotsugyo Album no Kanojo-tachi Anime Adaptation Announced",
-      "link": "https://crunchyroll.com/news/latest/2026/12/4/sotsugyo-album-no-kanojotachi-anime-adaptation-announced",
-      "description": "A new announcement image features the rom-com's four heroines",
-      "pubDate": "2026-12-04T14:25:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/32280aca5f/sotsugyo-album-no-kanojo-tachi-hero.png"
-    },
-    {
-      "id": "ann-MS8uMjQ0NDE5",
-      "title": "Panzer Dragoon II Zwei: Remake Game Launches January 21",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-04/panzer-dragoon-ii-zwei-remake-game-launches-january-21/.244419",
-      "description": "Remake will be available for PS5, Switch 2, Xbox Series X|S, PC",
-      "pubDate": "2026-12-04T14:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
       "image": null
     }
   ]
