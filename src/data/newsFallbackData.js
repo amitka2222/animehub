@@ -1,7 +1,107 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-06T23:40:38.633Z",
+  "lastUpdated": "2026-12-07T04:48:36.379Z",
   "items": [
+    {
+      "id": "cr-ci12aXN1YWxz",
+      "title": "Wanpaku! Touken Ranbu Anime Reveals Main Trailer, Visuals",
+      "link": "https://crunchyroll.com/news/latest/2026/12/7/wanpaku-touken-ranbu-anime-main-trailer-visuals",
+      "description": "Fanworks-animated series will premiere on January 6, 2027",
+      "pubDate": "2026-12-07T04:15:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/aa740a5208/wanpaku-touken-ranbu-header.jpg"
+    },
+    {
+      "id": "cr-bm5vdW5jZWQ",
+      "title": "The Cynical Knight and Gentle Princess: Building Fairy Homes and a Life Together Anime Adaptation Announced",
+      "link": "https://crunchyroll.com/news/latest/2026/12/7/the-cynical-knight-and-gentle-princess-building-fairy-homes-and-a-life-together-anime-adaptation-announced",
+      "description": "Umetaro Aoi pens the original manga",
+      "pubDate": "2026-12-07T03:01:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/6df32474bf/the-cynical-knight-and-gentle-princess-building-fairy-homes-and-a-life-together.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Manga 'Hinekure Kishi to Fuwafuwa Himesama' Receives TV Anime Adaptation",
+      "link": "https://myanimelist.net/news/75028454?_location=rss",
+      "description": "Publishing company Kadokawa announced a television anime adaptation of Umetarou Aoi's Hinekure Kishi to Fuwafuwa Himesama: Kojougurashi to Chiisana Ouchi (The Cynical Knight and Gentle Princess: Building Fairy Homes and a Life Together) manga on Monday, revealing a commemorative illustration drawn by the original creator (pictured). Aoi began serializing the slice of life fantasy manga in Monthly Shounen Gangan in November 2023. Square Enix published the fourth volume on March 12, with the...",
+      "pubDate": "2026-12-07T03:00:03.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796609587-f345a570b676e478cbb2693afca93e74.jpeg"
+    },
+    {
+      "id": "ann-Ly4yNDQ1MzY",
+      "title": "The Cynical Knight and Gentle Princess Fantasy Romance Manga Gets TV Anime",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-06/the-cynical-knight-and-gentle-princess-fantasy-romance-manga-gets-tv-anime/.244536",
+      "description": "Umetarō Aoi's story of betrothed knight & eccentric princess who build fairy homes together",
+      "pubDate": "2026-12-07T03:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": null
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Hirayasumi' Unveils Additional Staff, First Promo",
+      "link": "https://myanimelist.net/news/75028247?_location=rss",
+      "description": "The official website for the television anime adaptation of Keigo Shinzou's Hirayasumi manga revealed additional staff members and the main promotional video on Monday. The anime is scheduled to premiere on January 9 at 11:45 p.m. on NHK General TV. Staff Color Design: niko＊miko (Dark Machine: The Animation), Kanako Hayakawa CG Director: Satoi Inami (Dead Dead Demons Dededede Destruction) Director of Photography: Teppei Satou (Yubisaki to Renren) Editing: Masayuki Kurosawa (Seihantai na Kim...",
+      "pubDate": "2026-12-07T01:06:48.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796605550-61b9e1b6137a20b627c31598b7625157.jpeg"
+    },
+    {
+      "id": "ann-LjI0NDUzNA",
+      "title": "Hirayasumi Anime's Trailer Reveals Gen Hoshino's Opening Song, January 9 Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-06/hirayasumi-anime-trailer-reveals-gen-hoshino-opening-song-january-9-debut/.244534",
+      "description": "Anime streams on Netflix on same day as Japaense TV debut",
+      "pubDate": "2026-12-07T00:49:54.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/youtube/asnBHC6MX7U.jpg"
+    },
+    {
+      "id": "cr-bi10cmFpbGVy",
+      "title": "Hirayasumi Anime Unveils January 9, 2027 Premiere, Gen Hoshino Opening Song in Main Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/7/hirayasumi-anime-january-9-2027-premiere-main-trailer",
+      "description": "Kei Suezawa is in charge of directing, series composition and screenplay",
+      "pubDate": "2026-12-07T00:39:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/f00186a3b4/hirayasumi-main-trailer.png"
+    },
+    {
+      "id": "ann-ZS8uMjQ0NTI2",
+      "title": "Dead Account Manga Enters Hiatus Due to Parental Leave",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-06/dead-account-manga-enters-hiatus-due-to-parental-leave/.244526",
+      "description": "Shizumu Watanabe aims to resume series in February",
+      "pubDate": "2026-12-07T00:15:13.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA9/cms/news.10/244526/hyto1kwbmaa6lfw2.jpeg"
+    },
+    {
+      "id": "ann-YS8uMjQ0NTI1",
+      "title": "Super Psychic Policeman Chojo Anime Casts Jun Fukuyama",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-06/super-psychic-policeman-chojo-anime-casts-jun-fukuyama/.244525",
+      "description": "Fukuyama plays protagonist of creator's Samon the Summoner manga",
+      "pubDate": "2026-12-06T23:51:24.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gAC/cms/news.10/244525/chojun-ep10.jpg"
+    },
+    {
+      "id": "ann-LjI0NDUzMA",
+      "title": "Spy×Family Anime Season 4 Streams Teaser",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-06/spy-family-anime-season-4-streams-teaser/.244530",
+      "description": "New season airs in 2027",
+      "pubDate": "2026-12-06T23:41:17.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHJ/youtube/6ssyGUZNrEk.jpg"
+    },
     {
       "id": "cr-LXN0cmVhbQ",
       "title": "Crunchyroll to Stream SPY x FAMILY Season 4, I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season and More",
@@ -70,7 +170,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-06T15:18:12.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/news.10/244524/visual06-full.jpg"
+      "image": null
     },
     {
       "id": "ann-ZC8uMjQ0NDY1",
@@ -80,7 +180,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-06T14:15:00.000Z",
       "source": "Anime News Network",
       "category": "Korean",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLG/cms/news.10/244465/hxzl2jgagaauehz.jfif.jpeg"
+      "image": null
     },
     {
       "id": "cr-LXRyYWlsZXI",
@@ -100,7 +200,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-06T12:15:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/244518/pianoforest-screenshot03.jpg"
+      "image": null
     },
     {
       "id": "cr-cy10cmFpbGVy",
@@ -140,7 +240,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-06T10:15:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA7/cms/news.10/244505/ichi-the-killer-1.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDUwOA",
@@ -150,7 +250,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-06T08:15:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH6/cms/news.5/182181/kemonojihen.jpg"
+      "image": null
     },
     {
       "id": "ann-cy8uMjQ0NTA5",
@@ -160,7 +260,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-06T06:15:00.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gB8/cms/news.10/244509/digimon.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDUxNw",
@@ -170,7 +270,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-06T05:50:59.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGA/cms/news.10/244517/choppers-s2.jfif.jpeg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQ0ODI",
@@ -190,7 +290,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-06T04:30:59.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIK/encyc/A32730-1012176973.1785063174.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -230,7 +330,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-06T02:00:00.000Z",
       "source": "Anime News Network",
       "category": "Novels",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH5/cms/news.10/244507/48095-2904-a457749a06f81e91a3f19319fa30b510-1184x1200.jpg.webp"
+      "image": null
     },
     {
       "id": "ann-cy8uMjQ0NDE3",
@@ -240,7 +340,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-06T00:48:51.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/cms/news.10/244417/hyxuzw0aiaajjrj2.jpeg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDUwNA",
@@ -250,7 +350,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-06T00:27:06.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/youtube/svtWY6BoTek.jpg"
+      "image": null
     },
     {
       "id": "cr-cnQtY2FzdA",
@@ -280,7 +380,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T18:40:44.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDO/cms/news.10/244502/kv.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -300,7 +400,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T18:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gTD/cms/episode-review.5/244506/vlcsnap-2026-12-05-12h19m24s310.png.jpg"
+      "image": null
     },
     {
       "id": "cr-bm5vdW5jZWQ",
@@ -330,7 +430,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T17:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/review.2/243963/tensura-4-2.jpeg"
+      "image": null
     },
     {
       "id": "ann-OC8uMjQ0NTAx",
@@ -340,7 +440,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T15:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gID/cms/episode-review.5/244501/apothecary-58.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDQ5Nw",
@@ -350,7 +450,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T14:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH8/cms/episode-review.5/244497/rayearth-3.jpg"
+      "image": null
     },
     {
       "id": "cr-LXRyYWlsZXI",
@@ -370,7 +470,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T13:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPE/cms/episode-review.5/244456/fxfk101.jpg"
+      "image": null
     },
     {
       "id": "cr-Z3MtY2FzdA",
@@ -390,7 +490,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T13:18:33.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIE/youtube/ArgPiBXOZew.jpg"
+      "image": null
     },
     {
       "id": "cr-aGVtZS1zb25n",
@@ -410,7 +510,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T12:25:48.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/youtube/-l5ICqh3cc0.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -430,7 +530,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T11:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK4/cms/news.10/244488/pv-cut-6.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQ0ODA",
@@ -440,7 +540,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T10:15:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ6/cms/news.10/244480/261204-ginva-pr.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -460,7 +560,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T09:15:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL3/cms/news.10/244486/261204-cover-pairing-gear.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDQ4NQ",
@@ -470,7 +570,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T08:15:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD7/cms/news.10/244485/gmrtbj-cnf.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LS8uMjQ0NDg0",
@@ -480,7 +580,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T07:15:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g9I/cms/news.10/244484/food-on-the-frontier-cover-front.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDQ4Mw",
@@ -490,7 +590,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T05:50:32.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEG/cms/news.10/244483/lona-jpn-teaserart-2000x3000.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDQ3NQ",
@@ -500,106 +600,6 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-05T04:59:00.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": null
-    },
-    {
-      "id": "cr-bC10cmFpbGVy",
-      "title": "The Apothecary Diaries: The Late Lady’s Treasure Anime Film Releases Final Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/5/the-apothecary-diaries-the-late-ladys-treasure-anime-film-final-trailer",
-      "description": "The Apothecary Diaries movie opens in Japan on December 11",
-      "pubDate": "2026-12-05T03:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/30ea7c0fbc/the-apothecary-diaries-the-late-ladys-treasure-anime-film-final-trailer.jpg"
-    },
-    {
-      "id": "ann-LjI0NDQ1OA",
-      "title": "Suikoden: The Anime ‒ Episodes 8-9",
-      "link": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episodes-8-9/.244458",
-      "description": "I certainly did not have “Riliu befriends a fantasy-alt Doggie Kruger voice by Takaya Kuroda aka Mister Kazuma Kiryu himself” on my 2026 bingo card.",
-      "pubDate": "2026-12-05T01:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDM0NA",
-      "title": "Street Fighter: Duel Smartphone RPG to End Global Service on March 1",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-04/street-fighter-duel-smartphone-rpg-to-end-global-service-on-march-1/.244344",
-      "description": "Game launched in November 2020",
-      "pubDate": "2026-12-05T01:21:45.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDQzMDE",
-      "title": "Midori Tayama's K-Pop-Themed Manga Girl Crush  Resumes Serialization",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-04/midori-tayama-k-pop-themed-manga-girl-crush-resumes-serialization/.244301",
-      "description": "Series enters irregular schedule with a break after every two chapters",
-      "pubDate": "2026-12-05T00:57:58.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "cr-bmctdGhlbWU",
-      "title": "Witch on the Holy Night Anime Film Releases New Trailer Featuring Original Game's Ending Theme",
-      "link": "https://crunchyroll.com/news/latest/2026/12/5/witch-on-the-holy-night-anime-film-new-trailer-original-game-ending-theme",
-      "description": "The film opened in Japan on November 20",
-      "pubDate": "2026-12-05T00:56:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/c03c3bcb5e/witch-on-the-holy-night-trailer.png"
-    },
-    {
-      "id": "ann-LjI0NDQ1Nw",
-      "title": "Suikoden: The Anime ‒ Episode 7",
-      "link": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episode-7/.244457",
-      "description": "I understand the intent behind these game-style stylizations, but they didn't look good and robbed the battle of any sense of scale.",
-      "pubDate": "2026-12-05T00:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Mi8uMjQ0NDgx",
-      "title": "STEEL BALL RUN JoJo's Bizarre Adventure ‒ Episode 12",
-      "link": "https://www.animenewsnetwork.com/review/steel-ball-run-jojo-bizarre-adventure/episode-12/.244481",
-      "description": "While this finish was far from climactic, this season clearly marked the start of what’s set to be a new high-water mark for battle shonen anime.",
-      "pubDate": "2026-12-04T23:26:50.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ny8uMjQ0NDY3",
-      "title": "Webtoon-Based Live-Action Series Nameless Lantern to Debut in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-04/webtoon-based-live-action-series-nameless-lantern-to-debut-in-2027/.244467",
-      "description": "Actor Jong-hyeop Chae will star in series as king's second son who is known for his handsome appearance, abilities in both literary & martial arts",
-      "pubDate": "2026-12-04T22:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": null
-    },
-    {
-      "id": "ann-cy8uMjQ0NDY2",
-      "title": "Omniscient Reader Wins Grand Prize at 2026 World Webtoon Awards",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-04/omniscient-reader-wins-grand-prize-at-2026-world-webtoon-awards/.244466",
-      "description": "Other winners included: A Man's Man, Formula for Romance, Savior of Divine Blood, Yumi's Cells",
-      "pubDate": "2026-12-04T20:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDQzNDc",
-      "title": "New Live-Action Hana-Kimi Series Casts Manahiro Ishikawa",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-04/new-live-action-hana-kimi-series-casts-manahiro-ishikawa/.244347",
-      "description": "Ishikawa plays Takeshi Kitahanada",
-      "pubDate": "2026-12-04T18:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Live-Action",
       "image": null
     }
   ]
