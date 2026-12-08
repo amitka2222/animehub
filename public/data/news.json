@@ -1,6 +1,276 @@
 {
-  "lastUpdated": "2026-12-08T05:49:55.787Z",
+  "lastUpdated": "2026-12-08T17:16:58.519Z",
   "items": [
+    {
+      "id": "cr-bi1jb3BpZXM",
+      "title": "Onimusha: Way of the Sword Surpasses 2 Million Copies Sold",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/onimusha-way-of-the-sword-surpasses-2-million-copies",
+      "description": "Capcom celebrates with some special art",
+      "pubDate": "2026-12-08T17:14:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/19a450010b/onimusha-2m-2.jpg"
+    },
+    {
+      "id": "cr-bmNoLWRhdGU",
+      "title": "Fire Emblem: Fortune’s Weave Expansion Pass Wave 2 DLC Launches December 16",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/fire-emblem-fortunes-weave-expansion-pass-wave-2-dlc-launch-date",
+      "description": "Three gods join the battle in “Godly Aid”",
+      "pubDate": "2026-12-08T17:01:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/bd2c887197/fire-emblem-fortunes-weave-hero.jpeg"
+    },
+    {
+      "id": "cr-aW50ZXJ2aWV3",
+      "title": "A Returner's Magic Should Be Special Director Taishi Kawaguchi on His Traditional Approach to Directing",
+      "link": "https://crunchyroll.com/news/interviews/2026/12/8/a-returners-magic-should-be-special-director-taishi-kawaguchi-newtype-interview",
+      "description": "Check out the new A Returner's Magic Should Be Special interview in collaboration with Newtype Magazine and Crunchyroll News!",
+      "pubDate": "2026-12-08T17:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Interviews",
+      "image": "https://a.storyblok.com/f/178900/960x540/be4df4d442/a-returners-magic-should-be-special.png"
+    },
+    {
+      "id": "ann-NC8uMjQ0NTAz",
+      "title": "The Guy She Was Interested In Wasn't a Guy at All Volumes 1-4 Manga Review",
+      "link": "https://www.animenewsnetwork.com/review/the-guy-she-was-interested-in-wasnt-a-guy-at-all/volumes-1-4/.244503",
+      "description": "This is simply rockin’ good stuff.",
+      "pubDate": "2026-12-08T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gO0/cms/review.2/244503/guy-not-guy.png.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQ1OTU",
+      "title": "P.A. Works Animates Crunchyroll's In-Flight Video for Delta",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/p.a-works-animates-crunchyroll-in-flight-video-for-delta/.244595",
+      "description": "Video features Crunchyroll's original character Hime",
+      "pubDate": "2026-12-08T16:42:11.000Z",
+      "source": "Anime News Network",
+      "category": "Industry",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/youtube/buX8JXWUbS4.jpg"
+    },
+    {
+      "id": "ann-LjI0NDU4MQ",
+      "title": "Firefly Wedding ‒ Episode 9",
+      "link": "https://www.animenewsnetwork.com/review/firefly-wedding/episode-9/.244581",
+      "description": "If this were the kind of story where people made smart, rational decisions, this would be the end of it. Thank heavens this isn’t that kind of story!",
+      "pubDate": "2026-12-08T16:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGB/cms/episode-review.5/244581/firefly-wedding-9.png.jpg"
+    },
+    {
+      "id": "cr-ZXItdmlzdWFs",
+      "title": "MARRIAGETOXIN Season 2 Anime Teases Gero Family Arc in New Mission Trailer, Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/marriagetoxin-season-2-anime-gero-family-arc-trailer-visual",
+      "description": "The series returns on January 5",
+      "pubDate": "2026-12-08T16:10:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/4a29b5c0bd/marriagetoxin-season-2-gero-family-arc.png"
+    },
+    {
+      "id": "ann-Ly4yNDQ1OTQ",
+      "title": "Live-Action Sonic the Hedgehog 4 Film's Video Clip Teases Upcoming Trailer on December 9",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/live-action-sonic-the-hedgehog-4-film-video-clip-teases-upcoming-trailer-on-december-9/.244594",
+      "description": "Video features scene between Lee Majdoub (Agent Stone), new cast member Nick Offerman",
+      "pubDate": "2026-12-08T16:01:09.000Z",
+      "source": "Anime News Network",
+      "category": "Live-Action",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ9/youtube/nhTSJebefIs.jpg"
+    },
+    {
+      "id": "ann-LjI0NDU3Nw",
+      "title": "Psyren ‒ Episode 7",
+      "link": "https://www.animenewsnetwork.com/review/psyren/episode-7/.244577",
+      "description": "What we have is technically still preferable to a blazing dumpster fire, but I’d rather feel the warmth of that fire than be left standing here cold at everything this adaptation is doing.",
+      "pubDate": "2026-12-08T15:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE6/cms/episode-review.5/244577/psyren.png.jpg"
+    },
+    {
+      "id": "cr-aW1lLXZpZGVv",
+      "title": "Crunchyroll, Delta and P.A.WORKS Bring Hime to Life in Original In-Flight Anime Video",
+      "link": "https://crunchyroll.com/news/announcements/2026/12/8/crunchyroll-delta-pa-works-hime-anime-video",
+      "description": "Original anime video featuring Hime and Sudachi takes flight on Delta routes starting December 10",
+      "pubDate": "2026-12-08T15:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Announcements",
+      "image": "https://a.storyblok.com/f/178900/960x540/3ad1d9916e/hime-delta.jpg"
+    },
+    {
+      "id": "ann-LjI0NDU0OA",
+      "title": "This Week in Anime - R You Feeling Super or SuperS?",
+      "link": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-08/.244548",
+      "description": "Sylvia and Jairus revisit the 1990s Sailor Moon films. Remember when Mamoru almost fell for a beautiful alien boy and Luna fell in love with a human scientist?",
+      "pubDate": "2026-12-08T15:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIL/cms/this-week-in-anime/244548/j06.png.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQ1NzU",
+      "title": "Magical Girl Raising Project restart ‒ Episodes 9-10",
+      "link": "https://www.animenewsnetwork.com/review/magical-girl-raising-project-restart/episodes-9-10/.244575",
+      "description": "The villain's biggest mistake? Underestimating the weakest among them: Pechka.",
+      "pubDate": "2026-12-08T14:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGI/cms/episode-review.5/244575/mgrpr-09-10.jpg"
+    },
+    {
+      "id": "cr-LXJlbGVhc2U",
+      "title": "Pokémon: Wild Card Anime Film Reveals Summer 2027 Release",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/pokemon-wild-card-anime-film-second-teaser-trailer-summer-2027-release",
+      "description": "Details on the TCG-inspired film were also unveiled",
+      "pubDate": "2026-12-08T14:29:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1200x675/e18ef0e0d2/pokemon-wild-card-anime-film-mimikyu-entei.png"
+    },
+    {
+      "id": "cr-c29uZy1pbmZv",
+      "title": "Josemaru Short Anime Reveals Trailer, Theme Song Info",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/josemaru-anime-trailer-theme-song-info",
+      "description": "Everyday comedy series about a toy puppy debuts on January 10",
+      "pubDate": "2026-12-08T14:07:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x541/f711128dbf/josemaru_header2.jpg"
+    },
+    {
+      "id": "ann-OS8uMjQ0NTY3",
+      "title": "#I'm Looking For a Zombie ‒ Episode 9",
+      "link": "https://www.animenewsnetwork.com/review/im-looking-for-a-zombie/episode-9/.244567",
+      "description": "Despite the fact that this is an episode that is finally moving the plot along, I'm still ultimately unimpressed with how the show is telling its story.",
+      "pubDate": "2026-12-08T13:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK9/cms/episode-review.5/244567/vlcsnap-2026-12-07-15h35m08s452.png.jpg"
+    },
+    {
+      "id": "ann-LjI0NDU1Ng",
+      "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episode 10",
+      "link": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-10/.244556",
+      "description": "Suddenly, being alone all the time doesn’t feel quite so safe anymore.",
+      "pubDate": "2026-12-08T12:34:17.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHI/cms/episode-review.5/244556/hello-witch-10.png.jpg"
+    },
+    {
+      "id": "ann-Zy8uMjQ0NTg5",
+      "title": "Pokémon: Wild Card Anime Film's 2nd Teaser Confirms Real World Setting, Summer 2027 Opening",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/pokemon-wild-card-anime-film-2nd-teaser-confirms-real-world-setting-summer-2027-opening/.244589",
+      "description": "CloverWorks animates 24th anime film following Pokémon player's journey via card battles",
+      "pubDate": "2026-12-08T12:11:52.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFD/youtube/-lCv2ZLDIzg.jpg"
+    },
+    {
+      "id": "ann-LjI0NDU4Nw",
+      "title": "Josemaru Short Anime's New Video  Reveals Theme Song",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/josemaru-short-anime-new-video-reveals-theme-song/.244587",
+      "description": "Title character Josemaru performs theme song \"Hatarakitakunai\"",
+      "pubDate": "2026-12-08T10:55:54.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKM/youtube/xqd-K8q1fOs.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQ1ODg",
+      "title": "Shangri-La Frontier Season 3's Main Promo Video Unveils Theme Songs",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/shangri-la-frontier-season-3-main-promo-video-unveils-theme-songs/.244588",
+      "description": "Porno Graffitti performs opening song, HALVES perform ending song for January 10 anime",
+      "pubDate": "2026-12-08T10:41:02.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGD/youtube/r9DnqHnNDh4.jpg"
+    },
+    {
+      "id": "cr-ZW1lLXNvbmdz",
+      "title": "Shangri-La Frontier Season 3 Anime Releases Main Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/shangri-la-frontier-season-3-anime-main-trailer-theme-songs",
+      "description": "Crunchyroll will stream the new series after it debuts on January 10, 2027",
+      "pubDate": "2026-12-08T10:40:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/39fe1714dc/shangri-la-frontier-season-3.jpg"
+    },
+    {
+      "id": "cr-d2F5LWF0LTUx",
+      "title": "Game Creator, Screenwriter, Music Composer Jun Maeda Passes Away at 51",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/game-creator-screenwriter-jun-maeda-passes-away-at-51",
+      "description": "Maeda worked on Key series Air and Clannad, as well as the Angel Beats! and Charlotte anime series",
+      "pubDate": "2026-12-08T10:26:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": null
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Jun Maeda, Creator of 'Kanon' and 'Clannad', Dies at 51",
+      "link": "https://myanimelist.net/news/75033704?_location=rss",
+      "description": "Jun Maeda, the acclaimed writer, lyricist, and composer best known for his work on visual novels such as Kanon, Air, Clannad, and Little Busters!, died on November 28 due to pharyngeal cancer. He was 51. Visual Arts announced the news on Tuesday, stating that Maeda had been receiving treatment for a pharyngeal cancer. According to the announcement, his funeral was held privately with only close relatives in attendance, while a memorial service is planned for a later date. \"All of us at Visu...",
+      "pubDate": "2026-12-08T10:10:19.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796724570-d5ac188d946c71b3c2917099dea42a98.jpeg"
+    },
+    {
+      "id": "ann-LjI0NDU4Ng",
+      "title": "Kanon, Air, Clannad, Heaven Burns Red's Jun Maeda Dies at 51",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/kanon-air-clannad-heaven-burns-red-jun-maeda-dies-at-51/.244586",
+      "description": "Maeda diagnosed with pharyngeal cancer, went on palliative care in October",
+      "pubDate": "2026-12-08T09:55:54.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLK/cms/news.10/242983/air-2025.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Spirit Circle' Reveals Additional Cast, Staff, Opening Theme, Second Promo",
+      "link": "https://myanimelist.net/news/75033653?_location=rss",
+      "description": "The official website for the television anime adaptation of Satoshi Mizukami's Spirit Circle manga revealed the additional cast, staff, main visual (pictured), opening theme, and second promotional video on Tuesday. The anime is scheduled to premiere on Tokyo MX on December 27 at 6 p.m., with a total of 18 episodes. The first seven episodes will air consecutively as a three-hour special, followed by broadcasts on BS12, Sun TV, and other stations. Episodes 8 onward will begin airing and stre...",
+      "pubDate": "2026-12-08T09:44:42.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796722964-17e6dd86b985d1f8ca74857767173bc3.jpeg"
+    },
+    {
+      "id": "ann-Ly4yNDQ1ODU",
+      "title": "Spirit Circle TV Anime's 2nd Trailer Reveals More Cast & Staff, December 27 Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/spirit-circle-tv-anime-2nd-trailer-reveals-more-cast-and-staff-december-27-debut/.244585",
+      "description": "Hiromu Mineta, Shōmaru Zōza, Kana Asumi, Rina Honnizumi join anime's cast",
+      "pubDate": "2026-12-08T09:09:49.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGE/cms/news.10/244585/circlethumb.jpg"
+    },
+    {
+      "id": "cr-dW5jaHlyb2xs",
+      "title": "Spirit Circle Anime Premieres on December 27, Will Stream on Crunchyroll",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/spirit-circle-anime-december-27-premiere-trailer-visual-stream-crunchyroll",
+      "description": "The first seven episodes will premiere on December 27, 2026",
+      "pubDate": "2026-12-08T09:04:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/dffe54a52e/spirit-circle.jpg"
+    },
+    {
+      "id": "ann-cy8uMjQ0NTc4",
+      "title": "Suzusuke's The One-Eyed, One-Armed, One-Legged Sorcerer Novels Has Anime in the Works",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/suzusuke-the-one-eyed-one-armed-one-legged-sorcerer-novels-has-anime-in-the-works/.244578",
+      "description": "Novel about boy with missing limbs who turns to a powerful mage launched in 2021",
+      "pubDate": "2026-12-08T05:23:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEC/cms/news.10/244578/one.jpg"
+    },
     {
       "id": "cr-bWVtYmVycw",
       "title": "Free Fire: Daybreak Anime Announces 3 Main Cast Members",
@@ -259,7 +529,7 @@
       "pubDate": "2026-12-07T17:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFA/cms/episode-review.5/244537/overgeared-2.png.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQ1Mzg",
@@ -269,7 +539,7 @@
       "pubDate": "2026-12-07T17:15:00.000Z",
       "source": "Anime News Network",
       "category": "Industry",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHF/cms/news.10/244538/strangelycompelling-logo.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0MzU5OA",
@@ -279,7 +549,7 @@
       "pubDate": "2026-12-07T17:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gS9/cms/review.2/243598/ningoku.jpg"
+      "image": null
     },
     {
       "id": "ann-OS8uMjQ0NTMy",
@@ -289,7 +559,7 @@
       "pubDate": "2026-12-07T16:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEG/cms/episode-review.5/244532/blue-box-s2-eps-9b.png.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQ1MjE",
@@ -299,7 +569,7 @@
       "pubDate": "2026-12-07T16:15:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gQJ/encyc/A36879-3355659636.1789101899.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDUzOQ",
@@ -309,7 +579,7 @@
       "pubDate": "2026-12-07T15:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE4/cms/episode-review.5/244539/devils-crest-05-06.jpg"
+      "image": null
     },
     {
       "id": "cr-bWluYXRpb24",
@@ -329,276 +599,6 @@
       "pubDate": "2026-12-07T15:15:00.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL5/cms/news.10/244520/gta.jpg"
-    },
-    {
-      "id": "cr-ZXMtdm9sLTg0",
-      "title": "Crunchyroll News Puzzles Vol. 84: Deceit Receipts and Double Triple Stacks",
-      "link": "https://crunchyroll.com/news/quizzes/2026/12/7/anime-crosswords-puzzles-vol-84",
-      "description": "Test your anime knowledge with our latest puzzle collection!",
-      "pubDate": "2026-12-07T15:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Quizzes",
-      "image": "https://a.storyblok.com/f/178900/1600x900/90b789da29/crunchyroll-news-puzzles-header.png"
-    },
-    {
-      "id": "cr-ci12aXN1YWw",
-      "title": "MASHLE: MAGIC AND MUSCLES Season 3 Anime Welcomes Back Lance Crown with New Character Trailer and Visual",
-      "link": "https://crunchyroll.com/news/latest/2026/12/7/mashle-magic-and-muscles-season-3-anime-lance-crown-character-trailer-visual",
-      "description": "The magical action series returns on January 9, 2027",
-      "pubDate": "2026-12-07T14:53:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/743cb4adc8/mashle-season-3-lance-hero.png"
-    },
-    {
-      "id": "ann-Ly4yNDQ1MzE",
-      "title": "Romelia War Chronicle ‒ Episode 10",
-      "link": "https://www.animenewsnetwork.com/review/romelia-war-chronicle/episode-10/.244531",
-      "description": "It's rare for an anime to convey so well the dramatic satisfaction of watching an entire company of troops grow, learn, and eventually rise to the occasion.",
-      "pubDate": "2026-12-07T14:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHL/cms/episode-review.5/244531/romelia-10.png.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQzOTU",
-      "title": "Korean Police Make Arrests in Crackdown on Illegal Webtoon Sites Linked to Gambling",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/korean-police-make-arrests-in-crackdown-on-illegal-webtoon-sites-linked-to-gambling/.244395",
-      "description": "Investigators found illegal webtoon sites were being used to attract visitors before directing them to gambling websites via ads",
-      "pubDate": "2026-12-07T14:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJG/cms/news.10/244395/akr20261202060900060-02-i-p4.jpg"
-    },
-    {
-      "id": "ann-cy8uMjQ0MDg2",
-      "title": "Cherry & Virgin Anime Director Is Inspired by Classic American Rom-Coms",
-      "link": "https://www.animenewsnetwork.com/interview/2026-12-07/cherry-and-virgin-anime-director-is-inspired-by-classic-american-rom-coms/.244086",
-      "description": "His recommendations included Before Sunrise, Punch-Drunk Love, When Harry Met Sally, and Chasing Amy.",
-      "pubDate": "2026-12-07T14:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIA/cms/interview/244086/kawajiri-2.jpg"
-    },
-    {
-      "id": "ann-LjI0NDU0NA",
-      "title": "WEBTOON Expands CANVAS Translation Beta to 7 Regions",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/webtoon-expands-canvas-translation-beta-to-7-regions/.244544",
-      "description": "Program allows eligible creators to make their series available in English, Spanish, French, German, Indonesian, Thai, Traditional Chinese",
-      "pubDate": "2026-12-07T13:45:00.000Z",
-      "source": "Anime News Network",
-      "category": "Comics",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJC/cms/news.8/224522/thumb_basic.png.jpg"
-    },
-    {
-      "id": "ann-MC8uMjQ0NTE0",
-      "title": "Black Clover Season 2 ‒ Episode 180",
-      "link": "https://www.animenewsnetwork.com/review/black-clover-season-2/episode-180/.244514",
-      "description": "A giant mecha-house fights a giant blob monster? In my shonen anime? Now we’re talkin’.",
-      "pubDate": "2026-12-07T13:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gMV/cms/episode-review.5/244514/black-clover-s2-e10.png.jpg"
-    },
-    {
-      "id": "ann-LjI0NDU0Mg",
-      "title": "2026 World Webtoon Festival Draws More Than 30,000 Visitors",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/2026-world-webtoon-festival-draws-more-than-30000-visitors/.244542",
-      "description": "3rd annual event featured 67 companies, organizations; showcased 200+ webtoon titles through exhibitions, pop-up stores, interactive programs",
-      "pubDate": "2026-12-07T13:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEB/cms/news.10/244542/news-261207-2-4.jpg"
-    },
-    {
-      "id": "cr-dHJhaWxlcg",
-      "title": "Doraemon the Movie: Nobita's Steam-Powered Time Machine Publishes Full Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/7/doraemon-the-movie-nobitas-steam-powered-time-machine-full-trailer",
-      "description": "46th film in series based on Fujiko F. Fujio's manga premieres on March 5, 2027",
-      "pubDate": "2026-12-07T13:01:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x539/26118404ca/doraemon_the_movie_nobitas_steam_powered_time_machine_header4.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ1NDU",
-      "title": "Web Novel, Webtoon The Wicked Queen Gets Live-Action Adaptation",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/web-novel-webtoon-the-wicked-queen-gets-live-action-adaptation/.244545",
-      "description": "Story follows romance shaped by love, hatred within imperial court",
-      "pubDate": "2026-12-07T12:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJA/cms/news.10/244545/images-10.jfif.jpeg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Toumei Otoko to Ningen Onna' Creator Begins New Manga",
-      "link": "https://myanimelist.net/news/75029998?_location=rss",
-      "description": "Iwatobineko, the creator of Toumei Otoko to Ningen Onna: Sonouchi Fuufu ni Naru Futari (The Invisible Man and His Soon-to-Be Wife) began serializing a new manga titled Ookami Onii-san to Issho on LULUVE on Monday. Iwatobineko began posting Toumei Otoko to Ningen Onna manga as a webcomic on his Twitter (now X) in March 2021. Futabasha acquired the manga in September of the same year and published the first volume in November 2021. The tenth volume was shipped on October 30. Seven Seas Entertainme...",
-      "pubDate": "2026-12-07T11:36:12.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796643182-3ba73ff4f0c32698ff91f5d996922cde.jpeg"
-    },
-    {
-      "id": "ann-ci8uMjQ0NTUw",
-      "title": "2027 Doraemon Film Reveals back number's Theme Song in Trailer",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/2027-doraemon-film-reveals-back-number-theme-song-in-trailer/.244550",
-      "description": "New poster visual also revealed",
-      "pubDate": "2026-12-07T10:38:59.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDU0Mw",
-      "title": "Crunchyroll to Stream Spy×Family Season 4, I Got a Cheat Skill in Another World Season 2, More in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/crunchyroll-to-stream-spy-family-season-4-i-got-a-cheat-skill-in-another-world-season-2-more-in-2027/.244543",
-      "description": "Service to also stream new anime Make It an Eternity, Tenkaichi: The Greatest Warrior Under the Rising Sun",
-      "pubDate": "2026-12-07T10:19:46.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu' Reveals Additional Cast, Staff, Theme Songs, First Promo",
-      "link": "https://myanimelist.net/news/75029778?_location=rss",
-      "description": "The official website of the Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu (Because I, the True Saint, Was Banished, That Country Is Done For!) television anime revealed additional cast, staff, a key visual (pictured), the theme songs, and first promotional video on Monday. The anime series adapting Shikiso Utsuzawa's fantasy romance light novel is scheduled to premiere on January 10 at 11:00 p.m. on Tokyo MX, followed by Kansai TV and BS NTV. Cast D...",
-      "pubDate": "2026-12-07T09:58:47.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796637472-ebe59627171b8803eb53519253d3255d.jpeg"
-    },
-    {
-      "id": "cr-ZXktdmlzdWFs",
-      "title": "Because I, the True Saint, was Banished, that Country is Done For! Anime Reveals Premiere Date, Theme Songs in New Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/7/because-i-the-true-saint-was-banished-that-country-is-done-for-anime-january-10-2027-release-date-trailer-key-visual",
-      "description": "Additional cast members were also revealed",
-      "pubDate": "2026-12-07T09:43:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/b22f87f5a9/because-i-the-true-saint-was-banished-that-country-is-done-for.jpg"
-    },
-    {
-      "id": "ann-LjI0NDU0Ng",
-      "title": "Cardfight!! Vanguard Veil Lift Anime Reveals Promo Video, Main Cast & Staff, Theme Song Artists, January 9 Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/cardfight-vanguard-veil-lift-anime-reveals-promo-video-main-cast-and-staff-theme-song-artists-/.244546",
-      "description": "Seiji Maeda, VTuber Sango Suo, Tomokazu Sugita, more star in new anime",
-      "pubDate": "2026-12-07T08:46:22.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LS8uMjQ0NTE5",
-      "title": "Fool Night, Firefly Wedding, The Seven Knights of the Marronnier Kingdom, 8 More Titles Nominated for 72nd Shogakukan Manga Awards",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/fool-night-firefly-wedding-the-seven-knights-of-the-marronnier-kingdom-8-more-titles-nominated-for-/.244519",
-      "description": "Someone Hertz, The Days of Diamond, Robō no Fujii, more also nominated",
-      "pubDate": "2026-12-07T07:06:48.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "cr-LWFydGlzdHM",
-      "title": "Cardfight!! Vanguard Veil Lift Anime Unveils January 9 Premiere, Trailer, Visual, Voice Cast, Theme Song Artists",
-      "link": "https://crunchyroll.com/news/latest/2026/12/7/cardfight-vanguard-veil-lift-anime-january-9-premiere-trailer-visual-main-cast-theme-song-artists",
-      "description": "Seiji Maeda voices the protagonist, Aruca Domu",
-      "pubDate": "2026-12-07T05:34:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/6640d420c2/cardfight-vanguard-veil-lift-trailer.png"
-    },
-    {
-      "id": "ann-Ly4yNDQzOTQ",
-      "title": "Hatsune Miku Retuns to Thailand for Spicy Nissin Noodles Collaboration",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-06/hatsune-miku-retuns-to-thailand-for-spicy-nissin-noodles-collaboration/.244394",
-      "description": "Latest video promotes “GEKI” (extreme) noodles",
-      "pubDate": "2026-12-07T04:59:00.000Z",
-      "source": "Anime News Network",
-      "category": "Merch",
-      "image": null
-    },
-    {
-      "id": "ann-ZC8uMjQ0NDQy",
-      "title": "PlayStation Maintains Guinness Record for 'Best-Selling Videogame Home Console Brand'",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-06/playstation-maintains-guinness-record-for-best-selling-videogame-home-console-brand/.244442",
-      "description": "From the original PlayStation to PlayStation 5, the brand has sold a whopping 561,470,000 units",
-      "pubDate": "2026-12-07T04:59:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "cr-ci12aXN1YWxz",
-      "title": "Wanpaku! Touken Ranbu Anime Reveals Main Trailer, Visuals",
-      "link": "https://crunchyroll.com/news/latest/2026/12/7/wanpaku-touken-ranbu-anime-main-trailer-visuals",
-      "description": "Fanworks-animated series will premiere on January 6, 2027",
-      "pubDate": "2026-12-07T04:15:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/aa740a5208/wanpaku-touken-ranbu-header.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ1MzU",
-      "title": "Takara Tomy Streams 2 Zoids Anime With English Subtitles in More Countries",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-06/takara-tomy-streams-2-zoids-anime-with-english-subtitles-in-more-countries/.244535",
-      "description": "Zoids: Chaotic Century, Zoids New Century /Zero available in U.S., Canada, Mexico, Australia, New Zealand",
-      "pubDate": "2026-12-07T04:06:16.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-bm5vdW5jZWQ",
-      "title": "The Cynical Knight and Gentle Princess: Building Fairy Homes and a Life Together Anime Adaptation Announced",
-      "link": "https://crunchyroll.com/news/latest/2026/12/7/the-cynical-knight-and-gentle-princess-building-fairy-homes-and-a-life-together-anime-adaptation-announced",
-      "description": "Umetaro Aoi pens the original manga",
-      "pubDate": "2026-12-07T03:01:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/6df32474bf/the-cynical-knight-and-gentle-princess-building-fairy-homes-and-a-life-together.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Manga 'Hinekure Kishi to Fuwafuwa Himesama' Receives TV Anime Adaptation",
-      "link": "https://myanimelist.net/news/75028454?_location=rss",
-      "description": "Publishing company Kadokawa announced a television anime adaptation of Umetarou Aoi's Hinekure Kishi to Fuwafuwa Himesama: Kojougurashi to Chiisana Ouchi (The Cynical Knight and Gentle Princess: Building Fairy Homes and a Life Together) manga on Monday, revealing a commemorative illustration drawn by the original creator (pictured). Aoi began serializing the slice of life fantasy manga in Monthly Shounen Gangan in November 2023. Square Enix published the fourth volume on March 12, with the...",
-      "pubDate": "2026-12-07T03:00:03.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796609587-f345a570b676e478cbb2693afca93e74.jpeg"
-    },
-    {
-      "id": "ann-Ly4yNDQ1MzY",
-      "title": "The Cynical Knight and Gentle Princess Fantasy Romance Manga Gets TV Anime",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-06/the-cynical-knight-and-gentle-princess-fantasy-romance-manga-gets-tv-anime/.244536",
-      "description": "Umetarō Aoi's story of betrothed knight & eccentric princess who build fairy homes together",
-      "pubDate": "2026-12-07T03:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Hirayasumi' Unveils Additional Staff, First Promo",
-      "link": "https://myanimelist.net/news/75028247?_location=rss",
-      "description": "The official website for the television anime adaptation of Keigo Shinzou's Hirayasumi manga revealed additional staff members and the main promotional video on Monday. The anime is scheduled to premiere on January 9 at 11:45 p.m. on NHK General TV. Staff Color Design: niko＊miko (Dark Machine: The Animation), Kanako Hayakawa CG Director: Satoi Inami (Dead Dead Demons Dededede Destruction) Director of Photography: Teppei Satou (Yubisaki to Renren) Editing: Masayuki Kurosawa (Seihantai na Kim...",
-      "pubDate": "2026-12-07T01:06:48.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796605550-61b9e1b6137a20b627c31598b7625157.jpeg"
-    },
-    {
-      "id": "ann-LjI0NDUzNA",
-      "title": "Hirayasumi Anime's Trailer Reveals Gen Hoshino's Opening Song, January 9 Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-06/hirayasumi-anime-trailer-reveals-gen-hoshino-opening-song-january-9-debut/.244534",
-      "description": "Anime streams on Netflix on same day as Japaense TV debut",
-      "pubDate": "2026-12-07T00:49:54.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
       "image": null
     }
   ]
