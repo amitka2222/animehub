@@ -1,7 +1,257 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-07T17:40:09.016Z",
+  "lastUpdated": "2026-12-08T05:49:55.787Z",
   "items": [
+    {
+      "id": "cr-bWVtYmVycw",
+      "title": "Free Fire: Daybreak Anime Announces 3 Main Cast Members",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/free-fire-daybreak-anime-main-cast-members",
+      "description": "The anime streams free on YouTube worldwide starting April 2027",
+      "pubDate": "2026-12-08T04:22:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/bd3d6dcf7f/free-fire-daybreak.png"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Light Novel 'Sekigan Sekiwan Sekkyaku no Majutsushi' Receives Anime Adaptation",
+      "link": "https://myanimelist.net/news/75032944?_location=rss",
+      "description": "Publishing company TO Books announced an anime adaptation of Suzusuke's Sekigan Sekiwan Sekkyaku no Majutsushi: Mori no Koya ni Komotteitara Haya 2000-nen. Kizukeba Majin to Yobareteita. Boku wa Tada Majutsu no Tankyuu wo Shitai dake nanoni (The One-Eyed, One-Armed, One-Legged Sorcerer) light novel on Tuesday, revealing an announcement visual (pictured above). Suzusuke originally began writing the fantasy novel on the Shousetsuka ni Narou website in October 2021, with the series also publi...",
+      "pubDate": "2026-12-08T03:59:29.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796702325-1925fb44c8d528845286db251522af78.jpeg"
+    },
+    {
+      "id": "cr-bm91bmNlZA",
+      "title": "The One-Eyed, One-Armed, One-Legged Sorcerer Anime Adaptation Announced",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/the-one-eyed-one-armed-one-legged-sorcerer-anime-adaptation-announced",
+      "description": "The series follows a powerful magician named Ains",
+      "pubDate": "2026-12-08T03:42:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1199x771/e756fa9e6d/the-one-eyed-one-armed-one-legged-sorcerer.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQ1NzY",
+      "title": "Magical Buffs Anime's Video Unveils More Cast, Ending Song, Early Netflix Debut Details",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-07/magical-buffs-anime-video-unveils-more-cast-ending-song-early-netflix-debut-details/.244576",
+      "description": "Iori Noguchi, Asuna Tomari, Aimi Ozawa join cast; Mori Calliope performs ending song \"revive\"",
+      "pubDate": "2026-12-08T03:20:15.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGE/youtube/hELUzP0tcAg.jpg"
+    },
+    {
+      "id": "cr-Zy10cmFpbGVy",
+      "title": "Magical Buffs: The Support Caster is Stronger Than He Realized! Anime Previews Mori Calliope Ending Theme Song in New Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/magical-buffs-the-support-caster-is-stronger-than-he-realized-anime-mori-calliope-ending-theme-song-trailer",
+      "description": "Crunchyroll will stream the fantasy series as it airs",
+      "pubDate": "2026-12-08T02:50:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/411e46dcfd/magical-buffs-the-support-caster-is-stronger-than-he-realized.jpg"
+    },
+    {
+      "id": "ann-LjI0NDU3NA",
+      "title": "Gachiakuta Anime's New Season 2 Video Confirms 2027 Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-07/gachiakuta-anime-new-season-2-video-confirms-2027-debut/.244574",
+      "description": "Anime's 1st season debuted in July 2025",
+      "pubDate": "2026-12-08T02:42:40.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKI/youtube/5-2WvLWOuTI.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQ1NzI",
+      "title": "Live-Action My Noisy Roommate Series Reveals Main Cast, January 24 Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-07/live-action-my-noisy-roommate-series-reveals-main-cast-january-24-debut/.244572",
+      "description": "Sōsuke Ogata, ICEx's Ryūto Yamamoto play Nijio Yūki, Osuke Kuroe",
+      "pubDate": "2026-12-08T02:39:09.000Z",
+      "source": "Anime News Network",
+      "category": "Live-Action",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJA/cms/news.10/244572/noisyroommate-cast.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made' Reveals Additional Cast, Staff, Ending Theme, Third Promo",
+      "link": "https://myanimelist.net/news/75032712?_location=rss",
+      "description": "The official website of the Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (Magical Buffs: The Support Caster Is Stronger Than He Realized!) television anime revealed additional cast, staff, the ending theme, and a third promotional video on Tuesday. The anime series adapting Haka Tokura and Shin Arakawa's action fantasy manga is scheduled to premiere on January 4 at 10:00 p.m. on Tokyo MX, followed by BS11, Hokkaido Broadcasting, and other stations. Cast Laura: Iori Noguchi (=L...",
+      "pubDate": "2026-12-08T02:22:01.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796696474-81c9a9a512a9e88143f93cda552eb95c.jpeg"
+    },
+    {
+      "id": "cr-Y29zdHVtZQ",
+      "title": "A Tale of the Secret Saint Stage Play Trailer Unveils Cast Visuals in Costume",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/a-tale-of-the-secret-saint-stage-play-trailer-cast-visuals-in-costume",
+      "description": "The play is set to run in Tokyo from January 21 to 24, 2027",
+      "pubDate": "2026-12-08T02:17:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/95ffa5a16a/a-tale-of-the-secret-saint-stage-play-header.png"
+    },
+    {
+      "id": "ann-LjI0NDU1NA",
+      "title": "Musicians Hiroyuki Sawano, Kohta Yamamoto to Play Greatest Hits from Attack on Titan Live on YouTube",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-07/musicians-hiroyuki-sawano-kohta-yamamoto-to-play-greatest-hits-from-attack-on-titan-live-on-youtube/.244554",
+      "description": "1st of 6 live videos debuts on Tuesday",
+      "pubDate": "2026-12-08T02:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH7/youtube/4vyulc_fWzQ.jpg"
+    },
+    {
+      "id": "ann-LjI0NDU3MQ",
+      "title": "Maya Miyazaki's Not a Serious Relationship Manga Gets Live-Action Series",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-07/maya-miyazaki-not-a-serious-relationship-manga-gets-live-action-series/.244571",
+      "description": "Kanna Takeuchi, EXILE's Naoto star in January 6 show about woman dating man who is actually scum",
+      "pubDate": "2026-12-08T01:19:42.000Z",
+      "source": "Anime News Network",
+      "category": "Live-Action",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI5/cms/news.10/244571/87e95a509bd40b9e8dd0a5235b1d.jpg"
+    },
+    {
+      "id": "cr-dHJhaWxlcg",
+      "title": "Gachiakuta Season 2 Anime Announces 2027 Premiere in New Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/gachiakuta-season-2-anime-2027-premiere-new-trailer",
+      "description": "Crunchyroll will stream the new season as it airs",
+      "pubDate": "2026-12-08T01:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/af99a85942/gachiakuta-season2-trailer.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Wanpaku! Touken Ranbu' Unveils Cast Members, First Promo",
+      "link": "https://myanimelist.net/news/75032533?_location=rss",
+      "description": "The official X account for the Wanpaku! Touken Ranbu television anime unveiled the cast members, a key visual (pictured), and the first promotional video on Monday. The anime series, based on the character project designed and produced by Sanrio for the Touken Ranbu Online game, will premiere on January 6 at 9:54 p.m. on Tokyo MX. Cast Munechika Mikazuki: Kousuke Toriumi (Yowamushi Pedal) Kogitsunemaru: Takashi Kondou (Katekyou Hitman Reborn!) Taikogane Sadamune: Kouji Takahashi (Seikoku no Drag...",
+      "pubDate": "2026-12-08T00:55:44.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796691304-a25ad35774995a4d9202afd00c837704.jpeg"
+    },
+    {
+      "id": "cr-Zy10cmFpbGVy",
+      "title": "BLESS Anime Previews tuki. Opening Theme Song in New Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/bless-anime-opening-theme-song-trailer",
+      "description": "Crunchyroll will stream the drama series as it airs",
+      "pubDate": "2026-12-08T00:55:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1280x720/409bd159d6/bless.jpg"
+    },
+    {
+      "id": "cr-LW9mZmljZQ",
+      "title": "Japan Box Office: Godzilla Minus Zero Moves to No. 3 in 5th Weekend",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/godzilla-minus-zero-number-3-5th-weekend-japan-box-office",
+      "description": "Onee-chan no Midori-kun live-action film debuts in fifth",
+      "pubDate": "2026-12-08T00:48:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/b7e3a49310/godzilla-minus-zero.png"
+    },
+    {
+      "id": "ann-Ly4yNDQ1NjM",
+      "title": "Bless TV Anime's 2nd Promo Video Reveals Opening Theme Song by tuki.",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-07/bless-tv-anime-2nd-promo-video-reveals-opening-theme-song-by-tuki/.244563",
+      "description": "Anime premieres on January 8",
+      "pubDate": "2026-12-07T23:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g9C/cms/news.9/241697/bless-kv.jfif.jpeg"
+    },
+    {
+      "id": "ann-LjI0NDU2NA",
+      "title": "Stranger Than Heaven Game Reveals Final Story Trailer, Teases Major Announcement on December 17",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-07/stranger-than-heaven-game-reveals-final-story-trailer-teases-major-announcement-on-december-17/.244564",
+      "description": "Game launches on January 15 for Xbox Series X|S, PlayStation 5, PC via Steam",
+      "pubDate": "2026-12-07T23:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY6/youtube/9aCpYTMD5Xw.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQ1NjI",
+      "title": "Mapollo 3 Launches New Romantic Comedy Manga on December 14",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-07/mapollo-3-launches-new-romantic-comedy-manga-on-december-14/.244562",
+      "description": "Series to debut on Shonen Jump+",
+      "pubDate": "2026-12-07T22:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH9/cms/news.10/244562/hy7h2nvboaatca0.jpg"
+    },
+    {
+      "id": "ann-LjI0NDUzMw",
+      "title": "Japan Times: Japanese Government Confirms Dissolution of Cool Japan Fund by 2028",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-07/japan-times-japanese-government-confirms-dissolution-of-cool-japan-fund-by-2028/.244533",
+      "description": "Fund to promote Japanese culture abroad amassed 54 billion yen in losses since 2013",
+      "pubDate": "2026-12-07T21:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Industry",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news/68683/img_01.png.jpg"
+    },
+    {
+      "id": "ann-LjI0NDU1Nw",
+      "title": "Ranma ½ Season 3 ‒ Episode 10",
+      "link": "https://www.animenewsnetwork.com/review/ranma-season-3/episode-10/.244557",
+      "description": "Cultured fans unite in joy, for the purple-haired goddess Shampoo has returned!",
+      "pubDate": "2026-12-07T20:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g6A/cms/episode-review.5/244557/ranma-10.1.png.jpg"
+    },
+    {
+      "id": "ann-MC8uMjQ0NTU1",
+      "title": "From Far Away ‒ Episode 10",
+      "link": "https://www.animenewsnetwork.com/review/from-far-away/episode-10/.244555",
+      "description": "Without Gaya, Izark really might have killed Noriko back in the forest.",
+      "pubDate": "2026-12-07T19:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKK/cms/episode-review.5/244555/far-away-10.png.jpg"
+    },
+    {
+      "id": "ann-cy8uMjQ0NTU4",
+      "title": "Godzilla Minus Zero, All of a Sudden Films Receive Golden Globes Nominations",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-07/godzilla-minus-zero-all-of-a-sudden-films-receive-golden-globes-nominations/.244558",
+      "description": "No anime nominated for Golden Globes this year",
+      "pubDate": "2026-12-07T19:02:48.000Z",
+      "source": "Anime News Network",
+      "category": "Live-Action",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g82/cms/news.9/239467/bafkreieus7mvngxcunaow4evfcbc7skdfjw4wy5w4mmtqdxj6alchyvpie.webp"
+    },
+    {
+      "id": "ann-Ly4yNDQ1NDA",
+      "title": "A Certain Dark Item ‒ Episodes 8-9",
+      "link": "https://www.animenewsnetwork.com/review/a-certain-dark-item/episodes-8-9/.244540",
+      "description": "Just like with Mugino, Enemy ITEM underestimates Choubi—and it's a mistake that may cost them everything.",
+      "pubDate": "2026-12-07T18:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHC/cms/episode-review.5/244540/dark-item-08-09.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQ1Mjg",
+      "title": "K Manga Adds The Academy's Strongest Healer Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-07/k-manga-adds-the-academy-strongest-healer-manga/.244528",
+      "description": "Series launched on April 18",
+      "pubDate": "2026-12-07T18:15:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gS6/cms/news.10/244528/hyl3urrakaamusi.jpg"
+    },
+    {
+      "id": "ann-dC8uMjQ0NTU5",
+      "title": "Free Fire: Daybreak Anime Reveals Main Cast",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-07/free-fire-daybreak-anime-reveals-main-cast/.244559",
+      "description": "Kana Ichinose, Karin Nanao, Seiichiro Yamashita star in April 2027 anime",
+      "pubDate": "2026-12-07T18:14:56.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKC/cms/news.9/239972/free-fire-daybreak.jfif.jpeg"
+    },
     {
       "id": "ann-MS8uMjQ0NTM3",
       "title": "Overgeared ‒ Episode 11",
@@ -200,7 +450,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-07T10:38:59.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g0K/cms/news.10/244550/doraemon-2027-kv.jfif.jpeg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDU0Mw",
@@ -210,7 +460,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-07T10:19:46.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG1/cms/news.10/242845/cheat.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -240,7 +490,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-07T08:46:22.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFC/cms/news.10/244546/veil.jpg"
+      "image": null
     },
     {
       "id": "ann-LS8uMjQ0NTE5",
@@ -250,7 +500,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-07T07:06:48.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE2/encyc/A27720-1323894623.1680317126.jpg"
+      "image": null
     },
     {
       "id": "cr-LWFydGlzdHM",
@@ -270,7 +520,17 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-07T04:59:00.000Z",
       "source": "Anime News Network",
       "category": "Merch",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGL/youtube/0GsowuuIuE8.jpg"
+      "image": null
+    },
+    {
+      "id": "ann-ZC8uMjQ0NDQy",
+      "title": "PlayStation Maintains Guinness Record for 'Best-Selling Videogame Home Console Brand'",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-06/playstation-maintains-guinness-record-for-best-selling-videogame-home-console-brand/.244442",
+      "description": "From the original PlayStation to PlayStation 5, the brand has sold a whopping 561,470,000 units",
+      "pubDate": "2026-12-07T04:59:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": null
     },
     {
       "id": "cr-ci12aXN1YWxz",
@@ -290,7 +550,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-07T04:06:16.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/cms/news.9/236141/zoids.jpg"
+      "image": null
     },
     {
       "id": "cr-bm5vdW5jZWQ",
@@ -320,7 +580,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-07T03:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJC/cms/news.10/244536/umetaroaoi-illust.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -340,266 +600,6 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-07T00:49:54.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/youtube/asnBHC6MX7U.jpg"
-    },
-    {
-      "id": "cr-bi10cmFpbGVy",
-      "title": "Hirayasumi Anime Unveils January 9, 2027 Premiere, Gen Hoshino Opening Song in Main Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/7/hirayasumi-anime-january-9-2027-premiere-main-trailer",
-      "description": "Kei Suezawa is in charge of directing, series composition and screenplay",
-      "pubDate": "2026-12-07T00:39:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/f00186a3b4/hirayasumi-main-trailer.png"
-    },
-    {
-      "id": "ann-ZS8uMjQ0NTI2",
-      "title": "Dead Account Manga Enters Hiatus Due to Parental Leave",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-06/dead-account-manga-enters-hiatus-due-to-parental-leave/.244526",
-      "description": "Shizumu Watanabe aims to resume series in February",
-      "pubDate": "2026-12-07T00:15:13.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA9/cms/news.10/244526/hyto1kwbmaa6lfw2.jpeg"
-    },
-    {
-      "id": "ann-YS8uMjQ0NTI1",
-      "title": "Super Psychic Policeman Chojo Anime Casts Jun Fukuyama",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-06/super-psychic-policeman-chojo-anime-casts-jun-fukuyama/.244525",
-      "description": "Fukuyama plays protagonist of creator's Samon the Summoner manga",
-      "pubDate": "2026-12-06T23:51:24.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gAC/cms/news.10/244525/chojun-ep10.jpg"
-    },
-    {
-      "id": "ann-LjI0NDUzMA",
-      "title": "Spy×Family Anime Season 4 Streams Teaser",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-06/spy-family-anime-season-4-streams-teaser/.244530",
-      "description": "New season airs in 2027",
-      "pubDate": "2026-12-06T23:41:17.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHJ/youtube/6ssyGUZNrEk.jpg"
-    },
-    {
-      "id": "cr-LXN0cmVhbQ",
-      "title": "Crunchyroll to Stream SPY x FAMILY Season 4, I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season and More",
-      "link": "https://crunchyroll.com/news/announcements/2026/12/6/spy-x-family-season-4-i-got-a-cheat-skill-in-another-world-season-2-crunchyroll-stream",
-      "description": "The announcement follows Crunchyroll’s panel at CCXP Brazil",
-      "pubDate": "2026-12-06T17:45:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Announcements",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/58004bdd54/i-got-a-cheat-skill-season-2-kv-wide.png"
-    },
-    {
-      "id": "cr-LXZpc3VhbA",
-      "title": "New Galaxy Express 999 Anime Film Reveals Teaser Visual",
-      "link": "https://crunchyroll.com/news/latest/2026/12/6/new-galaxy-express-999-anime-movie-teaser-visual",
-      "description": "Toei Animation animates latest adaptation based on Leiji Matsumoto's manga",
-      "pubDate": "2026-12-06T17:34:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/2e485d85f0/999-logo.jpg"
-    },
-    {
-      "id": "cr-ZXItdmlzdWFs",
-      "title": "Undead Unluck Season 2 Anime Confirms 2028 Premiere with Super Teaser Visual",
-      "link": "https://crunchyroll.com/news/latest/2026/12/6/undead-unluck-season-2-anime-2028-premiere-super-teaser-visual",
-      "description": "The continuation was announced earlier this year",
-      "pubDate": "2026-12-06T16:21:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/750x422/cb2caa2aa4/undead-unluck_chara0.jpeg"
-    },
-    {
-      "id": "cr-bm91bmNlZA",
-      "title": "ONE PIECE Mini-Anime CHOPPER's Season 2 Announced",
-      "link": "https://crunchyroll.com/news/latest/2026/12/6/one-piece-mini-anime-choppers-season-2-announced",
-      "description": "A teaser visual depicts the Straw Hat Pirates' reindeer medic",
-      "pubDate": "2026-12-06T16:09:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x973/339ef6cffb/chopper-ikue-otani.png"
-    },
-    {
-      "id": "cr-dXMtcXVpeg",
-      "title": "How Well Do You Know Beerus, the God of Destruction?",
-      "link": "https://crunchyroll.com/news/quizzes/2026/12/6/dragon-ball-super-beerus-quiz",
-      "description": "Are you an expert on the God of Destruction?",
-      "pubDate": "2026-12-06T16:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Quizzes",
-      "image": "https://a.storyblok.com/f/178900/960x540/aa07f21116/dragon-ball-super-beerus.png"
-    },
-    {
-      "id": "ann-LjI0NDUyNA",
-      "title": "Undead Unluck Anime Season 2 to Air in 2028",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-06/undead-unluck-anime-season-2-to-air-in-2028/.244524",
-      "description": "The official website for the television anime of Yoshifumi Tozuka's Undead Unluck manga posted an early teaser visual for the second anime season on Monday....",
-      "pubDate": "2026-12-06T15:18:12.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/news.10/244524/visual06-full.jpg"
-    },
-    {
-      "id": "ann-ZC8uMjQ0NDY1",
-      "title": "Cover Corporation Invests in Korean Virtual Idol Agency VRECORD",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-06/cover-corporation-invests-in-korean-virtual-idol-agency-vrecord/.244465",
-      "description": "VRECORD's virtual idol group MW:MEU has 200,000+ subscribers on YouTube",
-      "pubDate": "2026-12-06T14:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLG/cms/news.10/244465/hxzl2jgagaauehz.jfif.jpeg"
-    },
-    {
-      "id": "cr-LXRyYWlsZXI",
-      "title": "Bride of the Barrier Master Anime Publishes Shikigami Character Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/6/bride-of-the-barrier-master-anime-shikigami-character-trailer",
-      "description": "Fantasy light novel adaptation premieres on January 6",
-      "pubDate": "2026-12-06T13:09:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/494b47b07c/bride_of_the_barrier_master_shikigami_header.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ1MTg",
-      "title": "Darkroom Streams The Piano Forest Anime Film",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-06/darkroom-streams-the-piano-forest-anime-film/.244518",
-      "description": "Film adaptation of Makoto Isshiki's manga premiered in Japan in 2007",
-      "pubDate": "2026-12-06T12:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-cy10cmFpbGVy",
-      "title": "The Fledgling Demon Lord's Starter Shop Anime Reveals Premiere Date, Theme Songs in New Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/6/the-fledgling-demon-lords-starter-shop-anime-january-4-2027-release-date-theme-songs-trailer",
-      "description": "Jun Taira directs the fantasy series at studio project No.9",
-      "pubDate": "2026-12-06T11:50:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/bddfcf88a9/the-fledling-demon-lords-starter-shop.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Kininatteru Hito ga Otoko ja Nakatta' Reveals Additional Staff, Ending Theme, Main Promo",
-      "link": "https://myanimelist.net/news/75025679?_location=rss",
-      "description": "The livestream event for the television anime adaptation of Sumiko Arai's Kininatteru Hito ga Otoko ja Nakatta (The Guy She Was Interested in Wasn't a Guy at All) manga revealed additional staff, ending theme, and the main promotional video on Sunday. The anime is scheduled to premiere on January 8 at 11:00 p.m. on NTV's Friday Anime Night timeslot. Staff Design Works: Ukia, Akane Idota (Mahou Shoujo Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance sub-character design), Natsumi Yamash...",
-      "pubDate": "2026-12-06T11:29:31.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796556504-cd307f7d8d5af34e8cacde5046492b64.jpeg"
-    },
-    {
-      "id": "cr-LXRyYWlsZXI",
-      "title": "The Guy She Was Interested In Wasn't a Guy at All Anime Releases Main Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/6/the-guy-she-was-interested-in-wasnt-a-guy-at-all-anime-main-trailer",
-      "description": "Crunchyroll will stream the series when it premieres next year",
-      "pubDate": "2026-12-06T10:48:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/379cbdbc6d/the-guy-she-was-interested-in-wasnt-a-guy-at-all.jpg"
-    },
-    {
-      "id": "ann-LjI0NDUwNQ",
-      "title": "Hollywood Reporter: Ichi the Killer Has AI-Animated Adaptation in Development",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-06/hollywood-reporter-ichi-the-killer-has-ai-animated-adaptation-in-development/.244505",
-      "description": "Staff plan to use AI tools at every step of production",
-      "pubDate": "2026-12-06T10:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDUwOA",
-      "title": "Kemono Jihen Manga Ends in 2 Chapters",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-06/kemono-jihen-manga-ends-in-2-chapters/.244508",
-      "description": "Series debuted in December 2016",
-      "pubDate": "2026-12-06T08:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-cy8uMjQ0NTA5",
-      "title": "Digimon Story: Time Stranger, Resident Evil Requiem, More Games Win 2026 PlayStation Partner Awards",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-06/digimon-story-time-stranger-resident-evil-requiem-more-games-win-2026-playstation-partner-awards/.244509",
-      "description": "Crimson Desert, Nioh 3, Onimusha: Way of the Sword, more also win awards",
-      "pubDate": "2026-12-06T06:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDUxNw",
-      "title": "One Piece Spinoff Mini-Anime Chopper's Gets 2nd Season",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-06/one-piece-spinoff-mini-anime-chopper-gets-2nd-season/.244517",
-      "description": "1st season debuted on January 5",
-      "pubDate": "2026-12-06T05:50:59.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDQ0ODI",
-      "title": "Look Stylish in Sailor Moon's New Global Apparel Brand",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-05/look-stylish-in-sailor-moon-new-global-apparel-brand/.244482",
-      "description": "It's time to “moon prism power makeup!”",
-      "pubDate": "2026-12-06T04:59:00.000Z",
-      "source": "Anime News Network",
-      "category": "Merch",
-      "image": null
-    },
-    {
-      "id": "ann-ZS8uMjQ0NTE2",
-      "title": "Free Fire: Daybreak Anime Will Stream Worldwide for Free on YouTube",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-05/free-fire-daybreak-anime-will-stream-worldwide-for-free-on-youtube/.244516",
-      "description": "Series debuts in April 2027",
-      "pubDate": "2026-12-06T04:30:59.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Maiden Blood' Reveals Additional Cast, First Promo for Spring 2027",
-      "link": "https://myanimelist.net/news/75024872?_location=rss",
-      "description": "The official website of the original television anime Maiden Blood revealed additional cast, a key visual (pictured), and the first promotional video on Saturday. The anime is scheduled to premiere on the Animeism programming block in April 2027. Cast Taya: Hina Kino (Kusuriya no Hitorigoto) Sabine: Ami Koshimizu (Danganronpa 3: The End of Kibougamine Gakuen - Zetsubou-hen) David: Kenta Miyake (Berserk) Seiji Kishi (Angel Beats!) is directing the anime at Polygon Pictures. Makoto Uezu (Akame ga...",
-      "pubDate": "2026-12-06T04:09:58.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796529865-f9cf13a25cfc7c481857f6208bbebc5b.jpeg"
-    },
-    {
-      "id": "ann-by8uMjQ0NTE1",
-      "title": "Maiden Blood Original Anime Reveals April Debut, More Cast in Video",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-05/maiden-blood-original-anime-reveals-april-debut-more-cast-in-video/.244515",
-      "description": "Hina Kino, Ami Koshimizu, Kenta Miyake join cast",
-      "pubDate": "2026-12-06T04:03:58.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-b25hbC1jYXN0",
-      "title": "Maiden Blood Anime Releases New Trailer, Key Visual",
-      "link": "https://crunchyroll.com/news/latest/2026/12/6/maiden-blood-anime-april-2027-release-date-trailer-key-visual-additional-cast",
-      "description": "The original action fantasy series is now slated for April 2027",
-      "pubDate": "2026-12-06T03:27:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/9b7f1d22be/maiden-blood.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ1MDc",
-      "title": "That Time I Got Reincarnated as a Slime Side Story Novels Delayed to February 27",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-05/that-time-i-got-reincarnated-as-a-slime-side-story-novels-delayed-to-february-27/.244507",
-      "description": "Rimuru no Yūga na Dassō-geki originally slated for 2026",
-      "pubDate": "2026-12-06T02:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Novels",
       "image": null
     }
   ]
