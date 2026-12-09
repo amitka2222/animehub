@@ -1,7 +1,177 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-08T17:16:58.519Z",
+  "lastUpdated": "2026-12-09T02:56:47.639Z",
   "items": [
+    {
+      "id": "cr-ZXN0LXZpZGVv",
+      "title": "SPYAIR Shares \"BEST OF ANIME\" Compilation Album Special Animation Digest Video",
+      "link": "https://crunchyroll.com/news/latest/2026/12/9/spyair-best-of-anime-compilation-album-special-animated-digest-video",
+      "description": "The album includes their 17 anime theme songs from 2010-2026",
+      "pubDate": "2026-12-09T02:18:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/98912363cb/spyair-best-of-anime-mv.png"
+    },
+    {
+      "id": "ann-Ly4yNDQ2MDg",
+      "title": "The Seven Deadly Sins: Four Knights of the Apocalypse Manga to Enter Final Arc",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/the-seven-deadly-sins-four-knights-of-the-apocalypse-manga-to-enter-final-arc/.244608",
+      "description": "Sequel series teases start of final arc on December 23",
+      "pubDate": "2026-12-09T01:38:53.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG6/cms/news.5/185458/four-knights-01.jpeg"
+    },
+    {
+      "id": "cr-bi1hZGRlZA",
+      "title": "Corpse Party II: Darkness Distortion Delayed, Switch 2 Version Added",
+      "link": "https://crunchyroll.com/news/latest/2026/12/9/corpse-party-ii-darkness-distortion-delayed-switch-2-version-added",
+      "description": "Sequel now set to launch on July 22, 2027",
+      "pubDate": "2026-12-09T01:22:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/9af0acdfa2/corpse-party-2-date.jpg"
+    },
+    {
+      "id": "cr-ZS1ncm9zcw",
+      "title": "Rascal Does Not Dream of a Dear Friend Anime Film Scores Franchise's Highest Box Office Gross",
+      "link": "https://crunchyroll.com/news/latest/2026/12/9/rascal-does-not-dream-of-a-dear-friend-anime-film-franchise-highest-box-office-gross",
+      "description": "Crunchyroll and Sony Pictures will release the film in the US, Canada and Australia in February 2027",
+      "pubDate": "2026-12-09T01:15:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/01cc280696/rascal-does-not-dream-of-a-dear-friend.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQ2MDM",
+      "title": "Corpse Party II: Darkness Distortion Game Gets Delay to July 22, New Switch 2 Version",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/corpse-party-ii-darkness-distortion-game-gets-delay-to-july-22-new-switch-2-version/.244603",
+      "description": "Game launches for Switch, PS4, PS5, PC with digital Switch 2 release on same day",
+      "pubDate": "2026-12-09T01:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g5C/youtube/JZHILWGkHU0.jpg"
+    },
+    {
+      "id": "ann-YS8uMjQ0NTc5",
+      "title": "The Invisible Man and His Soon-to-Be Wife's Iwatobineko Launches New Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/the-invisible-man-and-his-soon-to-be-wife-iwatobineko-launches-new-manga/.244579",
+      "description": "Ōkami Onii-san to Issho manga launched on Monday",
+      "pubDate": "2026-12-09T00:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gB2/cms/news.10/244579/ookami.jpg"
+    },
+    {
+      "id": "cr-LTEwLXJlY2Fw",
+      "title": "The Apothecary Diaries Season 3, Episode 10 Recap, “The Western Capital”",
+      "link": "https://crunchyroll.com/news/features/2026/12/8/the-apothecary-diaries-season-3-episode-10-recap",
+      "description": "Not so quiet on the Western front",
+      "pubDate": "2026-12-08T23:30:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Features",
+      "image": "https://a.storyblok.com/f/178900/960x540/9ec3117fb0/the-apothecary-diaries-season-3-episode-10.jpg"
+    },
+    {
+      "id": "ann-LjI0NDYwMg",
+      "title": "Puzzle & Dragons Franchise Gets First PC Spinoff Game Task Bar & Dragons",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/puzzle-and-dragons-franchise-gets-first-pc-spinoff-game-task-bar-and-dragons/.244602",
+      "description": "Trailer streamed for idle defense game launches in early access for PC on December 23",
+      "pubDate": "2026-12-08T23:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG6/youtube/BdbUGu9g4Hw.jpg"
+    },
+    {
+      "id": "ann-Mi8uMjQ0NTcz",
+      "title": "Voice Actor Jun Hazumi Dies at 92",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/voice-actor-jun-hazumi-dies-at-92/.244573",
+      "description": "Played Hārī in Jungle Emperor Leo, Jesus in The Flying House, Kiyoteru Kai in Patlabor",
+      "pubDate": "2026-12-08T22:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "People",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI2/cms/news.10/244573/junhazumi.jpg"
+    },
+    {
+      "id": "ann-ZS8uMjQ0NTY2",
+      "title": "Good Smile Company Partially Restores Account Logins Following Data Breach of Online Store",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/good-smile-company-partially-restores-account-logins-following-data-breach-of-online-store/.244566",
+      "description": "Store reopens logins after unauthorized 3rd party gained access to users' information on October 23",
+      "pubDate": "2026-12-08T21:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Industry",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIH/cms/news.9/232514/goodsmile.jpg"
+    },
+    {
+      "id": "ann-LjI0NDU4NA",
+      "title": "Ghost of Tsushima: Legends Anime Reveals Teaser Trailer, New Cast Member",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/ghost-of-tsushima-legends-anime-reveals-teaser-trailer-new-cast-member/.244584",
+      "description": "Kappei Yamaguchi joins cast of 2028 anime",
+      "pubDate": "2026-12-08T21:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gMH/youtube/89kQ5xHDfhM.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQ2MDU",
+      "title": "Godzilla x Kong: Supernova Film Unveils Teaser Trailer",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/godzilla-x-kong-supernova-film-unveils-teaser-trailer/.244605",
+      "description": "Film opens on March 26, 2027",
+      "pubDate": "2026-12-08T20:45:00.000Z",
+      "source": "Anime News Network",
+      "category": "Live-Action",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gQ5/youtube/7-H5jiGZeTM.jpg"
+    },
+    {
+      "id": "ann-LjI0NDYwMQ",
+      "title": "Strangers Publishing Licenses Hitomoji Tatsumi's Dragon Hunters and Other Stories Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/strangers-publishing-licenses-hitomoji-tatsumi-dragon-hunters-and-other-stories-manga/.244601",
+      "description": "Book with 3 stories launches in English in spring 2027",
+      "pubDate": "2026-12-08T20:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIO/cms/news.10/244601/bafkreicpzsbhq5oakfkn47zk56fiejemmuwkgwgu5zchipmkgwxjhpctwq.webp"
+    },
+    {
+      "id": "ann-cy8uMjQ0NTk2",
+      "title": "Live-Action One Piece Series Season 2 Nominated for Multiple Awards at Children's & Family Emmys",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/live-action-one-piece-series-season-2-nominated-for-multiple-awards-at-children-and-family-emmys/.244596",
+      "description": "Iñaki Godoy, \"Am I Enough (Tony Tony Chopper)\" song also earn nominations for series' 2nd season",
+      "pubDate": "2026-12-08T19:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Live-Action",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH0/cms/news.9/233997/live-action-one-piece-season-2-visual.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQ1OTk",
+      "title": "GKIDS Acquires ghost – end of night Anime Film",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-08/gkids-acquires-ghost-end-of-night-anime-film/.244599",
+      "description": "Shingo Natsume, Madhouse's film opens in Japan on February 11",
+      "pubDate": "2026-12-08T18:30:16.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFK/cms/news.9/239177/ghostkey.jpg"
+    },
+    {
+      "id": "cr-LXBvc3Rlcg",
+      "title": "Godzilla x Kong: Supernova Film Reveals Teaser Trailer, Poster",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/godzilla-kong-supernova-teaser-trailer-poster",
+      "description": "Latest entry in Legendary's “MonsterVerse” series hits theaters on March 26, 2027",
+      "pubDate": "2026-12-08T17:59:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1280x720/d07c8f117d/godzilla_x_kong_supernova_teaser_header.jpg"
+    },
+    {
+      "id": "cr-YW1hZ3VjaGk",
+      "title": "Ghost of Tsushima Legends Anime First Look Trailer Revealed",
+      "link": "https://crunchyroll.com/news/latest/2026/12/8/ghost-of-tsushima-legends-anime-first-look-trailer-kappei-yamaguchi",
+      "description": "Kappei Yamaguchi joins the Japanese cast",
+      "pubDate": "2026-12-08T17:32:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/c87be37182/ghost-of-tsushima-legends-pv.png"
+    },
     {
       "id": "cr-bi1jb3BpZXM",
       "title": "Onimusha: Way of the Sword Surpasses 2 Million Copies Sold",
@@ -380,7 +550,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-08T01:19:42.000Z",
       "source": "Anime News Network",
       "category": "Live-Action",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI5/cms/news.10/244571/87e95a509bd40b9e8dd0a5235b1d.jpg"
+      "image": null
     },
     {
       "id": "cr-dHJhaWxlcg",
@@ -430,176 +600,6 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-07T23:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g9C/cms/news.9/241697/bless-kv.jfif.jpeg"
-    },
-    {
-      "id": "ann-LjI0NDU2NA",
-      "title": "Stranger Than Heaven Game Reveals Final Story Trailer, Teases Major Announcement on December 17",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/stranger-than-heaven-game-reveals-final-story-trailer-teases-major-announcement-on-december-17/.244564",
-      "description": "Game launches on January 15 for Xbox Series X|S, PlayStation 5, PC via Steam",
-      "pubDate": "2026-12-07T23:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY6/youtube/9aCpYTMD5Xw.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ1NjI",
-      "title": "Mapollo 3 Launches New Romantic Comedy Manga on December 14",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/mapollo-3-launches-new-romantic-comedy-manga-on-december-14/.244562",
-      "description": "Series to debut on Shonen Jump+",
-      "pubDate": "2026-12-07T22:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH9/cms/news.10/244562/hy7h2nvboaatca0.jpg"
-    },
-    {
-      "id": "ann-LjI0NDUzMw",
-      "title": "Japan Times: Japanese Government Confirms Dissolution of Cool Japan Fund by 2028",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/japan-times-japanese-government-confirms-dissolution-of-cool-japan-fund-by-2028/.244533",
-      "description": "Fund to promote Japanese culture abroad amassed 54 billion yen in losses since 2013",
-      "pubDate": "2026-12-07T21:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Industry",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news/68683/img_01.png.jpg"
-    },
-    {
-      "id": "ann-LjI0NDU1Nw",
-      "title": "Ranma ½ Season 3 ‒ Episode 10",
-      "link": "https://www.animenewsnetwork.com/review/ranma-season-3/episode-10/.244557",
-      "description": "Cultured fans unite in joy, for the purple-haired goddess Shampoo has returned!",
-      "pubDate": "2026-12-07T20:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g6A/cms/episode-review.5/244557/ranma-10.1.png.jpg"
-    },
-    {
-      "id": "ann-MC8uMjQ0NTU1",
-      "title": "From Far Away ‒ Episode 10",
-      "link": "https://www.animenewsnetwork.com/review/from-far-away/episode-10/.244555",
-      "description": "Without Gaya, Izark really might have killed Noriko back in the forest.",
-      "pubDate": "2026-12-07T19:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKK/cms/episode-review.5/244555/far-away-10.png.jpg"
-    },
-    {
-      "id": "ann-cy8uMjQ0NTU4",
-      "title": "Godzilla Minus Zero, All of a Sudden Films Receive Golden Globes Nominations",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/godzilla-minus-zero-all-of-a-sudden-films-receive-golden-globes-nominations/.244558",
-      "description": "No anime nominated for Golden Globes this year",
-      "pubDate": "2026-12-07T19:02:48.000Z",
-      "source": "Anime News Network",
-      "category": "Live-Action",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g82/cms/news.9/239467/bafkreieus7mvngxcunaow4evfcbc7skdfjw4wy5w4mmtqdxj6alchyvpie.webp"
-    },
-    {
-      "id": "ann-Ly4yNDQ1NDA",
-      "title": "A Certain Dark Item ‒ Episodes 8-9",
-      "link": "https://www.animenewsnetwork.com/review/a-certain-dark-item/episodes-8-9/.244540",
-      "description": "Just like with Mugino, Enemy ITEM underestimates Choubi—and it's a mistake that may cost them everything.",
-      "pubDate": "2026-12-07T18:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHC/cms/episode-review.5/244540/dark-item-08-09.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ1Mjg",
-      "title": "K Manga Adds The Academy's Strongest Healer Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/k-manga-adds-the-academy-strongest-healer-manga/.244528",
-      "description": "Series launched on April 18",
-      "pubDate": "2026-12-07T18:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gS6/cms/news.10/244528/hyl3urrakaamusi.jpg"
-    },
-    {
-      "id": "ann-dC8uMjQ0NTU5",
-      "title": "Free Fire: Daybreak Anime Reveals Main Cast",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/free-fire-daybreak-anime-reveals-main-cast/.244559",
-      "description": "Kana Ichinose, Karin Nanao, Seiichiro Yamashita star in April 2027 anime",
-      "pubDate": "2026-12-07T18:14:56.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKC/cms/news.9/239972/free-fire-daybreak.jfif.jpeg"
-    },
-    {
-      "id": "ann-MS8uMjQ0NTM3",
-      "title": "Overgeared ‒ Episode 11",
-      "link": "https://www.animenewsnetwork.com/review/overgeared/episode-11/.244537",
-      "description": "Despite how fun “Grid Fights a Pope” sounds on paper, this is probably Overgeared's dullest episode to date.",
-      "pubDate": "2026-12-07T17:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDQ1Mzg",
-      "title": "Toho International Acquires Strangely Compelling Multimedia Localization Company",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/toho-international-acquires-strangely-compelling-multimedia-localization-company/.244538",
-      "description": "Company has worked on localization for numerous media companies in both Japan, U.S.",
-      "pubDate": "2026-12-07T17:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Industry",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0MzU5OA",
-      "title": "Ninja vs. Gokudo Anime Series Review",
-      "link": "https://www.animenewsnetwork.com/review/ninja-vs-gokudo/anime-series/.243598",
-      "description": "This series feels like the anime equivalent of a B-movie in ways not every viewer will appreciate, but some will find it charming.",
-      "pubDate": "2026-12-07T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-OS8uMjQ0NTMy",
-      "title": "Blue Box Season 2 ‒ Episode 9",
-      "link": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-9/.244532",
-      "description": "It's such a quintessentially romantic moment: A sleepy loved-one suddenly decides that your body is their pillow, and no amount of physical discomfort or slowly dwindling blood circulation can justify disturbing their slumber.",
-      "pubDate": "2026-12-07T16:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDQ1MjE",
-      "title": "Japanese Animation TV Ranking, November 23-29",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/japanese-animation-tv-ranking-november-23-29/.244521",
-      "description": "The Apothecary Diaries season 3 earns 3.9% rating, The Vermilion Mask earns 3.1% rating",
-      "pubDate": "2026-12-07T16:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDUzOQ",
-      "title": "Devils' Crest ‒ Episodes 5-6",
-      "link": "https://www.animenewsnetwork.com/review/devils-crest/episodes-5-6/.244539",
-      "description": "These two episodes lay out the four major threats facing our heroes.",
-      "pubDate": "2026-12-07T15:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-bWluYXRpb24",
-      "title": "Godzilla Minus Zero Receives Golden Globe Nomination for Cinematic and Box Office Achievement",
-      "link": "https://crunchyroll.com/news/latest/2026/12/7/godzilla-minus-zero-golden-globe-nomination",
-      "description": "The film will be up against Spider-Man: Brand New Day, The Odyssey and others",
-      "pubDate": "2026-12-07T15:29:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/d572dc819f/godzilla-minus-zero-pf.jpg"
-    },
-    {
-      "id": "ann-LjI0NDUyMA",
-      "title": "Japan's Video Game Rankings, November 23-29",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-07/japan-video-game-rankings-november-23-29/.244520",
-      "description": "Grand Theft Auto VI stays at #1 for 2nd week; Expelled From Paradise: The Stellar Angel for Switch debuts at #6",
-      "pubDate": "2026-12-07T15:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
       "image": null
     }
   ]
