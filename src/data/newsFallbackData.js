@@ -1,7 +1,137 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-11T22:31:08.171Z",
+  "lastUpdated": "2026-12-12T12:36:37.047Z",
   "items": [
+    {
+      "id": "ann-dC8uMjQ0NzE4",
+      "title": "The Cat and the Dragon Season 2's 2nd Video Unveils More Cast, January 9 TV Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
+      "description": "Miharu Hanai, Anji Iwata, Kujira, Rikako Aikawa, Ken Narita join cast",
+      "pubDate": "2026-12-12T11:34:05.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKK/youtube/PPBZK_tA8C0.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Neko to Ryuu 2nd Season' Unveils Additional Cast, Ending Theme, Second Promo",
+      "link": "https://myanimelist.net/news/75047797?_location=rss",
+      "description": "The official website for the Neko to Ryuu (The Cat and the Dragon) television anime unveiled additional cast, ending theme song, and the second promotional video for the Season 2 on Friday. The second season adapting Amara's fantasy light novel will premiere on January 9 at 9.00 p.m. on Tokyo MX, followed by BS NTV, Youmuri Television and AT-X. Cast Mirara: Miharu Hanai (Uma Musume: Pretty Derby Season 2) Gartz: Anji Iwata (Seihantai na Kimi to Boku) Hire: Kujira (Tenmaku no Jaadugar) Koura...",
+      "pubDate": "2026-12-12T10:53:35.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797072660-c90ec44acd196c1e59d7697865dfd3c8.jpeg"
+    },
+    {
+      "id": "cr-YWwtY2FzdA",
+      "title": "The Cat and the Dragon Season 2 Anime Reveals Premiere Date, More Cast in New Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/12/the-cat-and-the-dragon-season-2-anime-release-date-trailer-additional-cast",
+      "description": "Crunchyroll will stream the new series when it airs",
+      "pubDate": "2026-12-12T10:52:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1560x878/642ca2364f/the-cat-and-the-dragon-season-2.jpg"
+    },
+    {
+      "id": "ann-LjI0NDcxNw",
+      "title": "2027 Crayon Shin-chan Film's Teaser Reveals Title, Magical World Setting, Summer Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-12/2027-crayon-shin-chan-film-teaser-reveals-title-magical-world-setting-summer-debut/.244717",
+      "description": "Shinobu Sasaki helms 34th 2D anime feature",
+      "pubDate": "2026-12-12T10:33:48.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG2/youtube/tw5VKWZoMME.jpg"
+    },
+    {
+      "id": "cr-LXZpc3VhbA",
+      "title": "The Unwanted Undead Adventurer Season 2 Anime Reveals April 2027 Broadcast, Teaser Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/12/12/the-unwanted-undead-adventurer-season-2-anime-april-2027-release-date-teaser-visual",
+      "description": "Crunchyroll currently streams the first season",
+      "pubDate": "2026-12-12T09:31:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/bbd2c911d0/the-unwanted-undead-adventurer-season-1-recap-trailer.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQ3MDY",
+      "title": "The Unwanted Undead Adventurer TV Anime's 2nd Season Debuts in April 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
+      "description": "Visual, recap video unveiled",
+      "pubDate": "2026-12-12T09:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL0/cms/news.10/244706/unwanted-undead-adventure-teaser-visual-season-2.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Kono Manga ga Sugoi!' 2027 Rankings Revealed",
+      "link": "https://myanimelist.net/news/75047616?_location=rss",
+      "description": "The Kono Manga ga Sugoi! (This Manga is Amazing!) magazine has revealed its annual manga rankings for 2027. This list includes the 20 most popular manga titles among the male and female audience as polled by its readers. Male Readers' Top 20 &ensp;1. 999-goushitsu &ensp;2. Hitoner &ensp;3. Wavers &ensp;4. Kanrekihime &ensp;5. Susume! Hakubishin &ensp;6. Maryoku Kare no Dark Elf &ensp;7. Jikan Chouyakushiki Kanzen Murekka Tensou Souchi &ensp;8. Someone Hertz &ensp;9. Madoi no Ikimono: Ginga...",
+      "pubDate": "2026-12-12T08:48:30.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797065152-4e93c24ce1b97b09fcab6e337596f703.jpeg"
+    },
+    {
+      "id": "ann-cy8uMjQ0NzE2",
+      "title": "Yaiba: Samurai Legend Season 2 Anime Reveals Main Promo Video, Ending Theme Artists",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-12/yaiba-samurai-legend-season-2-anime-reveals-main-promo-video-ending-theme-artists/.244716",
+      "description": "HoneyWorks meets Pekora Usada performs ending theme for series debuting on January 9",
+      "pubDate": "2026-12-12T07:58:10.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHA/youtube/tvlnX7dBve0.jpg"
+    },
+    {
+      "id": "cr-ZS10cmFpbGVy",
+      "title": "YAIBA: Samurai Legend Season 2 Anime Releases Main Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/12/yaiba-samurai-legend-season-2-anime-trailer",
+      "description": "The reboot series returns next year",
+      "pubDate": "2026-12-12T07:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/0f94e9009e/yaiba-samurai-legend-season-2.jpg"
+    },
+    {
+      "id": "ann-eS8uMjQ0Njkz",
+      "title": "Final Fantasy VII Remake Joins Fortnite in January",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-11/final-fantasy-vii-remake-joins-fortnite-in-january/.244693",
+      "description": "The One-Winged Angel himself will descend on the new Fortnite island",
+      "pubDate": "2026-12-12T04:59:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG0/youtube/2rB675svEGA.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Biohazard: Fragments' Anthology Announced for 2027",
+      "link": "https://myanimelist.net/news/75046665?_location=rss",
+      "description": "Video game company Capcom announced at The Game Awards 2026 a new anthology series titled Biohazard: Fragments (Resident Evil: Fragments) on Thursday, revealing an announcement visual (pictured above) and announcement promo. The anime will premiere in 2027. Staff Episode 0: Genesis Director: Jakub Jablonski Studio: Platige Episode 1: Bravo Team Director: Philippe Guyenne, Aymeric Kevin (Ping Pong the Animation art director) Studio: Sun Creature Episode 2: Two To Tango Director: Ryoutarou Makiha...",
+      "pubDate": "2026-12-12T02:38:07.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797042957-231cc6e264c6fca3e96e231fb7cc56b5.jpeg"
+    },
+    {
+      "id": "cr-ZS12aWRlbw",
+      "title": "Encouragement of Climb Manga Releases 15th Anniversary Commemorative Video",
+      "link": "https://crunchyroll.com/news/latest/2026/12/12/encouragement-of-climb-manga-15th-anniversary-commemorative-video",
+      "description": "The mountaineering-themed manga reached 1 million copies in 2024",
+      "pubDate": "2026-12-12T01:26:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/056bae546c/encouragement-of-climb-manga-15th-anniversary-video.png"
+    },
+    {
+      "id": "ann-LjI0NDU2OA",
+      "title": "North American Anime, Manga Releases, December 6-12",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/north-american-anime-manga-releases-december-6-12/.244568",
+      "description": "Hero Without a Class: Who Even Needs Skills?!, Campfire Cooking in Another World with My Absurd Skill Season 2 anime; Break Blade, Yakuza vs. Cat manga ship",
+      "pubDate": "2026-12-11T22:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gTR/herald/203792/hero-without-a-class.jpg"
+    },
     {
       "id": "cr-aW50ZXJ2aWV3",
       "title": "Final Fantasy Veterans Yasumi Matsuno and Akihiko Yoshida on Their New RPG Lost Order",
@@ -86,7 +216,7 @@ export const INITIAL_NEWS_DATA = {
       "id": "mal-YXRpb249cnNz",
       "title": "'Arcanadea' Announces Supporting Cast, Staff, Theme Songs",
       "link": "https://myanimelist.net/news/75044831?_location=rss",
-      "description": "The official website for a television anime adaptation of Arcanadea model series announced supporting cast and theme songs on Friday. The anime series will premiere on January 10 at 1.30 a.m. on TV Asahi's NUMAnimation programming block, followed by BS Asahi. Cast Stella: Youko Hikasa (Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su) Nova: Ryoutarou Okiayu (Kaoru Hana wa Rin to Saku) Chiba: Tomokazu Sugita (Re:Zero kara Hajimeru Isekai Seikatsu 4th Season) Staff Sub Character de...",
+      "description": "The official website for a television anime adaptation of Arcanadea model series announced supporting cast and theme songs on Friday. The anime series will premiere on January 10 at 1.30 a.m. on TV Asahi's NUMAnimation programming block, followed by BS Asahi. Cast Stella: Youko Hikasa (Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su) Nova: Ryoutarou Okiayu (Kaoru Hana wa Rin to Saku) Chiba: Tomokazu Sugita (Re:Zero kara Hajimeru Isekai Seikatsu 4th Season) Staff Sub-character De...",
       "pubDate": "2026-12-11T16:34:00.000Z",
       "source": "MyAnimeList",
       "category": "News",
@@ -400,7 +530,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-11T05:01:01.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gID/cms/news.10/244685/screenshot-2026-12-11-134809.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDY4MA",
@@ -410,7 +540,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-11T04:59:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/interest.3/244680/jojo-roun-1-usa-2026.jpg"
+      "image": null
     },
     {
       "id": "cr-YWwtdmlkZW8",
@@ -450,7 +580,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-11T04:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY2/herald/203753/hy3vcjtawae2-ho.jpeg"
+      "image": null
     },
     {
       "id": "cr-LXRyYWlsZXI",
@@ -471,136 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Crunchyroll News",
       "category": "Latest News",
       "image": "https://a.storyblok.com/f/178900/960x539/273dfbf9e9/armored-core-prisoners-vigil.jpg"
-    },
-    {
-      "id": "cr-aWwtMjAyNw",
-      "title": "Sumida Penguin Renai Hakusho Anime Announced for April 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/11/sumida-penguin-renai-hakusho-anime-announced-for-april-2027",
-      "description": "Teaser trailer, staff & cast revealed for series inspired by Sumida Aquarium's penguins",
-      "pubDate": "2026-12-11T03:19:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/3b98dd6629/sumida_penguin_renai_hakusho_header.jpg"
-    },
-    {
-      "id": "ann-LS8uMjQ0Njc2",
-      "title": "Resident Evil Fragments Animated Anthology Series Announced Featuring Episodes by MAPPA, Wit Studio, Orange",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-10/resident-evil-fragments-animated-anthology-series-announced-featuring-episodes-by-mappa-wit-studio-/.244676",
-      "description": "1st 3 episodes of 9 total episodes will be available with Resident Evil Requiem Anniversary Edition",
-      "pubDate": "2026-12-11T03:16:11.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF5/youtube/jr-8PezlJ2c.jpg"
-    },
-    {
-      "id": "cr-bi12aXN1YWw",
-      "title": "The Fake Alchemist Anime Reveals 2027 Broadcast, Main Visual",
-      "link": "https://crunchyroll.com/news/latest/2026/12/11/the-fake-alchemist-anime-2027-release-date-main-visual",
-      "description": "Studio Passione produces the fantasy adventure series",
-      "pubDate": "2026-12-11T03:01:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/3442e845b3/the-fake-alchemist.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ2NTU",
-      "title": "The Fake Alchemist Anime Reveals Visuals, 2027 Debut",
-      "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-10/the-fake-alchemist-anime-reveals-visuals-2027-debut/.244655",
-      "description": "Kadokawa announced on Friday that the television anime of storywriter Jirō Sugiura and artist Umemaru's The Fake Alchemist (Nisemono no Renkinjutsushi)...",
-      "pubDate": "2026-12-11T03:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLG/cms/news.10/244655/the-fake-alchemist-main-visual-1-tate-enlogo.png.jpg"
-    },
-    {
-      "id": "cr-by1vcmFuZ2U",
-      "title": "Resident Evil Requiem DLC Previewed Alongside Animated Anthology Featuring MAPPA, WIT Studio and Orange",
-      "link": "https://crunchyroll.com/news/latest/2026/12/11/resident-evil-requiem-dlc-fragments-animated-anthology-mappa-wit-studio-orange",
-      "description": "Resident Evil fragments debuts in 2027, first three episodes coming with Requiem Anniversary Edition",
-      "pubDate": "2026-12-11T02:55:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x531/1ba40e33fd/wit-studio-res-evil.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ2NzU",
-      "title": "FromSoftware's The Duskbloods Game Reveals March 18, 2027 Release",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-10/fromsoftware-the-duskbloods-game-reveals-march-18-2027-release/.244675",
-      "description": "Game launches exclusively for Switch 2",
-      "pubDate": "2026-12-11T02:53:29.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "cr-c3VwZXJmbHk",
-      "title": "Superfly Releases The Ramparts of Ice Season 2 Ending Song Anime Version Music Video",
-      "link": "https://crunchyroll.com/news/latest/2026/12/11/the-ramparts-of-ice-season-2-ending-song-anime-version-music-video-superfly",
-      "description": "The song \"Hanakage\" ranked 27th on the digital single chart",
-      "pubDate": "2026-12-11T02:52:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/89b29e2048/superfly-hanakage-anime-mv.jpg"
-    },
-    {
-      "id": "cr-cmRzLTIwMjY",
-      "title": "Shinji Mikami Unveils Trio of New Games at The Game Awards 2026",
-      "link": "https://crunchyroll.com/news/latest/2026/12/11/shinji-mikami-unveils-trio-of-new-games-at-the-game-awards-2026",
-      "description": "Project Sanguis, Codename: Rain and LUFONA: Lior’s Nocturne are all in the works",
-      "pubDate": "2026-12-11T02:31:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x541/c1186ae5a2/lufona.jpg"
-    },
-    {
-      "id": "cr-ZXN0LXZvaWNl",
-      "title": "Idol Group ≠ME Members to Make Guest Voice Appearances in Aikatsu Stars! Anime Film",
-      "link": "https://crunchyroll.com/news/latest/2026/12/11/aikatsu-stars-anime-film-idol-group-me-members-guest-voice",
-      "description": "The all-new sequel film hits Japanese theaters on January 22, 2027",
-      "pubDate": "2026-12-11T02:24:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/bc75427fa3/aikatsu-stars-movie-header.png"
-    },
-    {
-      "id": "ann-ZS8uMjQ0Njcw",
-      "title": "Capcom Reveals Dead Rising Wreckoning Game",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-10/capcom-reveals-dead-rising-wreckoning-game/.244670",
-      "description": "Game launches for PS5, Xbox Series X|S, Switch 2, PC via Steam in 2028",
-      "pubDate": "2026-12-11T02:20:47.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "cr-Y2gtMjAyNw",
-      "title": "The Duskbloods Launches on March 18, 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/11/the-duskbloods-release-date-march-2027",
-      "description": "New trailer debuted during The Game Awards 2026",
-      "pubDate": "2026-12-11T02:15:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1200x675/3ea1f4e4b9/duskbloods-date.webp"
-    },
-    {
-      "id": "ann-Ly4yNDQ2NzE",
-      "title": "Final Fantasy VII Revelation Game Reveals 'Battle for the Planet' Trailer",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-10/final-fantasy-vii-revelation-game-reveals-battle-for-the-planet-trailer/.244671",
-      "description": "Game launches on April 8 for PS5, Xbox Series X|S, Switch 2, PC",
-      "pubDate": "2026-12-11T02:09:14.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "cr-dHJhaWxlcg",
-      "title": "Kingdom Hearts IV Enters Haunted Mansion, Zootopia Worlds in New Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/11/kingdom-hearts-4-game-awards-2026-trailer",
-      "description": "Vincent Valentine from Final Fantasy VII Revelation makes an appearance",
-      "pubDate": "2026-12-11T02:04:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x537/e9d62e69b9/kh4-tga.jpg"
     }
   ]
 };
