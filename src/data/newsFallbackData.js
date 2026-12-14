@@ -1,7 +1,187 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-13T07:06:45.787Z",
+  "lastUpdated": "2026-12-14T02:43:47.220Z",
   "items": [
+    {
+      "id": "cr-by1tZW1pbm9y",
+      "title": "MEminor Shares Collab Music Video for Please Excuse My Younger Brothers Cour 2 Anime Ending Song",
+      "link": "https://crunchyroll.com/news/latest/2026/12/14/please-excuse-my-younger-brothers-cour-2-anime-ending-song-collab-music-video-meminor",
+      "description": "Crunchyroll is streaming the anime adaptation of Akira Ozaki's rom-com manga",
+      "pubDate": "2026-12-14T00:33:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/1a80ba0696/meminor-mabataki-collab-mv.png"
+    },
+    {
+      "id": "ann-dC8uMjQ0NzQ3",
+      "title": "Zeikin de Katta Hon Anime's Teaser Unveils Cast, Staff, April Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-13/zeikin-de-katta-hon-anime-teaser-unveils-cast-staff-april-debut/.244747",
+      "description": "KENN, Ai Kayano, Katsuyuki Konishi star in April comedy about librarians",
+      "pubDate": "2026-12-13T23:58:56.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG6/youtube/2FdMIPG-POg.jpg"
+    },
+    {
+      "id": "cr-Ni1ndWVzdHM",
+      "title": "TYPE-MOON Project New Year's Eve Special 2026 Announces Guests for December 31 Broadcast",
+      "link": "https://crunchyroll.com/news/latest/2026/12/13/type-moon-project-new-years-eve-special-2026-guests",
+      "description": "The guests will discuss Witch on the Holy Night, Fate/strange Fake and more",
+      "pubDate": "2026-12-13T20:08:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/2efbe36e11/type-moon-2026-hero.png"
+    },
+    {
+      "id": "cr-ZXItdmlzdWFs",
+      "title": "Zeikin de Katta Hon Anime Reveals April 2027 Premiere in Teaser Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/13/zeikin-de-katta-hon-anime-april-2027-premiere-teaser-trailer-visual",
+      "description": "Teaser art, cast and staff was also released",
+      "pubDate": "2026-12-13T17:45:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/05356026c2/zeikin_de_katta_hon_kiichi_ishidaira_header.jpg"
+    },
+    {
+      "id": "cr-dS1mb3JnZS0",
+      "title": "Which Overgeared Item Would You Forge?",
+      "link": "https://crunchyroll.com/news/quizzes/2026/12/13/which-overgeared-item-would-you-forge-",
+      "description": "Grab the hammer, answer 11 questions and find out which masterwork has your name on it",
+      "pubDate": "2026-12-13T17:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Quizzes",
+      "image": "https://a.storyblok.com/f/178900/940x529/b007884297/overgeared-grid-forging.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDM4ODU",
+      "title": "Aoashi Omnibus Volume 2 Manga Review",
+      "link": "https://www.animenewsnetwork.com/review/aoashi-omnibus-volume-2/manga/.243885",
+      "description": "Aoashi is a delicious slice of sports manga comfort food, undercut by a disastrous English release.",
+      "pubDate": "2026-12-13T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gQ7/cms/review.2/243885/ao-ashi-2-cover.jpg"
+    },
+    {
+      "id": "cr-bm91bmNlZA",
+      "title": "Ultimate Exorcist Kiyoshi TV Anime Announced",
+      "link": "https://crunchyroll.com/news/latest/2026/12/13/ultimate-exorcist-kiyoshi-tv-anime-announced",
+      "description": "Official teaser to follow on December 19",
+      "pubDate": "2026-12-13T15:56:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x539/90ac6c6737/ultimate-exorcist-anime.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Zeikin de Katta Hon' Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut",
+      "link": "https://myanimelist.net/news/75052059?_location=rss",
+      "description": "Production company NBCUniversal Entertainment Japan opened an official website for the Zeikin de Katta Hon (Books Bought with Tax) television anime on Monday, revealing the main cast, staff, teaser visual (pictured), and teaser promotional video. The anime series adapting Zuino and Kei Keiyama's slice of life workplace manga is scheduled to premiere on TV Tokyo and BS Nippon in April 2027. It will also be streamed on Netflix and other platforms. Cast Kiichi Ishidaira: KENN (Cyberpunk: Edger...",
+      "pubDate": "2026-12-13T15:28:49.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797175514-0785a201f0994cf8f01dadf8a1ed67d5.jpeg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Manga 'Exorcist no Kiyoshi-kun' Gets TV Anime",
+      "link": "https://myanimelist.net/news/75052038?_location=rss",
+      "description": "Production company TOHO animation announced a television anime adaptation of Shouichi Usui's Exorcist no Kiyoshi-kun (Ultimate Exorcist Kiyoshi) manga on Monday, revealing an announcement visual (pictured). Usui initially drew the action fantasy manga as a one shot in Weekly Shounen Jump in March 2022. A full serialization began in the same magazine in June 2024. Shueisha published the tenth volume on October 2. The series is simulpublished in English through both the Manga Plus and VIZ Med...",
+      "pubDate": "2026-12-13T15:21:20.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797175235-f8ac4f5455e54f22b28a567efb09473e.jpeg"
+    },
+    {
+      "id": "ann-Ly4yNDQ3NDM",
+      "title": "Red Cat Ramen Anime Season 2 Casts Show Hayami, Shiori Izawa",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-13/red-cat-ramen-anime-season-2-casts-show-hayami-shiori-izawa/.244743",
+      "description": "Hayami voices Ushimitsumaru, Izawa voices Tetra in January 10 anime",
+      "pubDate": "2026-12-13T15:05:11.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH9/cms/news.10/244743/ramen1.jpg"
+    },
+    {
+      "id": "ann-LjI0NDczMw",
+      "title": "Shoichi Usui's Ultimate Exorcist Kiyoshi Manga Gets TV Anime",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-13/shoichi-usui-ultimate-exorcist-kiyoshi-manga-gets-tv-anime/.244733",
+      "description": "Manga about strongest exorcist who is afraid of fighting demons launched in June 2024",
+      "pubDate": "2026-12-13T15:03:39.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFI/cms/news.10/244733/kiyoshi.jpg"
+    },
+    {
+      "id": "cr-dHJhaWxlcg",
+      "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2 Anime Reveals Tarte Battle Edition Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/13/the-worlds-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-season-2-anime-tarte-battle-edition-trailer",
+      "description": "Crunchyroll streams ongoing isekai fantasy light novel adaptation in January",
+      "pubDate": "2026-12-13T13:07:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1278x718/a187608c6f/the_worlds_finest_assassin_gets_reincarnated_in_another_world_as_an_aristocrat_season2_tarte_header.jpg"
+    },
+    {
+      "id": "cr-LW1lbWJlcnM",
+      "title": "Ramen Akaneko Season 2 Anime Adds Two New Cast Members",
+      "link": "https://crunchyroll.com/news/latest/2026/12/13/ramen-akaneko-season-2-anime-adds-two-new-cast-members",
+      "description": "Adaptation based on manga by Angyaman broadcasts beginning on January 10",
+      "pubDate": "2026-12-13T12:57:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/0c54b6068f/ramen-cast.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQ3Mzk",
+      "title": "Asato Asato's Yaebuki Kikan Novels Get Manga Adaptation",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
+      "description": "Monaga Iwazu draws manga launching on December 25",
+      "pubDate": "2026-12-13T11:15:00.000Z",
+      "source": "Anime News Network",
+      "category": "Novels",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI5/cms/news.10/244739/senmanjo.webp"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair",
+      "link": "https://myanimelist.net/news/75051511?_location=rss",
+      "description": "The official website for the Ramen Akaneko (Red Cat Ramen) anime revealed additional cast pair for the 2nd Season on Sunday. The second season adapting Angyaman's comdey manga will premiere on January 10 at 5.30 p.m. on TV Tokyo Network, followed by BS11, AT-X, IBC Iwate Broadcasting, and TV Kochi. Voice actors Show Hayami (Otome Game Sekai wa Mob ni Kibishii Sekai) and Shiori Izawa (Yani Neko) are joining the cast as Ushimitsumaru and Tetra, respectively. Hisatoshi Shimizu (Taisou Zamurai...",
+      "pubDate": "2026-12-13T09:58:26.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797155819-00cc159d88230d39a6319e03ec0a1fce.jpeg"
+    },
+    {
+      "id": "ann-LjI0NDczNg",
+      "title": "A Girl & Her Guard Dog Manga Resumes on January 13",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-13/a-girl-and-her-guard-dog-manga-resumes-on-january-13/.244736",
+      "description": "Manga went on hiatus in December 2023",
+      "pubDate": "2026-12-13T09:15:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL0/cms/news.10/244736/guard.jpg"
+    },
+    {
+      "id": "cr-ZW1lLXNvbmc",
+      "title": "Isshiki-san Wants to Know About Love Anime Premieres on January 7, 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/13/isshiki-san-wants-to-know-about-love-anime-january-7-2027-release-date-christmas-visual-ending-theme-song",
+      "description": "A Christmas visual and ending theme song details were also shared",
+      "pubDate": "2026-12-13T09:05:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/8da6cafc7d/isshiki-san-wants-to-know-about-love.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Matsurika Kanriden' Reveals Supporting Cast Pair, Ending Theme, Second Promo",
+      "link": "https://myanimelist.net/news/75051384?_location=rss",
+      "description": "The official website for the television anime adaptation of Rinne Ishida's Matsurika Kanriden (The Legend of Bureaucrat Matsurika) light novel announced the supporting cast pair, key visual (pictured), ending theme, and second promotional video on Sunday. The anime series is scheduled to premiere on Tokyo MX on January 5 at 11 p.m., followed by MBS, TV Aichi, AT-X, and BS11. Voice actors Atsushi Tamaru (Nippon Sangoku) and Youko Hikasa (Super no Ura de Yani Suu Futari) are joining in the an...",
+      "pubDate": "2026-12-13T08:50:15.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797151853-cbbb67a9462c01d1d12831376bd737f5.jpeg"
+    },
     {
       "id": "ann-Ly4yNDQ3MzA",
       "title": "Isshiki-san Wants to Know About Love Anime Reveals Ending Theme Artist, January 7 Debut",
@@ -421,186 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Games",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEL/cms/this-week-in-games/244580/boktai1.jpg"
-    },
-    {
-      "id": "cr-cmVtaWVyZQ",
-      "title": "Arcanadea Anime Reveals Three New Cast Members, January 9 Premiere",
-      "link": "https://crunchyroll.com/news/latest/2026/12/11/arcanadea-anime-reveals-three-new-cast-members-january-9-premiere",
-      "description": "Official theme song information unveiled for adaptation based on fantasy figure line",
-      "pubDate": "2026-12-11T14:28:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1000x563/3e6cff7ce5/arcanadea_anime_additional_cast_members2.jpg"
-    },
-    {
-      "id": "cr-LXRyYWlsZXI",
-      "title": "Witch on the Holy Night Anime Movie Reveals English Dub Cast, Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/11/witch-on-the-holy-night-anime-movie-english-dub-cast-trailer",
-      "description": "The movie will open on January 29, 2027 in the United States and Canada",
-      "pubDate": "2026-12-11T14:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/f7d648fed1/witch-on-the-holy-night.png"
-    },
-    {
-      "id": "ann-LjIzNzA1Mg",
-      "title": "Understanding Xenoblade Chronicles",
-      "link": "https://www.animenewsnetwork.com/feature/2026-12-11/understanding-xenoblade-chronicles/.237052",
-      "description": "While even the most \"adult\" of Nintendo's hallowed franchises still play with their themes and settings rather loosely, Xenoblade Chronicles is a complex series of massive adventures in vast worlds.",
-      "pubDate": "2026-12-11T14:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g58/cms/feature/237052/07.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ2ODc",
-      "title": "Suikoden: The Anime ‒ Episode 10",
-      "link": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episode-10/.244687",
-      "description": "Sometimes Suikoden asks questions like, “Can you hit the griddy before you’re late for fourth period?”",
-      "pubDate": "2026-12-11T13:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGH/cms/episode-review.5/244687/suikoden10.png.jpg"
-    },
-    {
-      "id": "cr-cy10cmFpbGVy",
-      "title": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season Anime Reveals Premiere Date, Theme Songs in New Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/11/i-got-a-cheat-skill-in-another-world-season-2-anime-premiere-date-theme-songs-trailer",
-      "description": "Crunchyroll streams adaptation based on isekai fantasy light novel series",
-      "pubDate": "2026-12-11T13:05:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/850x478/904783a373/i_got_a_cheat_skill_in_another_world_episode13_header.jpg"
-    },
-    {
-      "id": "cr-ZXJlcy1kYXRl",
-      "title": "Theatre of Darkness: Yamishibai Season 18 Anime Premieres on January 10",
-      "link": "https://crunchyroll.com/news/latest/2026/12/11/theatre-of-darkness-yamishibai-season-18-anime-premieres-date",
-      "description": "Free spin-off game hits Steam in Japan on January 11",
-      "pubDate": "2026-12-11T12:55:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/66847f307a/theatre_of_darkness_yamishibai_season18_header.jpg"
-    },
-    {
-      "id": "ann-MS8uMjQ0Njc0",
-      "title": "FX Fighter Kurumi-chan ‒ Episode 11",
-      "link": "https://www.animenewsnetwork.com/review/fx-fighter-kurumi-chan/episode-11/.244674",
-      "description": "If Mochiko is my most hated character (complimentary) then Yasuko is my most liked character (also complimentary) as she's the anti-Mochiko.",
-      "pubDate": "2026-12-11T12:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI4/cms/episode-review.5/244674/fxfk111.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ2OTU",
-      "title": "I Got a Cheat Skill in Another World Season 2's 2nd Video Reveals Songs, January 12 Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-11/i-got-a-cheat-skill-in-another-world-season-2-2nd-video-reveals-songs-january-12-debut/.244695",
-      "description": "Leo Ieiri, RIM perform opening, ending songs",
-      "pubDate": "2026-12-11T11:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG3/encyc/A38844-2960053606.1792061772.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ2OTQ",
-      "title": "Gacha Girls Corps TV Anime Unveils 2nd Promo Video, Ending Song",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-11/gacha-girls-corps-tv-anime-unveils-2nd-promo-video-ending-song/.244694",
-      "description": "Norl Fanya, Estel, Shisuha Alvy perform ending theme",
-      "pubDate": "2026-12-11T10:07:34.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDF/youtube/Pm2ch7HuRtQ.jpg"
-    },
-    {
-      "id": "cr-Zy10cmFpbGVy",
-      "title": "Gacha Girls Corps Anime Reveals Ending Theme Song in New Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/11/gacha-girls-corps-anime-ending-theme-song-trailer",
-      "description": "Crunchyroll will stream the upcoming fantasy series",
-      "pubDate": "2026-12-11T10:06:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/110087a3ab/gacha-girls-corps.jpg"
-    },
-    {
-      "id": "cr-dWFsLWNhc3Q",
-      "title": "Black Night Parade Anime Adaptation Announced for 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/11/black-night-parade-anime-adaptation-announced-for-2027-teaser-trailer-visual-cast",
-      "description": "The comedy series follows the newest employee of Santa's dark counterpart",
-      "pubDate": "2026-12-11T09:43:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/47e65de624/black-night-parade.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Ore to Yuu-nii!' Reveals Additional Cast, Staff, Opening Theme, Main Promo",
-      "link": "https://myanimelist.net/news/75043911?_location=rss",
-      "description": "The official website for the television anime adaptation of Miyuki Nakayama's Shota Oni boys love manga revealed additional cast, staff, main visual (pictured), opening theme song, and the main promotional video on Friday. The anime series will premiere on Tokyo MX on January 10 at 10 p.m., followed by BS Nippon TV and AT-X. Cast Tetsuya Higa: Yuuki Sakakihara (Arne no Jikenbo) Anzai: Yurina Amami (Yani Neko) Taguchi: Gen Satou (Kill Ao) Tamura: Sae Hiratsuka (Eris no Seihai) Staff Sub‑Char...",
-      "pubDate": "2026-12-11T09:41:49.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796981991-5ba7ac96c53af8ce9cb46147660d747c.jpeg"
-    },
-    {
-      "id": "ann-Ly4yNDQ2OTI",
-      "title": "Hikaru Nakamura's Black Night Parade Manga Gets TV Anime in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-11/hikaru-nakamura-black-night-parade-manga-gets-tv-anime-in-2027/.244692",
-      "description": "Kazuki Ura, Yuichi Nakamura star in comedy about Santa for naughty kids from Liden Films",
-      "pubDate": "2026-12-11T09:27:49.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGF/youtube/Zp-ccE0UBpc.jpg"
-    },
-    {
-      "id": "ann-OS8uMjQ0Njgy",
-      "title": "Resident Evil Requiem Game DLC 'Echoes of Spencer' Revealed for Release on March 19",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-11/resident-evil-requiem-game-dlc-echoes-of-spencer-revealed-for-release-on-march-19/.244682",
-      "description": "Resident Evil Requiem Anniversary Edition to include 'Echoes of Spencer' DLC, collab costumes, bonus videos, more extras",
-      "pubDate": "2026-12-11T09:23:18.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Manga 'Black Night Parade' Gets TV Anime in 2027",
-      "link": "https://myanimelist.net/news/75043889?_location=rss",
-      "description": "Production company Good Smile Company announced a television anime adaptation of Hikaru Nakamura's Black Night Parade manga on Friday, revealing the main cast, staff, a teaser visual (pictured), and teaser promotional video. The anime series will premiere in 2027. Voice actors Kazuki Ura (Blue Lock) and Yuuichi Nakamura (Jujutsu Kaisen) are starring as Miharu Hino and Knecht, respectively. Staff Director: Takayuki Hamana (Majo to Yajuu) Series Composition, Script: Fumihiko Shimo (Clannad) C...",
-      "pubDate": "2026-12-11T09:20:14.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796980749-28da98f957da811f6882f53e8001750a.jpeg"
-    },
-    {
-      "id": "cr-dWFsLXN0YWZm",
-      "title": "A Reincarnated Witch Spells Doom Anime Adaptation Announced for 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/11/a-reincarnated-witch-spells-doom-anime-adaptation-announced-for-2027-teaser-visual-staff",
-      "description": "A teaser visual and staff details were also revealed",
-      "pubDate": "2026-12-11T09:01:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/926x521/3fa5471921/a-reincarnated-witch-spells-doom-manga-header.jpg"
-    },
-    {
-      "id": "ann-Ny8uMjQ0Njg5",
-      "title": "A Reincarnated Witch Spells Doom Manga Gets TV Anime in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-11/a-reincarnated-witch-spells-doom-manga-gets-tv-anime-in-2027/.244689",
-      "description": "Atelier Peuplier animates Tail Yuzuhara's story of girl reincarnated with only destructive spells",
-      "pubDate": "2026-12-11T09:00:47.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Manga 'Tensei Majo wa Horobi wo Tsugeru' Receives TV Anime Adaptation in 2027",
-      "link": "https://myanimelist.net/news/75043506?_location=rss",
-      "description": "Production company Kadokawa opened an official website for a television anime adaptation of Tail Yuzuhara and sora's Tensei Majo wa Horobi wo Tsugeru (A Reincarnated Witch Spells Doom) manga on Friday, revealing the main staff, a teaser visual (pictured), and its 2027 premiere. Staff Director: Michihiro Satou (Boku to Roboco assistant director) Series Composition: Shouji Yonemura (Nami yo Kiitekure) Character Design: Taichi Komaba (Uruwashi no Yoi no Tsuki animation director) Studio: Atelie...",
-      "pubDate": "2026-12-11T09:00:03.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796966918-b16ae4c2cf6983ead559012d4140b7a6.jpeg"
     }
   ]
 };
