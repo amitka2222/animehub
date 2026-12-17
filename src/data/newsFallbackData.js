@@ -1,7 +1,207 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-17T03:38:39.612Z",
+  "lastUpdated": "2026-12-17T11:58:31.075Z",
   "items": [
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027",
+      "link": "https://myanimelist.net/news/75063997?_location=rss",
+      "description": "The official website of the Chiyu Mahou no Machigatta Tsukaikata 2nd Season (The Wrong Way to Use Healing Magic Season 2) television anime revealed new cast, staff, a teaser visual (pictured) and a teaser promotional video on Thursday. The anime adapting Kurokata's adventure fantasy light novel is scheduled to premiere in July 2027. Cast Ken Usato: Shouga Sakata (Chainsaw Man) Suzune Inukami: Ayaka Nanase (Megami-ryou no Ryoubo-kun.) Kazuki Ryuusen: Kengo Takanashi (Dorohedoro) Amako: Saya...",
+      "pubDate": "2026-12-17T11:45:17.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797507360-643fbcb3baeb9386f74db30d38d7a6cc.jpeg"
+    },
+    {
+      "id": "cr-ZXItdmlzdWFs",
+      "title": "The Wrong Way to Use Healing Magic Season 2 Anime Premieres in July 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/17/the-wrong-way-to-use-healing-magic-season-2-anime-july-2027-release-date-teaser-trailer-visual",
+      "description": "A teaser trailer and visual were also unveiled today",
+      "pubDate": "2026-12-17T11:03:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/ef5cfe4bba/the-wrong-way-to-use-healing-magic-season-2.jpg"
+    },
+    {
+      "id": "cr-dHJhaWxlcg",
+      "title": "MONOGATARI Series OFF & MONSTER Season Wazamonogatari Karen Ogre Anime Releases New Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/17/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-anime-opening-theme-song-trailer",
+      "description": "The episode's opening theme song is previewed",
+      "pubDate": "2026-12-17T10:15:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/1ff8190664/monogatari-series-off-and-monster-season-wazamonogatari-karen-ogre.jpg"
+    },
+    {
+      "id": "ann-LjI0NDkyMQ",
+      "title": "Cherry and Virgin Anime Film Reveals March 19 Opening in Trailer",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-17/cherry-and-virgin-anime-film-reveals-march-19-opening-in-trailer/.244921",
+      "description": "Film previous won awards at Fantasia Int'l Film Fest, Nagoya Int'l Animation Film Fest",
+      "pubDate": "2026-12-17T10:05:45.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJE/youtube/MG3r0ryz1Rk.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Manga 'Hoshi Tabi Shounen' Gets TV Anime in 2027",
+      "link": "https://myanimelist.net/news/75063822?_location=rss",
+      "description": "Mainichi Broadcasting System opened an official website for a television anime adaptation of Sakana Sakatsuki's Hoshi Tabi Shounen (Star Tripper) manga on Thursday, revealing the lead cast, main staff, a teaser visual (pictured), and a teaser promotional video. The anime is scheduled to premiere in 2027. Voice actress Megumi Han ([Oshi no Ko]) is starring the anime as 303. Staff Director, Series Composition: Yuuta Murano (Yubisaki to Renren) Character Design: Yumi Nakamura (Liar Liar) Music...",
+      "pubDate": "2026-12-17T09:43:37.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797500574-8b86536714fff59b737aeac67915cc11.jpeg"
+    },
+    {
+      "id": "ann-Ny8uMjQ0OTIy",
+      "title": "Sakana Sakatsuki's Star Tripper Manga Gets TV Anime in 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-17/sakana-sakatsuki-star-tripper-manga-gets-tv-anime-in-2027/.244922",
+      "description": "Megumi Han stars in series at studio Ajiado",
+      "pubDate": "2026-12-17T09:40:47.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL5/cms/news.10/244922/star-tripper.jfif.jpeg"
+    },
+    {
+      "id": "cr-dWFsLWNhc3Q",
+      "title": "Star Tripper Anime Adaptation Announced for 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/17/star-tripper-anime-adaptation-announced-for-2027-teaser-trailer-visual-cast",
+      "description": "The series follows a traveler with the Planetarium Ghost Travel company",
+      "pubDate": "2026-12-17T09:30:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/17b4b568bf/star-tripper.jpg"
+    },
+    {
+      "id": "ann-LjI0NDkyMA",
+      "title": "Monogatari Off & Monster Season Anime's New Episode Previewed in Video",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-17/monogatari-off-and-monster-season-anime-new-episode-previewed-in-video/.244920",
+      "description": "Eri Kitamura performs opening theme for episode airing on December 31",
+      "pubDate": "2026-12-17T09:06:11.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH9/youtube/81NKxsWgdvM.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQ4NTk",
+      "title": "Monster Strike Franchise's Mera×Death: Shinigami to Boku no Ijō na Koi TV Anime Reveals Ending Theme Song Artist",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-17/monster-strike-franchise-mera-death-shinigami-to-boku-no-ijo-na-koi-tv-anime-reveals-ending-theme-/.244859",
+      "description": "Kvi Baba performs \"Shinu Kurai ni\" ending song",
+      "pubDate": "2026-12-17T09:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/news.9/242234/mera-death.png.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQ5MTg",
+      "title": "Trails Beyond the Horizon II Game Debuts in 2027 for PS5, Switch 2, PC",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-17/trails-beyond-the-horizon-ii-game-debuts-in-2027-for-ps5-switch-2-pc/.244918",
+      "description": "Trails in the Sky the 3rd, Trails from Zero also get remakes following 1st 2 Trails in the Sky games",
+      "pubDate": "2026-12-17T08:53:40.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/cms/news.10/244918/logo.png.jpg"
+    },
+    {
+      "id": "ann-My8uMjQ0ODEw",
+      "title": "The Apothecary Diaries Anime Film Opens at #2, Godzilla Minus Zero Stays at #3",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-17/the-apothecary-diaries-anime-film-opens-at-no.2-godzilla-minus-zero-stays-at-no.3/.244810",
+      "description": "Chiikawa anime film stays at #4, The Witch on the Holy Night at #6, live-action My Sister's Boyfriend film drops to #8",
+      "pubDate": "2026-12-17T07:58:58.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.9/239226/the-apothecary-diaries-movie.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Makoto Shinkai Announces 'Mado' Anime Movie for 2027",
+      "link": "https://myanimelist.net/news/75063464?_location=rss",
+      "description": "A new anime movie titled Mado (Window Between Us) by Makoto Shinkai was announced at the director's new work press conference at the Tokyo Node Hall in Tokyo on Thursday. Film production and distribution company TOHO simultaneously opened an official website, revealing the lead cast and first visual (pictured). The movie will open in theaters in Japan in 2027. Actress Kurumi Inagaki is starring as the lead character Inaho. Shinkai (Kimi no Na wa., Tenki no Ko) is credited as the original cr...",
+      "pubDate": "2026-12-17T05:46:32.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797486327-ad1cbb5eef5db6e60c8cfbd106eabc26.jpeg"
+    },
+    {
+      "id": "ann-Zy8uMjQ0OTEz",
+      "title": "Makoto Shinkai Reveals New Film 'Window between us' for 2027 Opening",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-17/makoto-shinkai-reveals-new-film-window-between-us-for-2027-opening/.244913",
+      "description": "Kurumi Inagaki stars in film as protagonist Inaho",
+      "pubDate": "2026-12-17T05:46:11.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIU/cms/news.10/244913/mado.jpg"
+    },
+    {
+      "id": "cr-dWFsLWNhc3Q",
+      "title": "Makoto Shinkai's Next Movie \"Window between us\" Reveals Teaser Visual, Cast",
+      "link": "https://crunchyroll.com/news/latest/2026/12/17/makoto-shinkai-movie-window-between-us-teaser-visual-cast",
+      "description": "Shinkai's next movie will open in Japan in 2027",
+      "pubDate": "2026-12-17T05:03:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1200x630/023e1fe09a/window-between-us.png"
+    },
+    {
+      "id": "ann-Ly4yNDQ2Nzk",
+      "title": "Galaxy Express 999 Celebrated With Next Film's Visual & GODIEGO Rock Band's Cover",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-16/galaxy-express-999-celebrated-with-next-film-visual-and-godiego-rock-band-cover/.244679",
+      "description": "They're taking you on a journey to the stars",
+      "pubDate": "2026-12-17T04:59:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY5/cms/interest.3/244679/galaxy-express-999-visual-2026.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Omae, Tanuki ni Naranee ka?' Announces Main Cast Pair, Summer 2027 Premiere",
+      "link": "https://myanimelist.net/news/75063379?_location=rss",
+      "description": "The official website for the television anime adaptation of Tomo Nagawa's Omae, Tanuki ni Naranee ka? (Would You like to Be a Tanuki?) manga revealed the main cast and first key visual (pictured) on Thursday. The anime is scheduled to premiere in July 2027. Voice actors Shougo Yano (Given) and Sayumi Suzushiro (Seihantai na Kimi to Boku) are starring as Koganemaru and Yuki Nonohara, respectively. Jun Kamiya (Kingdom) is directing the anime at Nippon Animation. Masaki Wachi (Garo: Guren no T...",
+      "pubDate": "2026-12-17T04:32:39.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797481927-014ad02bc5683e92ec81ea8c83853de3.jpeg"
+    },
+    {
+      "id": "ann-Ly4yNDQ4NjI",
+      "title": "Street Fighter 6's Chun-Li Dances With Star Detective Precure!'s Cure Answer",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-16/street-fighter-6-chun-li-dances-with-star-detective-precure-s-cure-answer/.244862",
+      "description": "Cure Answer & Cure Mystique got to do SF6 poses, so it's time for the Street Fighter cast to reciprocate",
+      "pubDate": "2026-12-17T04:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH8/youtube/5GuqOgRcqBI.jpg"
+    },
+    {
+      "id": "cr-YWluLWNhc3Q",
+      "title": "Omae, Tanuki ni Narane ka? Anime Unveils July 2027 Premiere, Visual, Main Cast",
+      "link": "https://crunchyroll.com/news/latest/2026/12/17/omae-tanuki-ni-narane-ka-anime-july-2027-premiere-visual-main-cast",
+      "description": "Shogo Yano and Sayumi Suzushiro play the main characters",
+      "pubDate": "2026-12-17T04:26:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/776f8ffcc1/would-you-like-to-be-a-tanuki-header.jpg"
+    },
+    {
+      "id": "ann-YS8uMjQ0OTEw",
+      "title": "Sing \"Yesterday\" for Me's Kei Toume Launches New Aranagi-sama Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/sing-yesterday-for-me-kei-toume-launches-new-aranagi-sama-manga/.244910",
+      "description": "Manga is serialization of earlier 1-shot published in 2016",
+      "pubDate": "2026-12-17T03:41:30.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHF/cms/news.10/244910/aranagisama.jpg"
+    },
+    {
+      "id": "ann-LjI0NDkwNw",
+      "title": "Real Account's Okushō Launches Duel Masters Loop Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/real-account-okusho-launches-duel-masters-loop-manga/.244907",
+      "description": "Story of boy who travels in time from 2027 to Duel Master's launch in 2002",
+      "pubDate": "2026-12-17T03:37:24.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/244907/duelmastersloop.jpg"
+    },
     {
       "id": "ann-Ly4yNDQ4NTU",
       "title": "'Would you like to be a tanuki?' TV Anime Unveils Main Cast Members, July 2027 Debut",
@@ -340,7 +540,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-16T04:00:00.000Z",
       "source": "Anime News Network",
       "category": "Just for Fun",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/interest.3/212544/nyr1aqqyn7rvyzfach4p8dtpn2vyw5beit4fszb8.jpeg"
+      "image": null
     },
     {
       "id": "cr-c3Nlcy1hd2F5",
@@ -370,7 +570,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-16T02:19:05.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK5/youtube/FLlk_Mb3Src.jpg"
+      "image": null
     },
     {
       "id": "ann-ZS8uMjQ0ODQ3",
@@ -380,7 +580,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-16T02:10:48.000Z",
       "source": "Anime News Network",
       "category": "Novels",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gQ8/cms/news.10/244847/ishallsurviveusingpotions-novel-engvol01.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDg0NA",
@@ -390,7 +590,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-16T02:03:48.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF4/cms/news.10/244844/makeagirl-mangavol01.jpg"
+      "image": null
     },
     {
       "id": "ann-dC8uMjQ0ODA0",
@@ -400,207 +600,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-16T02:00:00.000Z",
       "source": "Anime News Network",
       "category": "Live-Action",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gID/cms/news.10/244804/oretsuki.jpg"
-    },
-    {
-      "id": "ann-LjI0NDg0Mw",
-      "title": "Nippon Sangoku Manga Resumes After 6-Month Hiatus",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/nippon-sangoku-manga-resumes-after-6-month-hiatus/.244843",
-      "description": "Manga creator Ikka Matsuki was recovering from steroid withdrawal syndrome",
-      "pubDate": "2026-12-16T01:42:48.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gMQ/cms/news.9/238121/nippon.jpg"
-    },
-    {
-      "id": "cr-c2ljLXZpZGVv",
-      "title": "Expelled from Paradise: Resonance of the Heart Anime Film Streams Theme Song Music Video",
-      "link": "https://crunchyroll.com/news/latest/2026/12/16/expelled-from-paradise-resonance-of-the-heart-anime-film-theme-song-music-video",
-      "description": "The video features many never-before-seen scenes",
-      "pubDate": "2026-12-16T01:39:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/947f4baaae/beyond-the-night-mv.jpg"
-    },
-    {
-      "id": "ann-eS8uMjQ0Nzkx",
-      "title": "Crow Hill: Don't Be Shy BL Manga Gets Live-Action Series in February",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/crow-hill-dont-be-shy-bl-manga-gets-live-action-series-in-february/.244791",
-      "description": "Yūga, Kō Kurasu star in series",
-      "pubDate": "2026-12-16T01:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Live-Action",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/cms/news.10/244791/crowhill.jpg"
-    },
-    {
-      "id": "ann-LjI0NDgyMQ",
-      "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episode 11",
-      "link": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-11/.244821",
-      "description": "You pierce my soul.",
-      "pubDate": "2026-12-16T00:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGF/cms/episode-review.5/244821/hello-witch-11.png.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ3ODc",
-      "title": "Viz Media Licenses Oreco Tachibana's The Warrior Maiden and the Thunder Emperor Manga (Updated)",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/viz-media-licenses-oreco-tachibana-the-warrior-maiden-and-the-thunder-emperor-manga/.244787",
-      "description": "First 2 chapters available in English",
-      "pubDate": "2026-12-16T00:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gID/cms/news.10/244787/hzdh9-ew8aacgh8.jpg"
-    },
-    {
-      "id": "ann-MS8uMjQ0ODE3",
-      "title": "From Far Away ‒ Episode 11",
-      "link": "https://www.animenewsnetwork.com/review/from-far-away/episode-11/.244817",
-      "description": "The Sky Demon is feared as the dark, and for many, the Awakening is merely that which will make the darkness deeper.  But the light can also drive away the darkness, so we see things for what they really are.",
-      "pubDate": "2026-12-15T23:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHK/cms/episode-review.5/244817/far-away-11.png.jpg"
-    },
-    {
-      "id": "ann-ZS8uMjQ0Nzg5",
-      "title": "OceanVeil Streams English Dub for My Girlfriend's Friend Anime",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/oceanveil-streams-english-dub-for-my-girlfriend-friend-anime/.244789",
-      "description": "Adam Curley, Alexandria Loverro, Sneha Kumar star in dub on December 18",
-      "pubDate": "2026-12-15T23:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY1/cms/news.10/242374/friend.png.jpg"
-    },
-    {
-      "id": "ann-LjI0NDc5Nw",
-      "title": "Devils' Crest ‒ Episode 7",
-      "link": "https://www.animenewsnetwork.com/review/devils-crest/episode-7/.244797",
-      "description": "Shimizu has never had the chance to make major choices in her life before. Now, she's left with a big one.",
-      "pubDate": "2026-12-15T22:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF8/cms/episode-review.5/244797/devilscrest-7.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ4MjU",
-      "title": "Jump Super Battle Manga Award Launches with Sakamoto Days, Bleach, My Hero Academia, Black Clover, Jujutsu Kaisen Creators",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/jump-super-battle-manga-award-launches-with-sakamoto-days-bleach-my-hero-academia-black-clover-/.244825",
-      "description": "Yūto Suzuki, Tite Kubo, Kohei Horikoshi, Yūki Tabata, Gege Akutami judge contest with publication/money as prizes",
-      "pubDate": "2026-12-15T22:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
       "image": null
-    },
-    {
-      "id": "ann-LjI0NDc5Ng",
-      "title": "Psyren ‒ Episode 8",
-      "link": "https://www.animenewsnetwork.com/review/psyren/episode-8/.244796",
-      "description": "While the strides this episode makes with the mystery of Psyren aren't anything revolutionary, they're at least a little more engaging than anything else the show has been doing.",
-      "pubDate": "2026-12-15T21:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDQ3OTQ",
-      "title": "Magical Girl Raising Project restart ‒ Episode 11",
-      "link": "https://www.animenewsnetwork.com/review/magical-girl-raising-project-restart/episode-11/.244794",
-      "description": "Both Pfle and Clantail seem to realize that the pieces aren’t fitting together right—wanting the other to admit that they are the culprit before hitting that fatal strike.",
-      "pubDate": "2026-12-15T20:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDgxNg",
-      "title": "Crunchyroll Announces Release Schedule for Winter 2027 Season",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/crunchyroll-announces-release-schedule-for-winter-2027-season/.244816",
-      "description": "The Guy She Was Interested In Wasn't a Guy at All, Sekiro: No Defeat, Mashle: Magic and Muscles Season 3, more anime",
-      "pubDate": "2026-12-15T19:38:37.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Mi8uMjQ0Nzkz",
-      "title": "Overgeared ‒ Episode 12",
-      "link": "https://www.animenewsnetwork.com/review/overgeared/episode-12/.244793",
-      "description": "I wouldn't say I'm champing at the bit for more, but I am at least glad that Overgeared landed on the funnier end of the gamer fantasy spectrum",
-      "pubDate": "2026-12-15T19:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDc2MA",
-      "title": "Ranma ½ Season 3 ‒ Episode 11",
-      "link": "https://www.animenewsnetwork.com/review/ranma-season-3/episode-11/.244760",
-      "description": "This emotionally immature lunkhead is not remotely ready for any kind of emotional attachment, let alone a romantic relationship.",
-      "pubDate": "2026-12-15T18:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-cHJpbC0yMDI3",
-      "title": "Chiikawa the Movie: The Secret of the Mermaid Island Heads to North American Theaters in April 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/15/chiikawa-the-movie-the-secret-of-the-mermaid-island-north-america-april-2027",
-      "description": "U.S. and Canadian release of anime film hit set for April 9",
-      "pubDate": "2026-12-15T18:28:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x519/e851c5bec3/chiikawa-north-america.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ4MTU",
-      "title": "GKIDS to Screen Chiikawa Anime Film in N. America on April 9",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/gkids-to-screen-chiikawa-anime-film-in-n-america-on-april-9/.244815",
-      "description": "English-subbed trailer streamed for Chiikawa the Movie: The Secret of the Mermaid Island",
-      "pubDate": "2026-12-15T17:45:32.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDQ3NTc",
-      "title": "Firefly Wedding ‒ Episode 10",
-      "link": "https://www.animenewsnetwork.com/review/firefly-wedding/episode-10/.244757",
-      "description": "Asagiri’s subplot brings to mind the debate about sex work: is it feminist or not?",
-      "pubDate": "2026-12-15T17:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDQ4MTM",
-      "title": "Final Love Live! Nijigasaki High School Idol Club Anime Film Streams Main Trailer",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/final-love-live-nijigasaki-high-school-idol-club-anime-film-streams-main-trailer/.244813",
-      "description": "Screenings to show rotating 4-part opening segment, ending sequence",
-      "pubDate": "2026-12-15T17:00:24.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-Y2h5cm9sbA",
-      "title": "Crunchyroll Winter 2027 Anime Season Lineup Announced!",
-      "link": "https://crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
-      "description": "The Guy She Was Interested In Wasn’t a Guy at All, Sekiro: No Defeat and more join Crunchyroll's new anime season",
-      "pubDate": "2026-12-15T17:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Seasonal Lineup",
-      "image": "https://a.storyblok.com/f/178900/1600x900/9ee0b8a6c2/crunchyroll-winter-2027-lineup-en.png"
-    },
-    {
-      "id": "cr-Y2h5cm9sbA",
-      "title": "Crunchyroll Winter 2027 Anime Dubs Include The Guy She Was Interested In Wasn't a Guy at All, Shangri-La Frontier Season 3 and More",
-      "link": "https://crunchyroll.com/news/announcements/2026/12/15/winter-2027-anime-dubs-crunchyroll",
-      "description": "Read the upcoming English dubs you can catch this winter!",
-      "pubDate": "2026-12-15T17:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Announcements",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/d0340360ea/the-guy-she-was-interested-in.jpg"
     }
   ]
 };
