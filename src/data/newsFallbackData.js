@@ -1,7 +1,17 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-18T16:58:30.640Z",
+  "lastUpdated": "2026-12-18T21:21:13.286Z",
   "items": [
+    {
+      "id": "cr-LWZpZ2h0cw",
+      "title": "ONE PIECE and the Fine Art of Setting up Big Ensemble Fights",
+      "link": "https://crunchyroll.com/news/features/2026/12/18/one-piece-marineford-fights",
+      "description": "Let’s look at how the Marineford Arc gets this right",
+      "pubDate": "2026-12-18T18:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Features",
+      "image": "https://a.storyblok.com/f/178900/960x540/6be8c0a708/one-piece.jpg"
+    },
     {
       "id": "mal-YXRpb249cnNz",
       "title": "Winter 2027 Preview",
@@ -116,7 +126,7 @@ export const INITIAL_NEWS_DATA = {
       "id": "mal-YXRpb249cnNz",
       "title": "'7-nin no Nemurihime' Reveals Additional Cast, Staff, Teaser Promo",
       "link": "https://myanimelist.net/news/75067044?_location=rss",
-      "description": "The official website for the television anime adaptation of Lee Fiok's 7-nin no Nemurihime (Seven Sleeping Beauties) revealed additional cast, staff and the teaser promotional video on Friday. The anime is scheduled to premiere in April 2027 on TV Tokyo and other stations. Voice actor Mamiko Noto (Sakamoto Days) is joining the cast as Lucia. Staff Assistant Director: Hotaka Kuramoto (Silent Witch: Chinmoku no Majo no Kakushigoto episode director) Animation Director: Miyabi Ozeki (Class no...",
+      "description": "The official website for the television anime adaptation of Lee Fiok's 7-nin no Nemurihime (Seven Sleeping Beauties) revealed additional cast, staff and the teaser promotional video on Friday. The anime is scheduled to premiere in April 2027 on TV Tokyo and other stations. Voice actor Mamiko Noto (Sakamoto Days) is joining the cast as Lucia. Staff Assistant Director: Hotaka Kuramoto (Silent Witch: Chinmoku no Majo no Kakushigoto episode director) Cheif Animation Director: Miyabi Ozeki (Cla...",
       "pubDate": "2026-12-18T11:42:45.000Z",
       "source": "MyAnimeList",
       "category": "News",
@@ -591,16 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Anime",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD4/cms/news.10/244855/tanuki.png.jpg"
-    },
-    {
-      "id": "cr-ZGVvLW5vd2x1",
-      "title": "Nowlu Shares Fool Night Anime Ending Song Music Video",
-      "link": "https://crunchyroll.com/news/latest/2026/12/17/fool-night-anime-ending-song-music-video-nowlu",
-      "description": "The song has surpassed 600,000 streams",
-      "pubDate": "2026-12-17T02:25:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/5734b7ee57/nowlu-iki-mv.jpg"
     }
   ]
 };
