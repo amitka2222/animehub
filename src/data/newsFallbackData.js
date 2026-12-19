@@ -1,7 +1,187 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-19T02:49:23.777Z",
+  "lastUpdated": "2026-12-19T11:06:54.838Z",
   "items": [
+    {
+      "id": "cr-YWwtY2FzdA",
+      "title": "Gokigenyo, Ikkyoku Ikaga? Anime Reveals 2027 Broadcast, Teaser Trailer and Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/gokigenyo-ikkyoku-ikaga-anime-2027-release-date-teaser-trailer-visual-cast",
+      "description": "The slice-of-life series' main cast was also revealed",
+      "pubDate": "2026-12-19T09:30:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/efdd86b583/gokigenyo-ikkyoku-ikaga.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
+      "link": "https://myanimelist.net/news/75069736?_location=rss",
+      "description": "The official website for the television anime adaptation of Tsukasa Unohana's Gokigen You Ikkyoku Ikaga (Good Day to You, How About a Game?) revealed the main cast pair, additional staff, a teaser visual (pictured), and a teaser promotional video on Saturday. The anime series is scheduled to premiere in 2027. Voice actors Kana Hanaiwa and Yurie Funato (Hoshikuzu Telepath) are starring as Sae Kitaoji and Chise Kannami, respectively. Staff Art Director: Masanori Nishiyama (Aishiteru Game wo O...",
+      "pubDate": "2026-12-19T09:22:56.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797672043-39b84ab99ddd559fd73b58661fd632bb.jpeg"
+    },
+    {
+      "id": "cr-dHJhaWxlcg",
+      "title": "Naruto Shadow Rising Manga Reveals 2027 Release in Weekly Shonen Jump",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/naruto-shadow-rising-manga-2027-release-trailer",
+      "description": "A trailer for the manga series was shown at Jump Festa 2027",
+      "pubDate": "2026-12-19T08:58:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1491x836/4ace8164e2/naruto-shadow-rising-manga-teaser.png"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Fifth 'Boku no Hero Academia' Anime Movie Announced",
+      "link": "https://myanimelist.net/news/75069606?_location=rss",
+      "description": "The Boku no Hero Academia (My Hero Academia) Jump Super Stage at Jump Festa 2027 announced the fifth anime movie on Saturday, revealing the main staff and an announcement promotional video. Staff Director: Kenji Nagasaki (Boku no Hero Academia) Character Design: Yoshihiko Umakoshi (Majo Minarai wo Sagashite) Chief Executive Supervision: Kouhei Horikoshi Production Supervision: Bones Studio: Bones Film Horikoshi will serve as the chief executive supervisor for the first time. The new movie shows...",
+      "pubDate": "2026-12-19T08:18:52.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797668490-e4f2619f5c9f687936b280a0cd6e4ec7.jpeg"
+    },
+    {
+      "id": "cr-c3RhLTIwMjc",
+      "title": "New My Hero Academia Anime Film Announced",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/my-hero-academia-new-anime-film-announced-jump-festa-2027",
+      "description": "Manga creator Kohei Horikoshi steps into the role of \"Chief Executive Producer\"",
+      "pubDate": "2026-12-19T08:01:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1492x841/eb131d50bf/my-hero-academia-5th-movie-teaser.png"
+    },
+    {
+      "id": "cr-c3UtY2FzdA",
+      "title": "Nue's Exorcist Anime Reveals Teaser Trailer, More Cast",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/nues-exorcist-anime-teaser-trailer-shiroha-kyokotsu-cast",
+      "description": "Studio Hibari (TOUKEN ANKI) produces the series based on the Shonen Jump manga",
+      "pubDate": "2026-12-19T08:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/11d2c1bc2a/nues-exorcist.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere",
+      "link": "https://myanimelist.net/news/75069587?_location=rss",
+      "description": "The Jujutsu Kaisen Jump Super Stage at Jump Festa 2027 revealed additional cast, staff, and the first promotional video for the fourth season on Saturday. The new season is scheduled to premiere in October 2027. Voice actors Ami Koshimizu (Yasei no Last Boss ga Arawareta!) and Miyuki Sawashiro (Fate/Apocrypha) are both joining the cast as Hana Kurusu. Staff Director: Takeru Satou (Chainsaw Man episode director) NEW Assistant Director: Shouta Goshozono (Jujutsu Kaisen 2nd Season director) NEW Se...",
+      "pubDate": "2026-12-19T07:51:50.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797666641-6ce455a34ffa902f189a4bee4f32bf2e.jpeg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Nue no Onmyouji' Reveals Additional Cast Pair, Teaser Promo",
+      "link": "https://myanimelist.net/news/75069499?_location=rss",
+      "description": "The Nue no Onmyouji (Nue's Exorcist) presentation at Jump Festa 2027's Jump Studio stage revealed an additional cast pair and a teaser promotional video on Saturday. The anime series adapting Kouta Kawae's supernatural action manga is scheduled to premiere on TV Asahi's nationwide network in Summer 2027. Voice actors Shuu Uchida (Asobi Aso-base) and Youhei Azakami (Bungou Stray Dogs 4th Season) are joining the cast as Shiroha Fujino and Kyoukotsu, respectively. Hiroyuki Hash...",
+      "pubDate": "2026-12-19T07:07:18.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797663954-67d0fa56beaa913dad7a559bc01055e9.jpeg"
+    },
+    {
+      "id": "cr-cHJlbWllcmU",
+      "title": "JUJUTSU KAISEN Season 4 Anime Premieres in October 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/jujutsu-kaisen-season-4-anime-1st-trailer-october-2027-premiere",
+      "description": "The new JUJUTSU KAISEN season also released a new trailer at Jump Festa",
+      "pubDate": "2026-12-19T07:04:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1076/a314d39477/jujutsu-kaisen-season-4-culling-game-part-2-sukuna.png"
+    },
+    {
+      "id": "cr-ZGluZy1zb25n",
+      "title": "Sakamoto Days Season 2 Anime Releases New Trailer Featuring WurtS Ending Song",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/sakamoto-days-season-2-anime-new-trailer-wurts-ending-song",
+      "description": "The new season is premieres on January 18, 2027",
+      "pubDate": "2026-12-19T06:56:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/1e6f5cd5c8/sakamoto-days-saeason-2-main-trailer-2.png"
+    },
+    {
+      "id": "cr-LXZpc3VhbA",
+      "title": "Kaiju No. 8: The Final Mission Anime Film Reveals Character Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/kaiju-no-8-the-final-mission-anime-film-character-visual",
+      "description": "The movie is scheduled to open in Japan in 2027",
+      "pubDate": "2026-12-19T05:41:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/47d2260403/kaiju-no-8-season-2.jpg"
+    },
+    {
+      "id": "cr-cHJlbWllcmU",
+      "title": "World Trigger Anime Reboot Project Premieres in October 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/world-trigger-anime-reboot-october-2027-premiere",
+      "description": "Toei Animation will continue to work on the new World Trigger anime",
+      "pubDate": "2026-12-19T05:32:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1492x839/afe79ba0f0/world-trigger-reboot.png"
+    },
+    {
+      "id": "cr-LXRyYWlsZXI",
+      "title": "Girl meets Rock! TV Anime Releases Teaser Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/girl-meets-rock-tv-anime-teaser-trailer",
+      "description": "The adaptation of Kuwahali's manga is set to premiere in July 2027",
+      "pubDate": "2026-12-19T04:38:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/0cc6a275c0/girl-meets-rock-teaser-trailer.png"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
+      "link": "https://myanimelist.net/news/75069199?_location=rss",
+      "description": "The Boukyaku Battery (Oblivion Battery) Jump Super Stage at Jump Festa 2027 revealed four supporting cast members and a key visual (pictured) for the second season on Saturday. The anime series adapting Eco Mikawa's baseball manga will premiere on TV Tokyo in April 2027. Cast Toshiyuki Kuga: Hiroya Egashira (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season) Shigemitsu Masumura: Seiichirou Yamashita (Horimiya) Kyouji Sengoku: Kenji Akabane (Kusuriya no Hitorigoto) Shinobu Kozato: T...",
+      "pubDate": "2026-12-19T03:56:20.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797652538-e757b505728cc0be0e357d08aefc004c.jpeg"
+    },
+    {
+      "id": "cr-bWVtYmVycw",
+      "title": "Oblivion Battery Season 2 Anime Reveals Key Visual, New Cast Members",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/oblivion-battery-season-2-anime-key-visual-new-cast-members",
+      "description": "The new season is set to premiere in April 2027",
+      "pubDate": "2026-12-19T03:55:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/d0452c19a1/oblivion-battery-season2-header.png"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Kagurabachi' Reveals Additional Staff, First Promo",
+      "link": "https://myanimelist.net/news/75069182?_location=rss",
+      "description": "The Kagurabachi Jump Super Stage at Jump Festa 2027 revealed additional staff, the first key visual (pictured), and first promotional video on Saturday. The anime series adapting Takeru Hokazono's action fantasy manga will premiere on April 3, 2027 at 10:30 p.m. on TV Tokyo's new DoAni programming block. Staff Assistant Director: Shuuhei Fuchimoto (World Is Dancing) Series Composition, Script: Oki Murayama (The iDOLM@STER Cinderella Girls: U149) Action Director: Tooru Iwazawa (Sousou n...",
+      "pubDate": "2026-12-19T03:44:04.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797651830-61b1526001a7c7dcaa96b07d219af2f7.jpeg"
+    },
+    {
+      "id": "cr-dWFsLWNhc3Q",
+      "title": "Kagurabachi Anime Premieres April 3, 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/kagurabachi-anime-april-3-2027-premiere-new-trailer-visual-cast",
+      "description": "The anime's first official trailer and key visual were also released during Jump Festa",
+      "pubDate": "2026-12-19T03:33:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/819cdee7c2/kagurabachi_header.jpg"
+    },
+    {
+      "id": "cr-a2V5LWFydA",
+      "title": "Phantom Busters Anime Shares New Character Voice Trailers and Visuals",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/phantom-busters-anime-character-voice-trailer-key-art",
+      "description": "Adaptation based on Neoshoco's manga premieres in 2027",
+      "pubDate": "2026-12-19T03:23:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/34fc212a74/phantom-busters-character-reveal-trailer.png"
+    },
     {
       "id": "cr-LXRyYWlsZXI",
       "title": "Ultimate Exorcist Kiyoshi TV Anime Announces 2028 Premiere in Teaser Trailer",
@@ -421,186 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Anime",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gOD/cms/interview/243537/04-mobile-suit-gundam-seed-freedom-zero-at-nycc.png.jpg"
-    },
-    {
-      "id": "ann-MS8uMjQ0OTEy",
-      "title": "The World's Strongest Witch ‒ Episode 11",
-      "link": "https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-11/.244912",
-      "description": "The last thing I expected from a LitRPG anime in 2026 is an actually funny bikini armor joke that doesn’t just play into the sexism it’s claiming to critique.",
-      "pubDate": "2026-12-17T13:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI0/cms/episode-review.5/244912/strongest-witch-episode-11-review-image.png.jpg"
-    },
-    {
-      "id": "ann-LjI0NDkxMQ",
-      "title": "Reincarnated as a Sword Season 2 ‒ Episode 12",
-      "link": "https://www.animenewsnetwork.com/review/reincarnated-as-a-sword-season-2/episode-12/.244911",
-      "description": "In the end, the various visible growing pains in this anime and its story still make clear that it was, in fact, growing.",
-      "pubDate": "2026-12-17T12:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gCC/cms/episode-review.5/244911/raas2121.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027",
-      "link": "https://myanimelist.net/news/75063997?_location=rss",
-      "description": "The official website of the Chiyu Mahou no Machigatta Tsukaikata 2nd Season (The Wrong Way to Use Healing Magic Season 2) television anime revealed new cast, staff, a teaser visual (pictured) and a teaser promotional video on Thursday. The anime adapting Kurokata's adventure fantasy light novel is scheduled to premiere in July 2027. Cast Ken Usato: Shouga Sakata (Chainsaw Man) Suzune Inukami: Ayaka Nanase (Megami-ryou no Ryoubo-kun.) Kazuki Ryuusen: Kengo Takanashi (Dorohedoro) Amako: Saya...",
-      "pubDate": "2026-12-17T11:45:17.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797507360-643fbcb3baeb9386f74db30d38d7a6cc.jpeg"
-    },
-    {
-      "id": "ann-ci8uMjQ0OTI0",
-      "title": "BanG Dream! It's MyGo!!!!! // Ave Mujica Anime Reveals Main Trailer",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-17/bang-dream-its-mygo-ave-mujica-anime-reveals-main-trailer/.244924",
-      "description": "Trailer previews both opening theme songs",
-      "pubDate": "2026-12-17T11:40:52.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG0/cms/news.10/244924/my-go-ave.jpg"
-    },
-    {
-      "id": "cr-ZXItdmlzdWFs",
-      "title": "The Wrong Way to Use Healing Magic Season 2 Anime Premieres in July 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/17/the-wrong-way-to-use-healing-magic-season-2-anime-july-2027-release-date-teaser-trailer-visual",
-      "description": "A teaser trailer and visual were also unveiled today",
-      "pubDate": "2026-12-17T11:03:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/ef5cfe4bba/the-wrong-way-to-use-healing-magic-season-2.jpg"
-    },
-    {
-      "id": "cr-dHJhaWxlcg",
-      "title": "MONOGATARI Series OFF & MONSTER Season Wazamonogatari Karen Ogre Anime Releases New Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/17/monogatari-series-off-monster-season-wazamonogatari-karen-ogre-anime-opening-theme-song-trailer",
-      "description": "The episode's opening theme song is previewed",
-      "pubDate": "2026-12-17T10:15:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/1ff8190664/monogatari-series-off-and-monster-season-wazamonogatari-karen-ogre.jpg"
-    },
-    {
-      "id": "ann-LjI0NDkyMQ",
-      "title": "Cherry and Virgin Anime Film Reveals March 19 Opening in Trailer",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-17/cherry-and-virgin-anime-film-reveals-march-19-opening-in-trailer/.244921",
-      "description": "Film previous won awards at Fantasia Int'l Film Fest, Nagoya Int'l Animation Film Fest",
-      "pubDate": "2026-12-17T10:05:45.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJE/youtube/MG3r0ryz1Rk.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Manga 'Hoshi Tabi Shounen' Gets TV Anime in 2027",
-      "link": "https://myanimelist.net/news/75063822?_location=rss",
-      "description": "Mainichi Broadcasting System opened an official website for a television anime adaptation of Sakana Sakatsuki's Hoshi Tabi Shounen (Star Tripper) manga on Thursday, revealing the lead cast, main staff, a teaser visual (pictured), and a teaser promotional video. The anime is scheduled to premiere in 2027. Voice actress Megumi Han ([Oshi no Ko]) is starring the anime as 303. Staff Director, Series Composition: Yuuta Murano (Yubisaki to Renren) Character Design: Yumi Nakamura (Liar Liar) Music...",
-      "pubDate": "2026-12-17T09:43:37.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797500574-8b86536714fff59b737aeac67915cc11.jpeg"
-    },
-    {
-      "id": "ann-Ny8uMjQ0OTIy",
-      "title": "Sakana Sakatsuki's Star Tripper Manga Gets TV Anime in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-17/sakana-sakatsuki-star-tripper-manga-gets-tv-anime-in-2027/.244922",
-      "description": "Megumi Han stars in series at studio Ajiado",
-      "pubDate": "2026-12-17T09:40:47.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL5/cms/news.10/244922/star-tripper.jfif.jpeg"
-    },
-    {
-      "id": "cr-dWFsLWNhc3Q",
-      "title": "Star Tripper Anime Adaptation Announced for 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/17/star-tripper-anime-adaptation-announced-for-2027-teaser-trailer-visual-cast",
-      "description": "The series follows a traveler with the Planetarium Ghost Travel company",
-      "pubDate": "2026-12-17T09:30:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/17b4b568bf/star-tripper.jpg"
-    },
-    {
-      "id": "ann-LjI0NDkyMA",
-      "title": "Monogatari Off & Monster Season Anime's New Episode Previewed in Video",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-17/monogatari-off-and-monster-season-anime-new-episode-previewed-in-video/.244920",
-      "description": "Eri Kitamura performs opening theme for episode airing on December 31",
-      "pubDate": "2026-12-17T09:06:11.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH9/youtube/81NKxsWgdvM.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ4NTk",
-      "title": "Monster Strike Franchise's Mera×Death: Shinigami to Boku no Ijō na Koi TV Anime Reveals Ending Theme Song Artist",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-17/monster-strike-franchise-mera-death-shinigami-to-boku-no-ijo-na-koi-tv-anime-reveals-ending-theme-/.244859",
-      "description": "Kvi Baba performs \"Shinu Kurai ni\" ending song",
-      "pubDate": "2026-12-17T09:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/news.9/242234/mera-death.png.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ5MTg",
-      "title": "Trails Beyond the Horizon II Game Debuts in 2027 for PS5, Switch 2, PC",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-17/trails-beyond-the-horizon-ii-game-debuts-in-2027-for-ps5-switch-2-pc/.244918",
-      "description": "Trails in the Sky the 3rd, Trails from Zero also get remakes following 1st 2 Trails in the Sky games",
-      "pubDate": "2026-12-17T08:53:40.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/cms/news.10/244918/logo.png.jpg"
-    },
-    {
-      "id": "ann-My8uMjQ0ODEw",
-      "title": "The Apothecary Diaries Anime Film Opens at #2, Godzilla Minus Zero Stays at #3",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-17/the-apothecary-diaries-anime-film-opens-at-no.2-godzilla-minus-zero-stays-at-no.3/.244810",
-      "description": "Chiikawa anime film stays at #4, The Witch on the Holy Night at #6, live-action My Sister's Boyfriend film drops to #8",
-      "pubDate": "2026-12-17T07:58:58.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.9/239226/the-apothecary-diaries-movie.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Makoto Shinkai Announces 'Mado' Anime Movie for 2027",
-      "link": "https://myanimelist.net/news/75063464?_location=rss",
-      "description": "A new anime movie titled Mado (Window Between Us) by Makoto Shinkai was announced at the director's new work press conference at the Tokyo Node Hall in Tokyo on Thursday. Film production and distribution company TOHO simultaneously opened an official website, revealing the lead cast and first visual (pictured). The movie will open in theaters in Japan in 2027. Actress Kurumi Inagaki is starring as the lead character Inaho. Shinkai (Kimi no Na wa., Tenki no Ko) is credited as the original cr...",
-      "pubDate": "2026-12-17T05:46:32.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797486327-ad1cbb5eef5db6e60c8cfbd106eabc26.jpeg"
-    },
-    {
-      "id": "ann-Zy8uMjQ0OTEz",
-      "title": "Makoto Shinkai Reveals New Film 'Window between us' for 2027 Opening",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-17/makoto-shinkai-reveals-new-film-window-between-us-for-2027-opening/.244913",
-      "description": "Kurumi Inagaki stars in film as protagonist Inaho",
-      "pubDate": "2026-12-17T05:46:11.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIU/cms/news.10/244913/mado.jpg"
-    },
-    {
-      "id": "cr-dWFsLWNhc3Q",
-      "title": "Makoto Shinkai's Next Movie \"Window between us\" Reveals Teaser Visual, Cast",
-      "link": "https://crunchyroll.com/news/latest/2026/12/17/makoto-shinkai-movie-window-between-us-teaser-visual-cast",
-      "description": "Shinkai's next movie will open in Japan in 2027",
-      "pubDate": "2026-12-17T05:03:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1200x630/023e1fe09a/window-between-us.png"
-    },
-    {
-      "id": "ann-Ly4yNDQ2Nzk",
-      "title": "Galaxy Express 999 Celebrated With Next Film's Visual & GODIEGO Rock Band's Cover",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-16/galaxy-express-999-celebrated-with-next-film-visual-and-godiego-rock-band-cover/.244679",
-      "description": "They're taking you on a journey to the stars",
-      "pubDate": "2026-12-17T04:59:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY5/cms/interest.3/244679/galaxy-express-999-visual-2026.jpg"
     }
   ]
 };
