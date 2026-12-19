@@ -1,7 +1,67 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-18T21:21:13.286Z",
+  "lastUpdated": "2026-12-19T02:49:23.777Z",
   "items": [
+    {
+      "id": "cr-LXRyYWlsZXI",
+      "title": "Ultimate Exorcist Kiyoshi TV Anime Announces 2028 Premiere in Teaser Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/ultimate-exorcist-kiyoshi-tv-anime-2028-premiere-teaser-trailer",
+      "description": "Kakeru Hatano voices the protagonist, Kiyoshi Harai",
+      "pubDate": "2026-12-19T02:29:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/34ebebfc91/ultimate-exorcist-kiyoshi-teaser-trailer.png"
+    },
+    {
+      "id": "cr-LXZpc3VhbA",
+      "title": "RILAKKUMA Anime Confirms More Episodes with New Trailer, Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/rilakkuma-anime-confirms-more-episodes-with-new-trailer-visual",
+      "description": "Crunchyroll streams adaptation based on San-X mascot character",
+      "pubDate": "2026-12-19T01:23:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x539/633e784145/rilakkuma_header4.jpg"
+    },
+    {
+      "id": "cr-bWUtc29uZw",
+      "title": "New KochiKame: Tokyo Beat Cops Anime Reveals April 2027 Broadcast, Opening Theme Song",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/new-kochikame-anime-april-2027-premiere-ali-opening-theme-song",
+      "description": "Akitaro Daichi (ME & ROBOCO) serves as director at Studio Gallop",
+      "pubDate": "2026-12-19T01:14:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/740b9a2bc9/new-kochikame-tokyo-beat-cops.jpg"
+    },
+    {
+      "id": "cr-LXZpc3VhbA",
+      "title": "MASHLE: MAGIC AND MUSCLES Live-Action Movie Releases Poster Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/mashle-magic-and-muscles-live-action-movie-poster-visual",
+      "description": "The adaptation of Hajime Komoto's manga hits Japanese theaters March 19, 2027",
+      "pubDate": "2026-12-19T01:07:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/f4b843c408/mashle-live-action-poster-visual-header.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Web Manga 'Last Boss Shoujo Akari' Gets TV Anime",
+      "link": "https://myanimelist.net/news/75068788?_location=rss",
+      "description": "The Jumptoon booth at Jump Festa 2027 announced a television anime adaptation of Kiraku Kishima and Aru Sakamine's Last Boss Shoujo Akari (Akari The Final Boss Girl) web manga on Saturday, revealing the main cast, staff, a teaser visual (pictured), and an announcement promo. Voice actress Yoshino Aoyama (Cheat Fuyo) is starring as Akari Yamamoto. Staff Director: Naoko Takeichi (Kono Kaisha ni Suki na Hito ga Imasu) Series Composition, Script: Michiko Yokote (Yofukashi no Uta) Character Desi...",
+      "pubDate": "2026-12-19T01:01:41.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797642053-a5125e5e0b139d29641f374e2d8800f1.jpeg"
+    },
+    {
+      "id": "cr-Y2h5cm9sbA",
+      "title": "Akari The Final Boss Girl TV Anime Adaptation Announced, Will Stream on Crunchyroll",
+      "link": "https://crunchyroll.com/news/latest/2026/12/19/akari-the-final-boss-girl-anime-stream-crunchyroll",
+      "description": "Naoko Takeichi will direct the series at LIDENFILMS",
+      "pubDate": "2026-12-19T00:01:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1492x839/af6cf04404/akari-the-final-boss-girl.png"
+    },
     {
       "id": "cr-LWZpZ2h0cw",
       "title": "ONE PIECE and the Fine Art of Setting up Big Ensemble Fights",
@@ -541,66 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Anime",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY5/cms/interest.3/244679/galaxy-express-999-visual-2026.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Omae, Tanuki ni Naranee ka?' Announces Main Cast Pair, Summer 2027 Premiere",
-      "link": "https://myanimelist.net/news/75063379?_location=rss",
-      "description": "The official website for the television anime adaptation of Tomo Nagawa's Omae, Tanuki ni Naranee ka? (Would You like to Be a Tanuki?) manga revealed the main cast and first key visual (pictured) on Thursday. The anime is scheduled to premiere in July 2027. Voice actors Shougo Yano (Given) and Sayumi Suzushiro (Seihantai na Kimi to Boku) are starring as Koganemaru and Yuki Nonohara, respectively. Jun Kamiya (Kingdom) is directing the anime at Nippon Animation. Masaki Wachi (Garo: Guren no T...",
-      "pubDate": "2026-12-17T04:32:39.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797481927-014ad02bc5683e92ec81ea8c83853de3.jpeg"
-    },
-    {
-      "id": "ann-Ly4yNDQ4NjI",
-      "title": "Street Fighter 6's Chun-Li Dances With Star Detective Precure!'s Cure Answer",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-16/street-fighter-6-chun-li-dances-with-star-detective-precure-s-cure-answer/.244862",
-      "description": "Cure Answer & Cure Mystique got to do SF6 poses, so it's time for the Street Fighter cast to reciprocate",
-      "pubDate": "2026-12-17T04:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH8/youtube/5GuqOgRcqBI.jpg"
-    },
-    {
-      "id": "cr-YWluLWNhc3Q",
-      "title": "Omae, Tanuki ni Narane ka? Anime Unveils July 2027 Premiere, Visual, Main Cast",
-      "link": "https://crunchyroll.com/news/latest/2026/12/17/omae-tanuki-ni-narane-ka-anime-july-2027-premiere-visual-main-cast",
-      "description": "Shogo Yano and Sayumi Suzushiro play the main characters",
-      "pubDate": "2026-12-17T04:26:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/776f8ffcc1/would-you-like-to-be-a-tanuki-header.jpg"
-    },
-    {
-      "id": "ann-YS8uMjQ0OTEw",
-      "title": "Sing \"Yesterday\" for Me's Kei Toume Launches New Aranagi-sama Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-16/sing-yesterday-for-me-kei-toume-launches-new-aranagi-sama-manga/.244910",
-      "description": "Manga is serialization of earlier 1-shot published in 2016",
-      "pubDate": "2026-12-17T03:41:30.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHF/cms/news.10/244910/aranagisama.jpg"
-    },
-    {
-      "id": "ann-LjI0NDkwNw",
-      "title": "Real Account's Okushō Launches Duel Masters Loop Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-16/real-account-okusho-launches-duel-masters-loop-manga/.244907",
-      "description": "Story of boy who travels in time from 2027 to Duel Master's launch in 2002",
-      "pubDate": "2026-12-17T03:37:24.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/244907/duelmastersloop.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQ4NTU",
-      "title": "'Would you like to be a tanuki?' TV Anime Unveils Main Cast Members, July 2027 Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-16/would-you-like-to-be-a-tanuki-tv-anime-unveils-main-cast-members-july-2027-debut/.244855",
-      "description": "Shōgo Yano, Sayumi Suzushiro star in Nippon Animation series",
-      "pubDate": "2026-12-17T03:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD4/cms/news.10/244855/tanuki.png.jpg"
     }
   ]
 };
