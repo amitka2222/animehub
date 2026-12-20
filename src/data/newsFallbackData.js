@@ -1,7 +1,207 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-20T02:31:33.042Z",
+  "lastUpdated": "2026-12-20T11:16:27.819Z",
   "items": [
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Manga 'Egao no Taenai Shokuba desu.', 'Amayo no Tsuki' Enter Hiatus",
+      "link": "https://myanimelist.net/news/75072839?_location=rss",
+      "description": "The official X (formerly Twitter) account for Kuzushiro&rsquo;s Egao no Taenai Shokuba desu. (A Mangaka's Weirdly Wonderful Workplace) and Amayo no Tsuki (The Moon on a Rainy Night) announced that both manga will be going on hiatus due to the author's poor health. The statement confirmed that serialization of both titles will be suspended for the time being, with plans to resume around February 2027. The details regarding its return schedule will be announced through the official X ac...",
+      "pubDate": "2026-12-20T09:49:57.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797760062-93e1c096ab8849b4037cdbeb7d6a01d2.jpeg"
+    },
+    {
+      "id": "cr-LXZpc3VhbA",
+      "title": "ONE PIECE FILM GOD VALLEY Anime Movie Announces August 6, 2027 Release in Japan",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/one-piece-film-god-valley-anime-film-august-6-2027-release-japan-teaser-trailer-visual",
+      "description": "A special teaser trailer for the film was revealed at Jump Festa 2027",
+      "pubDate": "2026-12-20T09:28:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1948x1096/dc30f8d623/one-piece-film-god-valley-anime-film-teaser.png"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Dark Gathering: Kyoto - Shiigyaku Kikyou-hen' Reveals Additional Cast, Staff, Teaser Promo for Summer 2027",
+      "link": "https://myanimelist.net/news/75072631?_location=rss",
+      "description": "The Dark Gathering Jump Studio stage revealed additional cast, staff, and a teaser promo for the second season on Sunday. The new season, subtitled Kyoto - Shiigyaku Kikyou-hen (Kyoto Operation Bellflower Regicide Arc), will premiere in Summer 2027. Voice actor Akira Ishida (Yomi no Tsugai) is joining the cast as Jinja no Ojisan (Man at the Shrine). Staff Director: Hiroshi Ikehata (Kaya-chan wa Kowakunai) Series Composition: Shigeru Murakoshi (Apocalypse Hotel) NEW Character Design: Yuuri Ichino...",
+      "pubDate": "2026-12-20T08:18:19.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797754658-e70bc3bba4465fcc384131451b940e26.jpeg"
+    },
+    {
+      "id": "cr-ci10cmFpbGVy",
+      "title": "Dark Gathering Season 2 Kyoto Operation Bellflower Regicide Arc Anime Announces July 2027 Premiere in Teaser Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/dark-gathering-season-2-kyoto-operation-bellflower-regicide-arc-anime-july-2027-premiere-teaser-trailer",
+      "description": "Akira Ishida is cast as the Man at the Shrine",
+      "pubDate": "2026-12-20T08:14:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/7e6d1775bb/dark-gathering-season-2-teaser-trailer.png"
+    },
+    {
+      "id": "cr-cmluZy0yMDI3",
+      "title": "Bleach Spin-Off Novel \"DON'T BLEACH MY FIST\" Gets Manga Adaptation in Spring 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/bleach-spin-off-dont-bleach-my-fist-manga-adaptation-spring-2027",
+      "description": "The manga adapts the light novel of the same name",
+      "pubDate": "2026-12-20T07:10:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/e1c138d5e1/dont-bleach-my-fist.png"
+    },
+    {
+      "id": "cr-bWUtc29uZ3M",
+      "title": "Akane-banashi Season 2 Anime Reveals Opening, Ending Theme Songs in Main Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/akane-banashi-season-2-anime-main-trailer-natsuki-hanae-cast-opening-ending-theme-songs",
+      "description": "Natsuki Hanae also joins the cast as Rokuro Kashiwaya",
+      "pubDate": "2026-12-20T07:02:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1076/634e130bd5/akane-banashi-season-2-anime-main-trailer.png"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Haikyuu!! Movie: vs. Chiisana Kyojin' Announces Additional Cast",
+      "link": "https://myanimelist.net/news/75072432?_location=rss",
+      "description": "The Haikyuu!! Jump Super Stage at Jump Festa 2027 revealed additional cast and a third teaser promotional video for the second part of the two-part movie, Haikyuu!! Movie: vs. Chiisana Kyojin, on Sunday. The movie will open in theatres in Japan on June 4, 2027. Cast Gao Hakuba: Takanori Miyazaku Aikichi Suwa: Ryunosuke Watanuki (Blue Lock) Izuru Nozawa: Tatsumaru Tachibana (Ao Ashi) Keiichirou Kambayashi: Chiharu Sawashiro (Wind Breaker) Kazuyoshi Bessho: Genta Nakamura (Seihantai na Kimi to Bok...",
+      "pubDate": "2026-12-20T06:51:10.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797749258-a9763fc7deb6e88f6dd2debfb41d5b99.jpeg"
+    },
+    {
+      "id": "cr-ZXctdmlzdWFs",
+      "title": "Mr. Clice Anime Releases New Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/mr-clice-anime-new-visual",
+      "description": "Comedic spy series from the author of KochiKame has been published since 1985",
+      "pubDate": "2026-12-20T06:20:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1064x599/ea79412275/mr-clice-teaser-visual-header.png"
+    },
+    {
+      "id": "cr-LXRyYWlsZXI",
+      "title": "WITCH WATCH Season 2 Anime Announces October 2027 Premiere in Teaser Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/witch-watch-season-2-anime-october-2027-premiere-teaser-trailer",
+      "description": "All of the main voice cast will return for the second season",
+      "pubDate": "2026-12-20T06:04:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/9e987386c3/witch-watch-season-2-teaser-trailer.png"
+    },
+    {
+      "id": "cr-cmVsZWFzZQ",
+      "title": "SPY x FAMILY Anime Reveals Season 4's October 2027, New Film's Winter 2027 Premieres",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/spy-x-family-anime-season-4-october-2027-movie-2-winter-2027-release",
+      "description": "An illustration and a super teaser visual were also shared at Jump Festa 2027",
+      "pubDate": "2026-12-20T05:40:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/1424d8f7f2/spy-x-family-season-3.jpg"
+    },
+    {
+      "id": "cr-dmlzdWFscw",
+      "title": "DAN DA DAN Season 3 Anime Reveals July 2027 Premiere, Film Announced for 2028",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/dandadan-season-3-anime-july-2027-movie-2028-teaser-visuals",
+      "description": "Key visuals for both the new season and film were released at Jump Festa",
+      "pubDate": "2026-12-20T05:19:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/0ce6fb1473/dan-da-dan.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Dandadan' Gets Movie in 2028, 3rd Season Airs in Summer 2027",
+      "link": "https://myanimelist.net/news/75072236?_location=rss",
+      "description": "The Dandadan Jump Super Stage at Jump Festa 2027 unveiled an anime movie, its main staff, visual (pictured below right) two additional cast, staff, and a key visual (pictured top right) for the third anime season on Sunday. The anime series adapting Yukinobu Tatsu's supernatural comedy manga will air in July 2027, with the sequel movie slated for a 2028 premiere. Staff Director: Tetsuya Wakano (Donten ni Warau Gaiden) NEW Series Composition, Script: Hiroshi Seko (Dorohedoro) Music: Kensuke...",
+      "pubDate": "2026-12-20T05:06:24.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797742984-61b44fbcfd55597b0a9977199e25eaf6.jpeg"
+    },
+    {
+      "id": "cr-ZW5rby1jYXN0",
+      "title": "Chained Soldier Season 3 Anime Casts Yui Ishikawa as Waruwala Piripenko",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/chained-soldier-season-3-anime-yui-ishikawa-waruwala-piripenko-cast",
+      "description": "Masafumi Tamura will continue to serve as the director",
+      "pubDate": "2026-12-20T04:58:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/78f8953a5f/chained-soldier-yui-ishikawa-walwala-pilipenko.jpg"
+    },
+    {
+      "id": "cr-ZW1lLXNvbmc",
+      "title": "MASHLE: MAGIC AND MUSCLES Season 3 Anime Shares New Trailer, Theme Song News",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/mashle-magic-and-muscles-season-3-anime-trailer-2-opening-ending-theme-song",
+      "description": "The new season will premiere on January 9, 2027",
+      "pubDate": "2026-12-20T04:33:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/aff2321f1c/mashle-season-3-trailer-hero.png"
+    },
+    {
+      "id": "cr-dHJhaWxlcg",
+      "title": "Chainsaw Man Assassins Arc TV Anime Premieres in Summer 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/chainsaw-man-assassins-arc-tv-anime-summer-2027-premiere-teaser-trailer",
+      "description": "A brand new teaser trailer was also released at Jump Festa 2027",
+      "pubDate": "2026-12-20T03:59:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1507x796/b38312dc0d/chainsaw-man-assassins-arc.png"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Chainsaw Man: Shikaku-hen' Unveils Supporting Cast, Third Teaser Promo for Summer 2027",
+      "link": "https://myanimelist.net/news/75072092?_location=rss",
+      "description": "The Jump Super Stage for Chainsaw Man: Shikaku-hen (Chainsaw Man: Assassins Arc) at Jump Festa 2027 revealed five supporting cast and a third teaser promotional video on Sunday. The anime series adapting Tatsuki Fujimoto's action fantasy manga will air in Summer 2027. Cast Hirofumi Yoshida: Yuuma Uchida (Jujutsu Kaisen) Elder Brother: Ryoutarou Okiayu (Bleach) Master: Mamiko Noto (Re:Zero kara Hajimeru Isekai Seikatsu) Quanxi: Yuu Kobayashi (Dorohedoro) Santa Claus: Jin Urayama (Summertime...",
+      "pubDate": "2026-12-20T03:50:25.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797738580-923217571310d091ca0be934c73f8754.jpeg"
+    },
+    {
+      "id": "cr-cmVsZWFzZQ",
+      "title": "HAIKYU!!: VS The Little Giant Anime Film Reveals June 4, 2027 Japan Premiere in Teaser Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/haikyu-vs-the-little-giant-anime-film-haikyu-where-monsters-go-special-teaser-trailer-2027-release",
+      "description": "HAIKYU!!: Where Monsters Go special anime also got a new teaser trailer",
+      "pubDate": "2026-12-20T03:46:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1507x848/c1fbd351ff/haikyu-vs-the-little-giant-anime-film-teaser.png"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Haikyuu!! Bakemono-tachi no Iku Tokoro' Reveals Cast Pair, Teaser Promo",
+      "link": "https://myanimelist.net/news/75072040?_location=rss",
+      "description": "The Haikyuu!! Jump Super Stage at Jump Festa 2027 revealed an additional cast pair and a teaser promotional video for the special short anime, Haikyuu!! Bakemono-tachi no Iku Tokoro on Sunday. The special will premiere in 2027. Voice Actors Fukushi Ochiai (One Piece) and Yuuma Uchida (Medalist) are joining the cast as Wakatsu Kiryuu and Michiru Usuri, respectively. Susumu Mitsunaka (Haikyuu!! Karasuno Koukou vs. Shiratorizawa Gakuen Koukou) is directing the special and writing the script at Pro...",
+      "pubDate": "2026-12-20T03:25:59.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797737064-67d0b51e847ece802115686bbc379895.jpeg"
+    },
+    {
+      "id": "cr-YW5ub3VuY2Vk",
+      "title": "New REBORN! Anime Project Announced",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/reborn-new-anime-project-announced",
+      "description": "The latest REBORN! announcement was made at Jump Festa 2027",
+      "pubDate": "2026-12-20T03:17:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/ce28e80a0e/reborn.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Manga 'Katekyou Hitman Reborn!' Gets New Anime Project",
+      "link": "https://myanimelist.net/news/75072027?_location=rss",
+      "description": "The Jump Studio special stage commemorating the 20th anniversary of the Katekyou Hitman Reborn! (Reborn!) anime series announced a new anime project for Akira Amano's action comedy manga on Sunday. Amano originally published Reborn! as a one shot, later retitled Katekyo Hitman Reborn!, in Weekly Shounen Jump in November 2003. The manga began regular serialization in May 2004, concluding in November 2012. Shueisha published the 42nd and final volume in March 2013. As of July 2016, the manga...",
+      "pubDate": "2026-12-20T03:16:43.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797736478-fc55eb2c02f007d5f3a887d4d3f74cef.jpeg"
+    },
     {
       "id": "cr-LXZpc3VhbA",
       "title": "Black Clover Season 2 Anime Visual Puts Yami and Nacht in the Fierce Battle Spotlight",
@@ -401,206 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Crunchyroll News",
       "category": "Latest News",
       "image": "https://a.storyblok.com/f/178900/960x540/f64bef7a97/welcome-to-demon-school-iruma-kun-irumafia-edition.jpg"
-    },
-    {
-      "id": "cr-ci12aXN1YWw",
-      "title": "Seven Sleeping Beauties Anime Reveals April 2027 Broadcast in Teaser Trailer, Visual",
-      "link": "https://crunchyroll.com/news/latest/2026/12/18/seven-sleeping-beauties-anime-april-2027-release-date-teaser-trailer-visual",
-      "description": "Mankyu directs the romance series at Studio Gokumi and AXsiZ SMASH",
-      "pubDate": "2026-12-18T10:32:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/b9a6df34e2/seven-sleeping-beauties.jpg"
-    },
-    {
-      "id": "cr-bmFsLWNhc3Q",
-      "title": "Everyday HOST CLUB Season 2 Anime Reveals Premiere Date, New Trailer and Visual",
-      "link": "https://crunchyroll.com/news/latest/2026/12/18/everyday-host-club-season-2-anime-january-13-2027-release-date-trailer-key-visual-theme-song-additional-cast",
-      "description": "Additional cast and theme song details were also shared",
-      "pubDate": "2026-12-18T10:09:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/ba6c0c844e/everyday-host-club-season-2.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Everyday Host Season 2' Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut",
-      "link": "https://myanimelist.net/news/75066938?_location=rss",
-      "description": "The official website for the short television anime adaptation of Gotounimo's 4-koma manga revealed additional cast, theme song, a key visual (pictured) and the main promotional video for the second season on Friday. The second season is scheduled to premiere on January 14 at 12.26 a.m. on TV Tokyo, followed by BS Nippon Television. Voice actors Shun Horie (Yuusha-kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku) and Soungdok (Dorohedoro) are starring as Shoga Kurenai and Nishioka Sosu,...",
-      "pubDate": "2026-12-18T10:06:13.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797588269-b5b86f84e013fe9d060a5d4522e9a10c.jpeg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Kekkaishi no Ichirinka' Reveals Supporting Cast, Ending Theme, Second Promo",
-      "link": "https://myanimelist.net/news/75066917?_location=rss",
-      "description": "The official website of the Kekkaishi no Ichirinka (Bride of the Barrier Master) television anime revealed the supporting cast, second visual (pictured), ending theme song, and second promotional video on Friday. The anime series adapting Kureha's romantic supernatural novel is scheduled to premiere on January 6 at 11:00 p.m. on Tokyo MX, followed by BS Nippon Television, Sun TV, KBS Kyoto, and other stations. The first episode will air as a one-hour special. A preview screening event feat...",
-      "pubDate": "2026-12-18T09:46:52.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797587139-0b93399556fe069ad10990379e361f54.jpeg"
-    },
-    {
-      "id": "cr-b25hbC1jYXN0",
-      "title": "Bride of the Barrier Master Anime Reveals New Trailer, Visual and Cast",
-      "link": "https://crunchyroll.com/news/latest/2026/12/18/bride-of-the-barrier-master-anime-trailer-visual-additional-cast",
-      "description": "The fantasy romance series premieres on January 6",
-      "pubDate": "2026-12-18T09:32:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/1cc3ed62fb/bride-of-the-barrier-master.jpg"
-    },
-    {
-      "id": "cr-LWdhcmRlbg",
-      "title": "THE BEAT GARDEN Releases The Ramparts of Ice Season 2 Opening Song Anime Version Music Video",
-      "link": "https://crunchyroll.com/news/latest/2026/12/18/the-ramparts-of-ice-season-2-opening-song-anime-version-music-video-the-beat-garden",
-      "description": "The CD single \"Escort\" ranked No. 3 on the daily chart",
-      "pubDate": "2026-12-18T01:40:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/f81db1b68a/the-beat-garden-escort-anime-mv.png"
-    },
-    {
-      "id": "cr-ZS10cmFpbGVy",
-      "title": "KING OF PRISM: Your Endless Call Anime Movie Shares New Route Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/18/king-of-prism-your-endless-call-anime-movie-new-route-trailer",
-      "description": "The revival screening will begin on January 8, 2027",
-      "pubDate": "2026-12-18T00:38:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/fadc3e7f81/king-of-prisim-your-endless-call-new-route-trailer.png"
-    },
-    {
-      "id": "cr-LWJheW9uYQ",
-      "title": "Hollywood Attack on Titan Film Taps Jurassic World: Fallen Kingdom’s J.A. Bayona to Direct",
-      "link": "https://crunchyroll.com/news/latest/2026/12/17/hollywood-attack-on-titan-film-director-j-a-bayona",
-      "description": "Justin Kuritzkes currently rewriting the adaptation’s script",
-      "pubDate": "2026-12-17T23:11:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/471297a712/attack-on-titan.jpg"
-    },
-    {
-      "id": "cr-ZS10cmFpbGVy",
-      "title": "Mega Man: Dual Override Release Date Announced",
-      "link": "https://crunchyroll.com/news/latest/2026/12/17/mega-man-dual-override-release-date-trailer",
-      "description": "New Robot Masters showcased in latest trailer",
-      "pubDate": "2026-12-17T17:24:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x542/5beff7925f/mega-man-dual-override-date.jpg"
-    },
-    {
-      "id": "cr-bmctc29uZw",
-      "title": "The Fable Season 2 Anime Trailer Previews OKAMOTO’s Ending Song",
-      "link": "https://crunchyroll.com/news/latest/2026/12/17/the-fable-season-2-anime-trailer-okamotos-ending-song",
-      "description": "Episodes will close out to the tune of “DIAMOND”",
-      "pubDate": "2026-12-17T17:04:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/bb627fd2df/fable-s2-pv2.jpeg"
-    },
-    {
-      "id": "ann-Ly4yNDM2MTc",
-      "title": "Grand Blue Dreaming Season 3 Anime Series Review",
-      "link": "https://www.animenewsnetwork.com/review/grand-blue-dreaming-season-3/anime-series/.243617",
-      "description": "If you thought this show was stupid and crass before, then, well, it still is. And, more or less, you’ve seen it twice over by now.",
-      "pubDate": "2026-12-17T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gBF/cms/review.2/243617/grand-blue-dreaming-s3.png.jpg"
-    },
-    {
-      "id": "cr-LXZpc3VhbA",
-      "title": "Cherry and Virgin Anime Film Release Date Set in New Trailer and Visual",
-      "link": "https://crunchyroll.com/news/latest/2026/12/17/cherry-and-virgin-anime-film-release-date-trailer-visual",
-      "description": "The film premiered at this year's Fantasia International Film Festival",
-      "pubDate": "2026-12-17T16:51:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/bc875d0acd/cherry-and-virgin-hero.png"
-    },
-    {
-      "id": "cr-dHJhaWxlcg",
-      "title": "Charisma Anime Shares Rikai Kusanagi Character Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/17/charisma-anime-rikai-kusanagi-character-trailer",
-      "description": "The media mix adaptation premieres on January 7",
-      "pubDate": "2026-12-17T16:46:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/e678b523b7/charisma-rikai-kusanagi.png"
-    },
-    {
-      "id": "cr-aGktY2FzdA",
-      "title": "Giant Ojo-sama Anime Casts Hiroki Tochi as Orihito Fujido",
-      "link": "https://crunchyroll.com/news/latest/2026/12/17/giant-ojo-sama-anime-hiroki-tochi-cast",
-      "description": "The super-sized series premieres on January 11, 2027",
-      "pubDate": "2026-12-17T16:31:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/20c6cefdb8/giant-ojo-sama-fujido.png"
-    },
-    {
-      "id": "ann-Zy8uMjQ0OTI2",
-      "title": "Giant Ojosama Anime Reveals Cast Member, Ending Theme Song",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926",
-      "description": "Hiroki Tōchi plays Orihito Fujido in January 11 anime",
-      "pubDate": "2026-12-17T16:18:31.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH0/cms/news.10/244926/fujido-orihito.png.jpg"
-    },
-    {
-      "id": "cr-LXNvLWZhcg",
-      "title": "10 of the Most Notable Masks in The Vermilion Mask So Far",
-      "link": "https://crunchyroll.com/news/features/2026/12/17/the-most-notable-masks-in-the-vermilion-mask-so-far",
-      "description": "Some masks are better left unworn!",
-      "pubDate": "2026-12-17T16:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Features",
-      "image": "https://a.storyblok.com/f/178900/960x540/2bbc00277e/the-vermilion-mask.png"
-    },
-    {
-      "id": "ann-Zy8uMjQ0OTI5",
-      "title": "The Fable Season 2 Anime's 2nd Promo Video Reveals Ending Theme Song",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-17/the-fable-season-2-anime-2nd-promo-video-reveals-ending-theme-song/.244929",
-      "description": "OKAMOTO'S perform ending theme song \"DIAMOND\"",
-      "pubDate": "2026-12-17T15:35:33.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIE/youtube/GKd8h4aYaEA.jpg"
-    },
-    {
-      "id": "ann-LjI0NDg1OA",
-      "title": "This Week in Anime - Wizards 'n' Shit",
-      "link": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-17/.244858",
-      "description": "Why watch that one boy wizard with the scar when you could watch anime?",
-      "pubDate": "2026-12-17T15:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG0/cms/this-week-in-anime/244858/sylvia27.jpg"
-    },
-    {
-      "id": "cr-YW5pbWF0aW9u",
-      "title": "Spirit Circle Anime Shares Opening Animation Sequence",
-      "link": "https://crunchyroll.com/news/latest/2026/12/17/spirit-circle-anime-opening-animation",
-      "description": "Crunchyroll will stream adaptation based on Satoshi Mizukami's manga",
-      "pubDate": "2026-12-17T14:25:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1560x878/5542dce897/spirit_circle_creditless_op_header.jpg"
-    },
-    {
-      "id": "cr-LXRyYWlsZXI",
-      "title": "BanG Dream! MyGO!!!!! // Ave Mujica Anime Reveals Main Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/17/bang-dream-mygo-ave-mujica-anime-main-trailer",
-      "description": "Sequel series begins broadcasting on January 8",
-      "pubDate": "2026-12-17T14:05:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x599/ca267e3823/bang_dream_my_go_ave_mujica_banner.jpg"
     }
   ]
 };
