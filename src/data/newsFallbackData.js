@@ -1,7 +1,87 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-20T11:16:27.819Z",
+  "lastUpdated": "2026-12-20T16:24:26.834Z",
   "items": [
+    {
+      "id": "cr-ci1hcmMtaHVi",
+      "title": "All Anime Watch Order and Episode Guides (Full List)",
+      "link": "https://crunchyroll.com/news/guides/2026/12/20/anime-watch-order-arc-hub",
+      "description": "ONE PIECE, Sailor Moon, Attack on Titan and more!",
+      "pubDate": "2026-12-20T16:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Guides",
+      "image": "https://a.storyblok.com/f/178900/960x540/74a2325c0e/one-piece.JPG"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Black Torch' Creator Launches New Manga 'VATZ'",
+      "link": "https://myanimelist.net/news/75073547?_location=rss",
+      "description": "Tsuyoshi Takaki, the creator of Black Torch, began serializing a new manga, titled VATZ, on a new platform, 6B, on Monday. Takaki serialized the action supernatural manga in Jump SQ. from December 2016 to March 2018 before switching to Shounen Jump+ the following month and ending it in July 2018. Shueisha published the fifth and final volume in August 2018. Produced by 100studio, the 12-episode anime series aired in Summer 2026. Crunchyroll simulcast the series with multiple subtitles and dubs....",
+      "pubDate": "2026-12-20T15:28:13.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797780328-aeca4d75dee4347b7b01479c453f4f50.png"
+    },
+    {
+      "id": "cr-b3ItMjAyNw",
+      "title": "Tank Chair Season 2 Anime Announced for 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/tank-chair-season-2-anime-announced-for-2027",
+      "description": "Visual and trailer arrive to preview the continuation",
+      "pubDate": "2026-12-20T15:04:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x576/346c7aea23/tank-chair-s2-vis.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Tank Chair' Gets Second Season in 2027",
+      "link": "https://myanimelist.net/news/75073450?_location=rss",
+      "description": "The 12th and final episode of Tank Chair ended with an announcement on Sunday that a second season is in production. The official site also revealed an announcement visual (pictured) and promo. The second season will premiere in 2027. Produced by Polygon Pictures, the television anime adapting Manabu Yashiro's action super power manga, premiered on October 4. Amazon Prime Video simulcast the series with multiple subtitles and dubs. Yashiro originally began drawing the manga on the Magazine...",
+      "pubDate": "2026-12-20T14:51:46.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797778216-d3360bf78f3cbeaeaf8eafb75e18dbd8.jpeg"
+    },
+    {
+      "id": "cr-eS10ZWFzZXI",
+      "title": "Love Live! Hasunosora Jyogakuin School Idol Club Anime Shares Story Teaser",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/love-live-hasunosora-jyogakuin-school-idol-club-anime-story-teaser",
+      "description": "The TV anime premieres January 10",
+      "pubDate": "2026-12-20T13:30:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/4616ae1da8/love-live-hasunosora.png"
+    },
+    {
+      "id": "cr-bmctc29uZw",
+      "title": "Though I Am an Inept Villainess Cour 2 Anime Trailer Reveals New Ending Theme",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/though-i-am-an-inept-villainess-cour-2-anime-trailer-new-ending-song",
+      "description": "Ongoing light novel adaptation broadcasts beginning on January 10",
+      "pubDate": "2026-12-20T13:27:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1000x563/fdae32ab2d/though_i_am_an_inept_villainess_cour2_header2.jpg"
+    },
+    {
+      "id": "cr-bmRhLWFvaQ",
+      "title": "JUJUTSU KAISEN RUMBLE: SURVIVATON Game Adds Panda and Aoi",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/jujutsu-kaisen-rumble-survivaton-game-panda-aoi",
+      "description": "Game from Vampire Survivors developer poncle launches in 2027",
+      "pubDate": "2026-12-20T13:11:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/ced5ec04a6/jujutsu-kaisen-survivaton.webp"
+    },
+    {
+      "id": "cr-cmlsLTIwMjc",
+      "title": "Aoashi Season 2 Part 2 Anime Broadcasts in April 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/aoashi-season-2-part-2-anime-april-2027",
+      "description": "Crunchyroll streams adaptation based on soccer sports manga",
+      "pubDate": "2026-12-20T12:47:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/814c57ffda/aoashi_season2_part1_header.jpg"
+    },
     {
       "id": "mal-YXRpb249cnNz",
       "title": "Manga 'Egao no Taenai Shokuba desu.', 'Amayo no Tsuki' Enter Hiatus",
@@ -521,86 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Crunchyroll News",
       "category": "Latest News",
       "image": "https://a.storyblok.com/f/178900/1920x1080/61c0f95b62/tougen_anki_nikko_kegon_falls_arc_teru_momosumi_header.jpg"
-    },
-    {
-      "id": "cr-ZXktdmlzdWFs",
-      "title": "Witch on the Holy Night Anime Film Shares Fourth Key Visual",
-      "link": "https://crunchyroll.com/news/latest/2026/12/18/witch-on-the-holy-night-anime-film-fourth-key-visual",
-      "description": "The movie will open on January 29 in the United States and Canada",
-      "pubDate": "2026-12-18T15:36:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x539/b60b56821f/witch-on-the-holy-night-kv4.jpg"
-    },
-    {
-      "id": "cr-Yy12aWRlbw",
-      "title": "SiM Releases Special Tank Chair Anime Opening Song Music Video",
-      "link": "https://crunchyroll.com/news/latest/2026/12/18/tank-chair-anime-sim-special-opening-song-music-video",
-      "description": "Episode 12 of the manga adaptation airs this weekend",
-      "pubDate": "2026-12-18T15:28:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/f393c3341b/tank-chair-special-music-vide.png"
-    },
-    {
-      "id": "cr-aWVyZS1kYXRl",
-      "title": "The Apothecary Diaries Season 3 Cour 2 Anime Premieres on April 2, 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/18/the-apothecary-diaries-season-3-cour-2-anime-premiere-date",
-      "description": "Crunchyroll streams ongoing adaptation based on light novel series",
-      "pubDate": "2026-12-18T14:59:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/7a9875691b/the_apothecary_diaries_season3_cour2_header.jpg"
-    },
-    {
-      "id": "cr-c2VxdWVuY2Vz",
-      "title": "BanG Dream! MyGO!!!!! // Ave Mujica Anime Shares Creditless Opening Sequences",
-      "link": "https://crunchyroll.com/news/latest/2026/12/18/bang-dream-mygo-ave-mujica-anime-creditless-opening-sequences",
-      "description": "Sequel series broadcasts in Japan beginning on January 8, 2027",
-      "pubDate": "2026-12-18T14:13:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1200x675/f4a35e9b79/bang_dream_ave_mujica_header.jpg"
-    },
-    {
-      "id": "cr-LXRyYWlsZXI",
-      "title": "MURCIÉLAGO Anime Introduces Kuroko Komori in New Character Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/18/murcielago-anime-kuroko-komori-character-trailer",
-      "description": "Adaptation based on Yoshimurakana's manga premieres on January 9, 2027",
-      "pubDate": "2026-12-18T13:58:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/a3cdfca7fe/murcielago_header4.jpg"
-    },
-    {
-      "id": "cr-aWVyZS1kYXRl",
-      "title": "Kindergarten Wars Anime Premieres on April 10, 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/18/kindergarten-wars-anime-premiere-date",
-      "description": "Adaptation based on You Chiba's romantic comedy manga will broadcast on TV Tokyo",
-      "pubDate": "2026-12-18T13:32:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/b747b3db7c/kindergarten_wars_header3.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'7-nin no Nemurihime' Reveals Additional Cast, Staff, Teaser Promo",
-      "link": "https://myanimelist.net/news/75067044?_location=rss",
-      "description": "The official website for the television anime adaptation of Lee Fiok's 7-nin no Nemurihime (Seven Sleeping Beauties) revealed additional cast, staff and the teaser promotional video on Friday. The anime is scheduled to premiere in April 2027 on TV Tokyo and other stations. Voice actor Mamiko Noto (Sakamoto Days) is joining the cast as Lucia. Staff Assistant Director: Hotaka Kuramoto (Silent Witch: Chinmoku no Majo no Kakushigoto episode director) Cheif Animation Director: Miyabi Ozeki (Cla...",
-      "pubDate": "2026-12-18T11:42:45.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797593965-ff724fe08dcc8d6d09887bbab127b8cf.jpeg"
-    },
-    {
-      "id": "cr-cy10cmFpbGVy",
-      "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition Anime Previews Theme Songs in New Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/18/welcome-to-demon-school-iruma-kun-irumafia-edition-anime-theme-songs-trailer",
-      "description": "Crunchyroll will stream the spin-off series when it airs",
-      "pubDate": "2026-12-18T11:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/f64bef7a97/welcome-to-demon-school-iruma-kun-irumafia-edition.jpg"
     }
   ]
 };
