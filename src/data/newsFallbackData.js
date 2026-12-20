@@ -1,7 +1,27 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-20T16:24:26.834Z",
+  "lastUpdated": "2026-12-20T20:49:43.822Z",
   "items": [
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'One Piece Film: God Valley' Reveals Main Staff, Teaser Trailer for August 6 Opening",
+      "link": "https://myanimelist.net/news/75073792?_location=rss",
+      "description": "The One Piece Jump Super Stage at Jump Festa 2027 revealed the main staff, a teaser visual (pictured), and a teaser trailer for the upcoming movie One Piece Film: God Valley on Sunday. The new anime movie is scheduled to open in theaters on August 6, 2027. Yasunori Koyama (One Piece) is directing the movie, while Tomohiro Nakayama (Tousouchuu: Great Mission) is handling the screenplay. Eiichiro Oda is credited as the executive producer. The first movie of the One Piece franchise premiered in Mar...",
+      "pubDate": "2026-12-20T17:06:00.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797786297-c43b3bbba56b6c65c7c284fb355af29e.jpeg"
+    },
+    {
+      "id": "cr-cy1yZWNhcA",
+      "title": "Jump Festa 2027: All the Big News from the Event!",
+      "link": "https://crunchyroll.com/news/latest/2026/12/20/jump-festa-2027-anime-manga-news-recap",
+      "description": "JUJUTSU KAISEN Season 4 in October, DAN DA DAN film, and way more!",
+      "pubDate": "2026-12-20T17:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1076/a314d39477/jujutsu-kaisen-season-4-culling-game-part-2-sukuna.png"
+    },
     {
       "id": "cr-ci1hcmMtaHVi",
       "title": "All Anime Watch Order and Episode Guides (Full List)",
@@ -581,26 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Crunchyroll News",
       "category": "Features",
       "image": "https://a.storyblok.com/f/178900/960x540/64fe30bbe5/smoking-behind-the-supermarket-with-you.png"
-    },
-    {
-      "id": "cr-aWMtdmlkZW8",
-      "title": "Magical Sisters Lulutto Lilly Anime Releases Music Video for Opening Theme Song \"Swingin' Magic\"",
-      "link": "https://crunchyroll.com/news/latest/2026/12/18/magical-sisters-lulutto-lilly-anime-opening-theme-song-music-video",
-      "description": "The magical idol series wraps up this weekend",
-      "pubDate": "2026-12-18T15:53:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/eb09cf73fe/magical-sisters-lulutto-lilly-swingin-magic.png"
-    },
-    {
-      "id": "cr-dWFsLWNhc3Q",
-      "title": "TOUGEN ANKI: Nikko Kegon Falls Arc Anime Reveals New Visual & Cast",
-      "link": "https://crunchyroll.com/news/latest/2026/12/18/tougen-anki-nikko-kegon-falls-arc-anime-visual-cast",
-      "description": "Second cour of ongoing manga adaptation premieres in April 2027",
-      "pubDate": "2026-12-18T15:50:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/61c0f95b62/tougen_anki_nikko_kegon_falls_arc_teru_momosumi_header.jpg"
     }
   ]
 };
