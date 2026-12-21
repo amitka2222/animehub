@@ -1,7 +1,27 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-21T02:49:33.171Z",
+  "lastUpdated": "2026-12-21T13:39:00.123Z",
   "items": [
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "New 'Magic Knight Rayearth' TV Anime Unveils Supporting Cast, Main Promo, Theme Songs for Second Cour",
+      "link": "https://myanimelist.net/news/75076797?_location=rss",
+      "description": "The official website for the new Magic Knight Rayearth (Mahou Kishi Rayearth) television anime revealed the supporting cast, theme songs, a key visual (pictured right), and the main promotional video for its second cour on Monday. The second cour will begin on January 6, 2027 at 11.45 p.m. on TV Asahi's \"IMAnimation W\" programming block. Cast Eagle Vision: Simba Tsuchiya (Marriagetoxin) Aska: Yuu Serizawa (Neko to Ryuu) Tarta, Tatra: Shizuka Itou (Ibitte Konai Gibo to Gishi) Prim...",
+      "pubDate": "2026-12-21T12:47:58.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797857229-3105a5864009173a6c45f338f0588907.jpeg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Sudachi no Maoujou' Reveals Additional Cast",
+      "link": "https://myanimelist.net/news/75076478?_location=rss",
+      "description": "The official website for the television anime adaptation of Makoto Morishita's Sudachi no Maoujou (The Fledgling Demon Lord's Starter Shop) manga revealed additional cast members on Monday. The anime is scheduled to premiere on January 4 at 11.30 p.m. on TOKYO MX and BS11, followed by MBS. Cast Mole: Taiten Kusunoki (Mushoku Tensei II: Isekai Ittara Honki Dasu) Village Chief: Nobuyuki Hiyama (Gachiakuta) Lira: Mariya Ise (Marriagetoxin) Charite: Minori Fujidera (Akane-banashi) Jun Tai...",
+      "pubDate": "2026-12-21T09:30:50.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797845323-1df9521fef029e85a3ed2c3c4dc12ce3.jpeg"
+    },
     {
       "id": "cr-dXQtdmlkZW8",
       "title": "Voice Actor Tasuku Hatanaka Releases 10th Anniversary Artist Debut Video",
@@ -581,26 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Crunchyroll News",
       "category": "Features",
       "image": "https://a.storyblok.com/f/178900/960x540/6be8c0a708/one-piece.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Winter 2027 Preview",
-      "link": "https://myanimelist.net/news/75067521?_location=rss",
-      "description": "In this thread, you'll find a comprehensive list of Winter 2027 titles with an accompanying promotional video, commercial, teaser, or trailer. This post will be updated to include a video for titles that are missing one, leading up to the start of the season. Titles that already have a video embedded will instead have their newly released videos added to the video tab in their respective entries. For convenience, the video tab can be accessed via the additional videos link next to the embed...",
-      "pubDate": "2026-12-18T16:24:09.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797610985-5d07074c7eb47d1486aac8c91812d95e.jpeg"
-    },
-    {
-      "id": "cr-Mjctc2Vhc29u",
-      "title": "Pokémon Horizons Anime Shares New Teaser for October 2027 Season",
-      "link": "https://crunchyroll.com/news/latest/2026/12/18/pokemon-horizons-anime-teaser-october-2027-season",
-      "description": "Fans can look forward to Pokémon Research! Pika Pika in the interim",
-      "pubDate": "2026-12-18T16:20:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1919x1079/5a7d7068dd/pokemon-teaser-hero.png"
     }
   ]
 };
