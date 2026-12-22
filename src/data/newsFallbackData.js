@@ -1,11 +1,41 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-21T23:51:42.584Z",
+  "lastUpdated": "2026-12-22T04:31:00.421Z",
   "items": [
+    {
+      "id": "ann-Ly4yNDUwNjY",
+      "title": "Madoka Kashihara, Roku Tachibana's Monthly Trilemma Manga Ends",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-21/madoka-kashihara-roku-tachibana-monthly-trilemma-manga-ends/.245066",
+      "description": "Final volume ships on February 18",
+      "pubDate": "2026-12-22T01:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI5/cms/news.10/245066/71yzzgeetql.sl1200.jpg"
+    },
+    {
+      "id": "cr-eC1vZmZpY2U",
+      "title": "Japan Box Office: The Apothecary Diaries: The Late Lady's Treasure Moves to No. 3 in 2nd Weekend",
+      "link": "https://crunchyroll.com/news/latest/2026/12/22/the-apothecary-diaries-the-late-ladys-treasure-number-3-2nd-weekend-japan-box-office",
+      "description": "Chiikawa the Movie surpasses Howl's Moving Castle in gross",
+      "pubDate": "2026-12-22T00:36:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/753049c897/the-apothecary-diaries-movie.png"
+    },
+    {
+      "id": "ann-Ly4yNDUwNzA",
+      "title": "The Moon on a Rainy Night, A Mangaka's Weirdly Wonderful Workplace Manga Both Go on Hiatus Due to Author Kuzushiro's Health",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-21/the-moon-on-a-rainy-night-a-mangaka-weirdly-wonderful-workplace-manga-both-go-on-hiatus-due-to-/.245070",
+      "description": "Both manga planned to resume in February",
+      "pubDate": "2026-12-22T00:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g41/cms/news.10/245070/amayo.jpg"
+    },
     {
       "id": "ann-eS8uMjQ1MDY1",
       "title": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-20/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
       "description": "Horror manga debuted in November 2025",
       "pubDate": "2026-12-21T23:00:00.000Z",
       "source": "Anime News Network",
@@ -370,7 +400,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-21T10:48:33.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g43/cms/news.10/245062/hzz1nbzbiaasg0y.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -390,7 +420,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-21T04:15:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF2/cms/news.10/245052/54ff1e74-2512-4fb8-80d4-e85a347bcd85.png.jpg"
+      "image": null
     },
     {
       "id": "ann-dC8uMjQ1MDY5",
@@ -571,36 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Crunchyroll News",
       "category": "Latest News",
       "image": "https://a.storyblok.com/f/178900/1920x1080/814c57ffda/aoashi_season2_part1_header.jpg"
-    },
-    {
-      "id": "ann-ci8uMjQ1MDM2",
-      "title": "Love Live! Hasu no Sora Jogakuin School Idol Club Anime Streams 'Story Teaser'",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-20/love-live-hasu-no-sora-jogakuin-school-idol-club-anime-streams-story-teaser/.245036",
-      "description": "7-episode anime debuts on January 10",
-      "pubDate": "2026-12-20T11:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Manga 'Egao no Taenai Shokuba desu.', 'Amayo no Tsuki' Enter Hiatus",
-      "link": "https://myanimelist.net/news/75072839?_location=rss",
-      "description": "The official X (formerly Twitter) account for Kuzushiro&rsquo;s Egao no Taenai Shokuba desu. (A Mangaka's Weirdly Wonderful Workplace) and Amayo no Tsuki (The Moon on a Rainy Night) announced that both manga will be going on hiatus due to the author's poor health. The statement confirmed that serialization of both titles will be suspended for the time being, with plans to resume around February 2027. The details regarding its return schedule will be announced through the official X ac...",
-      "pubDate": "2026-12-20T09:49:57.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797760062-93e1c096ab8849b4037cdbeb7d6a01d2.jpeg"
-    },
-    {
-      "id": "cr-LXZpc3VhbA",
-      "title": "ONE PIECE FILM GOD VALLEY Anime Movie Announces August 6, 2027 Release in Japan",
-      "link": "https://crunchyroll.com/news/latest/2026/12/20/one-piece-film-god-valley-anime-film-august-6-2027-release-japan-teaser-trailer-visual",
-      "description": "A special teaser trailer for the film was revealed at Jump Festa 2027",
-      "pubDate": "2026-12-20T09:28:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1948x1096/dc30f8d623/one-piece-film-god-valley-anime-film-teaser.png"
     }
   ]
 };
