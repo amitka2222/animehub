@@ -1,7 +1,227 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-23T12:46:17.643Z",
+  "lastUpdated": "2026-12-23T22:20:08.523Z",
   "items": [
+    {
+      "id": "ann-LjI0NTE1OQ",
+      "title": "Cells at Work! Gets Spinoff About Traditional Chinese Medicine",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/cells-at-work-gets-spinoff-about-traditional-chinese-medicine/.245159",
+      "description": "Cells at Work! Oriental manga launches on February 17",
+      "pubDate": "2026-12-23T21:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/news.10/245159/cellsatworkoriental.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUxODE",
+      "title": "Bocchi the Rock! Gets New Spinoff Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/bocchi-the-rock-gets-new-spinoff-manga/.245181",
+      "description": "Bocchi the Rock! Another Story SIDEROS RISING debuts on January 22",
+      "pubDate": "2026-12-23T21:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI7/encyc/A24061-3493993008.1613685756.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUxNDc",
+      "title": "CoroCoro Ichiban! Magazine Ceases Publication",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/corocoro-ichiban-magazine-ceases-publication/.245147",
+      "description": "Magazine's last issue ships on February 19",
+      "pubDate": "2026-12-23T20:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Industry",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/cms/news.10/245147/corocoroichiban.jpg"
+    },
+    {
+      "id": "ann-LjI0NTE3OA",
+      "title": "HIDIVE to Stream Historie Anime",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/hidive-to-stream-historie-anime/.245178",
+      "description": "Anime debuts on January 8",
+      "pubDate": "2026-12-23T19:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gXS/cms/news.10/244173/historie-kv2.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUxNzA",
+      "title": "Isshiki-san Wants to Know About Love Anime's 2nd Promo Video Previews Ending Theme Song, New Cast Member",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/isshiki-san-wants-to-know-about-love-anime-2nd-promo-video-previews-ending-theme-song-new-cast-/.245170",
+      "description": "Series casts Makoto Yasumura for January 7 anime",
+      "pubDate": "2026-12-23T18:29:51.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGB/youtube/NzKObqtSoKs.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Kikansha no Mahou wa Tokubetsu desu' Third Season in Production",
+      "link": "https://myanimelist.net/news/75086311?_location=rss",
+      "description": "The 12th and final episode of Kikansha no Mahou wa Tokubetsu desu (A Returner's Magic Should Be Special) ended with an announcement on Thursday that the third season is in production. The website also revealed a commemorative illustration (pictured above) and an announcement video. Produced by Arvo Animation, the first season aired in 12 episodes in Fall 2023. The second season premiered on October 8. Crunchyroll simulcast the anime series with subtitles outside of Asia and subsequently be...",
+      "pubDate": "2026-12-23T18:03:03.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798048866-b73a4312afb3944c70c6aba1302b7128.jpeg"
+    },
+    {
+      "id": "ann-bi8uMjQ1MTc1",
+      "title": "Reincarnated as a Sword Anime Gets 3rd Season",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175",
+      "description": "Announcement commercial, visual unveiled",
+      "pubDate": "2026-12-23T17:51:19.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGA/youtube/8iJoFdDer_Y.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUxNzQ",
+      "title": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
+      "description": "Announcement trailer streamed",
+      "pubDate": "2026-12-23T17:18:36.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH9/youtube/Gh7uSZi5bbE.jpg"
+    },
+    {
+      "id": "cr-LXZpc3VhbA",
+      "title": "So What's Wrong with Getting Reborn as a Goblin? Anime Shares Collab Image with I've Been Killing Slimes for 300 Years",
+      "link": "https://crunchyroll.com/news/latest/2026/12/23/so-whats-wrong-with-getting-reborn-as-a-goblin-ive-been-killing-slimes-for-300-years-anime-collab-visual",
+      "description": "Crunchyroll streams both isekai fantasy adaptations",
+      "pubDate": "2026-12-23T17:08:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/6d61adf45f/so-what-s-wrong-with-getting-reborn-as-a-goblin.png"
+    },
+    {
+      "id": "cr-bnRlcnZpZXc",
+      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Staff on the Anime's \"No Smoothing\" Policy",
+      "link": "https://crunchyroll.com/news/interviews/2026/12/23/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-staff-newtype-interview",
+      "description": "Check out the new The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life interview in collaboration with Newtype Magazine and Crunchyroll News!",
+      "pubDate": "2026-12-23T17:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Interviews",
+      "image": "https://a.storyblok.com/f/178900/960x540/5e27258e83/the-laid-off-cheat-granting-mage.png"
+    },
+    {
+      "id": "cr-bm5vdW5jZWQ",
+      "title": "A Returner's Magic Should Be Special Season 3 Anime Announced",
+      "link": "https://crunchyroll.com/news/latest/2026/12/23/a-returners-magic-should-be-special-season-3-anime-announced",
+      "description": "Season 2 concluded today with the broadcast of Episode 24",
+      "pubDate": "2026-12-23T17:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1200x675/5bfd8423a9/a_returners_magic_should_be_special_season3_announcement_header.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDQzMzk",
+      "title": "Father, I Don't Want This Marriage Volumes 5-8 K-Comic Review",
+      "link": "https://www.animenewsnetwork.com/review/father-i-dont-want-this-marriage/volumes-5-8/.244339",
+      "description": "While I hesitate to roll out the superlatives for Father, I Don’t Want This Marriage’s major twist, which arrives in these final volumes, I do think it’s a particularly good one.",
+      "pubDate": "2026-12-23T16:59:25.000Z",
+      "source": "Anime News Network",
+      "category": "Korean",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH8/cms/review.2/244339/father-i-don-t-want-5.png.jpg"
+    },
+    {
+      "id": "cr-bm5vdW5jZWQ",
+      "title": "Reincarnated as a Sword Season 3 Anime Announced",
+      "link": "https://crunchyroll.com/news/latest/2026/12/23/reincarnated-as-a-sword-season-3-anime-announced",
+      "description": "New video and visual revealed following the Season 2 finale",
+      "pubDate": "2026-12-23T16:37:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/df27ba8be9/reincarnated_as_a_sword_season3_announcement_art.jpg"
+    },
+    {
+      "id": "ann-LjI0NTE2Mw",
+      "title": "ghost – end of night Anime Film's New Video Clip Highlights CG",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/ghost-end-of-night-anime-film-new-video-clip-highlights-cg/.245163",
+      "description": "Video highlights starry sky, flower elements created by CG visual programmer Kezzardrix",
+      "pubDate": "2026-12-23T16:30:10.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIE/youtube/_8L9O8EJyds.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUxNjQ",
+      "title": "How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/how-not-to-summon-a-demon-lord-ult-anime-reveals-returning-cast-staff-2027-debut/.245164",
+      "description": "Anime gets new browser game in 2027",
+      "pubDate": "2026-12-23T16:04:59.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLD/youtube/abez_-M6JCs.jpg"
+    },
+    {
+      "id": "cr-aW4tYW5pbWU",
+      "title": "10 Hobbies I Never Thought I'd Be Interested In Until I Watched Anime",
+      "link": "https://crunchyroll.com/news/features/2026/12/23/10-hobbies-in-anime",
+      "description": "Your next favorite hobby is a binge away",
+      "pubDate": "2026-12-23T16:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Features",
+      "image": "https://a.storyblok.com/f/178900/960x540/6177285ac2/the-drops-of-god.png"
+    },
+    {
+      "id": "ann-Ly4yNDUxNjU",
+      "title": "Latair the Earth Anime Gets 2nd Season",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
+      "description": "1st season cast members Yukari Tamura, Reo Tanie return as Latair, Kanade, respectively",
+      "pubDate": "2026-12-23T15:38:51.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gAG/cms/news.10/245165/latair.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Tensei shitara Ken deshita' Third Season in Production",
+      "link": "https://myanimelist.net/news/75084686?_location=rss",
+      "description": "Production company Nikkatsu announced a third season for the Tensei shitara Ken deshita (Reincarnated as a Sword) anime series on Thursday, revealing an announcement commercial and a commemorative illustration (pictured above). Produced by animation studio C2C, the first season adapting Yuu Tanaka's action fantasy light novel aired in 12 episodes in Fall 2022. The second season premiered on October 8 and ended with 12 episodes on December 17. Sentai Filmworks licensed the anime in North Am...",
+      "pubDate": "2026-12-23T15:30:02.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798013544-a44a949244f49a00a88e9bdc3c8dfd00.jpeg"
+    },
+    {
+      "id": "ann-Ly4yNDQxMjU",
+      "title": "The Worst Anime of Fall 2026",
+      "link": "https://www.animenewsnetwork.com/seasonal/2026/fall/.244125",
+      "description": "Does director Yuki Inaba actually curse every production he touches?",
+      "pubDate": "2026-12-23T14:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ5/herald/203890/horrorcollector1.jpg"
+    },
+    {
+      "id": "cr-dHJhaWxlcg",
+      "title": "Isshiki-san Wants to Know Love Anime Previews Ending Theme Song in New Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/23/isshiki-san-wants-to-know-love-anime-ending-theme-song-trailer",
+      "description": "Crunchyroll will stream the police rom-com as it airs",
+      "pubDate": "2026-12-23T13:36:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/5739ab4973/isshiki-san-wants-to-know-love.jpg"
+    },
+    {
+      "id": "ann-Mi8uMjQ1MTQ2",
+      "title": "Nia Liston: The Merciless Maiden ‒ Episode 12",
+      "link": "https://www.animenewsnetwork.com/review/nia-liston-the-merciless-maiden/episode-12/.245146",
+      "description": "This anime is a slower experience, and it’s nice to feel like I’m living in this show every time I tune in to it.",
+      "pubDate": "2026-12-23T13:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gO0/cms/episode-review.5/245146/nia-listion-ep-12-review-image.png.jpg"
+    },
+    {
+      "id": "cr-LXRyYWlsZXI",
+      "title": "Sonic Racing: CrossWorlds Evangelion Crossover Dated in New Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/23/sonic-racing-crossworlds-evangelion-crossover-release-date-trailer",
+      "description": "New course, Rei and Asuka racers and more arrive on January 12",
+      "pubDate": "2026-12-23T13:13:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x537/cbbe4bd0b3/sonic-evangelion-rei.jpg"
+    },
     {
       "id": "cr-Mi10cmFpbGVy",
       "title": "From Far Away Anime Reveals New Theme Songs in Cour 2 Trailer",
@@ -310,7 +530,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-22T19:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gOI/youtube/FF2CrC1g-Bk.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUxMjg",
@@ -320,7 +540,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-22T19:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF5/cms/news.10/245128/aikatsu.png.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUxMzI",
@@ -330,7 +550,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-22T18:00:05.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIC/youtube/CFt-HcAYCvY.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDM5NjI",
@@ -340,17 +560,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-22T17:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG4/cms/review.2/243962/livid-lady.jfif.jpeg"
-    },
-    {
-      "id": "cr-dW5jZW1lbnQ",
-      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Anime Announces THUG Arc in Production",
-      "link": "https://crunchyroll.com/news/latest/2026/12/22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-thug-arc-announcement",
-      "description": "The series aired the latest Episode 12 on December 22",
-      "pubDate": "2026-12-22T16:50:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/5e27258e83/the-laid-off-cheat-granting-mage.png"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -391,216 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Crunchyroll News",
       "category": "Latest News",
       "image": "https://a.storyblok.com/f/178900/1280x720/420efc8f4d/chitose_is_in_the_ramune_bottle_kiseki_cover_header.jpg"
-    },
-    {
-      "id": "cr-ZXBpc29kZXM",
-      "title": "Which Recent Anime Episodes Are Perfect for the Holidays?",
-      "link": "https://crunchyroll.com/news/features/2026/12/22/anime-holiday-episodes",
-      "description": "Tis the season!",
-      "pubDate": "2026-12-22T16:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Features",
-      "image": "https://a.storyblok.com/f/178900/960x540/fa72ab700d/you-and-i-are-polar-opposites.png"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Cheat Fuyo' Sequel Anime in Production",
-      "link": "https://myanimelist.net/news/75081350?_location=rss",
-      "description": "The 12th and final episode of Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? (The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life) ended with an announcement on Wednesday that a sequel anime adapting the Hangure Arc is in production. The official website also revealed a commemorative visual (...",
-      "pubDate": "2026-12-22T15:56:48.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797954904-45d1e68e793ec6919c96af430b6987f1.jpeg"
-    },
-    {
-      "id": "cr-dC10cmFpbGVy",
-      "title": "Live-Action Legend of Zelda Movie Reveals 1st Trailer with More Cast",
-      "link": "https://crunchyroll.com/news/latest/2026/12/22/the-legend-of-zelda-live-action-movie-1st-trailer",
-      "description": "The film is set to be released worldwide on April 30, 2027",
-      "pubDate": "2026-12-22T15:52:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1076/9c445c0d62/the-legend-of-zelda-live-action-impa-and-zelda.png"
-    },
-    {
-      "id": "ann-LjI0NTExNQ",
-      "title": "Psyren ‒ Episode 9",
-      "link": "https://www.animenewsnetwork.com/review/psyren/episode-9/.245115",
-      "description": "A scene that looks so awkward in motion that it feels more comical than tragic is a wild statement to make about one that involves a band of orphans getting brutalized.",
-      "pubDate": "2026-12-22T15:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGS/cms/episode-review.5/245115/psyren-2.png.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUwNzY",
-      "title": "Nano Machine Webtoon Wins Comics Category's President's Award at 2026 Korea Content Awards",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/nano-machine-webtoon-wins-comics-category-president-award-at-2026-korea-content-awards/.245076",
-      "description": "Studio Lico, Studio N's animated film Your Letter wins President's Award in animation category",
-      "pubDate": "2026-12-22T15:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL5/cms/news.10/245076/fx05aadswxxhlg5ylfqoufyiva-qbktzrar51wiydqyd3hc7y5z11901uc1lyvnncvieus9erydr3c8uyldbcg.webp"
-    },
-    {
-      "id": "ann-LjI0NTA4OA",
-      "title": "This Week in Anime - Ghosts of TWIA Past Stave One",
-      "link": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-22/.245088",
-      "description": "Three spectres appear one ghastly night before the current columnists of This Week in Anime. (With apologies to Charles Dickens.)",
-      "pubDate": "2026-12-22T15:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJJ/cms/this-week-in-anime/245088/lucas-05.png.jpg"
-    },
-    {
-      "id": "ann-LjI0NTEzMA",
-      "title": "Live-Action Zelda Film Reveals 1st Trailer, More Cast",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-zelda-film-reveals-1st-trailer-more-cast/.245130",
-      "description": "Simon Helberg as Beedle, Sam Neill as Beedle, Uli Latukefu as Ganondorf, Dichen Lachman as Impa",
-      "pubDate": "2026-12-22T14:58:03.000Z",
-      "source": "Anime News Network",
-      "category": "Live-Action",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/youtube/nij2SeF120M.jpg"
-    },
-    {
-      "id": "ann-LjI0NTExMQ",
-      "title": "#I'm Looking For a Zombie ‒ Episode 11",
-      "link": "https://www.animenewsnetwork.com/review/im-looking-for-a-zombie/episode-11/.245111",
-      "description": "This episode has one of the most radical plot twists I've seen in quite some time.",
-      "pubDate": "2026-12-22T14:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPH/cms/episode-review.5/245111/vlcsnap-2026-12-21-20h49m25s149.png.jpg"
-    },
-    {
-      "id": "ann-LjI0NTA1NQ",
-      "title": "Sooseong Webtoons Sues Korea Exchange to Void Delisting",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/sooseong-webtoons-sues-korea-exchange-to-void-delisting/.245055",
-      "description": "Company is largest shareholder of Korea-based webtoon platform Toomics, known for adult-oriented titles",
-      "pubDate": "2026-12-22T14:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gOL/cms/news.9/233765/main-link-img.jpg"
-    },
-    {
-      "id": "ann-bi8uMjQ0MzI2",
-      "title": "Diving Back into Made in Abyss with Director Masayuki Kojima, Composer Kevin Penkin",
-      "link": "https://www.animenewsnetwork.com/interview/2026-12-22/diving-back-into-made-in-abyss-with-director-masayuki-kojima-composer-kevin-penkin/.244326",
-      "description": "New surprises awaiting Riko, Reg, Nanachi, Faputa and the rest of the cast in this latest adventure in Made in Abyss: Awakening Mystery film.",
-      "pubDate": "2026-12-22T14:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFR/cms/interview/244326/3.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUxMTA",
-      "title": "Magical Girl Raising Project restart ‒ Episode 12",
-      "link": "https://www.animenewsnetwork.com/review/magical-girl-raising-project-restart/episode-12/.245110",
-      "description": "Snow White sees the truth: that she is no different from any other death game survivor. She'll do anything to accomplish her goals.",
-      "pubDate": "2026-12-22T13:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHF/cms/episode-review.5/245110/mgrp12.jpg"
-    },
-    {
-      "id": "ann-LS8uMjQ1MDUw",
-      "title": "AI-Generated Live-Action Series of The Long Way of the Warrior Webtoon to Launch Globally on December 24",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/ai-generated-live-action-series-of-the-long-way-of-the-warrior-webtoon-to-launch-globally-on-/.245050",
-      "description": "Sodalive to also produce AI adaptations of other titles such as The Legendary Hero Is an Academy Honors Student, What Happens if a Driver Is Unmarried, more",
-      "pubDate": "2026-12-22T13:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": null
-    },
-    {
-      "id": "cr-c2UtZGF0ZQ",
-      "title": "THE CROW Donghua Reveals Simultaneous Japanese Dub Release for Spring 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/22/the-crow-donghua-japanese-dub-cast-spring-2027-release-date",
-      "description": "The series follows a delivery driver who triggers a supernatural crisis",
-      "pubDate": "2026-12-22T10:55:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/0670a40c7e/the-crow.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Webtoon 'Not Your Typical Reincarnation Story' Gets TV Anime",
-      "link": "https://myanimelist.net/news/75080522?_location=rss",
-      "description": "Entertainment company Hike announced a television anime adaptation of Lemon Gaeguri and Ajin's Not Your Typical Reincarnation Story webtoon on Tuesday, revealing the main staff and a teaser visual (pictured). The anime will premiere under the Japanese title Yoku Aru Reijou Tensei dato Omotta noni on TV Asahi and BS Asahi. Staff Director: Chihiro Kumano (Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2) Series Composition: Ayumi Sekine (IDOLiSH7) Character Design: Eriko...",
-      "pubDate": "2026-12-22T10:29:20.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797935302-647c0b32be30fd6f498374f1a6abb547.jpeg"
-    },
-    {
-      "id": "cr-bm5vdW5jZWQ",
-      "title": "Not Your Typical Reincarnation Story Anime Adaptation Announced",
-      "link": "https://crunchyroll.com/news/latest/2026/12/22/not-your-typical-reincarnation-story-anime-adaptation-announced",
-      "description": "A teaser visual and staff details were also revealed",
-      "pubDate": "2026-12-22T10:04:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/3ef3a3f3a4/not-your-typical-reincarnation-story.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUxMjU",
-      "title": "Not Your Typical Reincarnation Story Webcomic Gets TV Anime",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125",
-      "description": "Angel Next Door Spoils Me Rotten season 2's Chihiro Kumano helms anime at 100studio × NAMU Animation",
-      "pubDate": "2026-12-22T09:54:18.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTA5Mg",
-      "title": "Hatsune Miku's 'Husband' Receives Medal of Honor from Emperor of Japan",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-21/hatsune-miku-husband-receives-medal-of-honor-from-emperor-of-japan/.245092",
-      "description": "Akihiko Kondo donated 5,000,039 yen (about US$31,000) to Sapporo",
-      "pubDate": "2026-12-22T04:59:00.000Z",
-      "source": "Anime News Network",
-      "category": "People",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUwNjY",
-      "title": "Madoka Kashihara, Roku Tachibana's Monthly Trilemma Manga Ends",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/madoka-kashihara-roku-tachibana-monthly-trilemma-manga-ends/.245066",
-      "description": "Final volume ships on February 18",
-      "pubDate": "2026-12-22T01:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "cr-eC1vZmZpY2U",
-      "title": "Japan Box Office: The Apothecary Diaries: The Late Lady's Treasure Moves to No. 3 in 2nd Weekend",
-      "link": "https://crunchyroll.com/news/latest/2026/12/22/the-apothecary-diaries-the-late-ladys-treasure-number-3-2nd-weekend-japan-box-office",
-      "description": "Chiikawa the Movie surpasses Howl's Moving Castle in gross",
-      "pubDate": "2026-12-22T00:36:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/753049c897/the-apothecary-diaries-movie.png"
-    },
-    {
-      "id": "ann-Ly4yNDUwNzA",
-      "title": "The Moon on a Rainy Night, A Mangaka's Weirdly Wonderful Workplace Manga Both Go on Hiatus Due to Author Kuzushiro's Health",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/the-moon-on-a-rainy-night-a-mangaka-weirdly-wonderful-workplace-manga-both-go-on-hiatus-due-to-/.245070",
-      "description": "Both manga planned to resume in February",
-      "pubDate": "2026-12-22T00:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-eS8uMjQ1MDY1",
-      "title": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
-      "description": "Horror manga debuted in November 2025",
-      "pubDate": "2026-12-21T23:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
     }
   ]
 };
