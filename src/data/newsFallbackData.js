@@ -1,7 +1,137 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-22T22:33:29.638Z",
+  "lastUpdated": "2026-12-23T03:45:44.370Z",
   "items": [
+    {
+      "id": "cr-ZW1lLXNvbmdz",
+      "title": "Suikoden: The Anime New Trailer Reveals Cour 2 Theme Songs",
+      "link": "https://crunchyroll.com/news/latest/2026/12/23/suikoden-the-anime-new-trailer-cour-2-theme-songs",
+      "description": "The next cour kicks off with Episode 13 on January 5",
+      "pubDate": "2026-12-23T03:15:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/e95e9a05d1/suikoden-the-anime-trailer-4.png"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "New 'Ikkitousen' Anime 'Archetype Advent' Announced for 2027",
+      "link": "https://myanimelist.net/news/75083946?_location=rss",
+      "description": "The official website of the Ikkitousen (Ikki Tousen: Battle Vixens) franchise announced a new anime titled Ikkitousen: Archetype Advent on Wednesday, revealing the main cast, staff, a teaser visual (pictured), and teaser promotional video. The new anime will premiere in 2027. The four-episode anime will adapt the original manga's Dong Zhuo (Chuuei Toutaku) arc, reimagined with a new interpretation by the original creator Yuji Shiozaki. The new anime is commemorating the 20th anniversary of...",
+      "pubDate": "2026-12-23T03:01:32.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797994853-b0caa8213494280b83204a5c51093147.jpeg"
+    },
+    {
+      "id": "ann-LjI0NTEyMg",
+      "title": "Suikoden Anime's New Video Reveals 2nd Part's January 5 Start, New Theme Songs",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
+      "description": "FictionJunction performs new opening, Reini perform new ending by Kōji Nakamura",
+      "pubDate": "2026-12-23T03:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gR4/youtube/pSCc0XjPsl0.jpg"
+    },
+    {
+      "id": "ann-LjI0NTEyNw",
+      "title": "That Time I Got Reincarnated as a Slime Anime Season 4 Reveals Debuts for Parts 4-5; Clayman's Revenge Spinoff Anime Reveals 1st Video, More Cast",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127",
+      "description": "Kazuya Nakai, Aki Toyosaki, Kaede Hondo return in Clayman's Revenge",
+      "pubDate": "2026-12-23T03:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLC/cms/news.10/245127/slime.jpg"
+    },
+    {
+      "id": "cr-ci1zdXBpa2E",
+      "title": "Aikatsu Stars! Anime Film Casts Anna Nagase as New Character Supika",
+      "link": "https://crunchyroll.com/news/latest/2026/12/23/aikatsu-stars-anime-film-anna-nagase-new-character-supika",
+      "description": "The 10th anniversary film opens in Japan on January 22, 2027",
+      "pubDate": "2026-12-23T02:19:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/a4f6714fb3/aikatsu-stars-movie.png"
+    },
+    {
+      "id": "ann-cy8uMjQ1MTEy",
+      "title": "Daruma Matsuura's Steel of the Celestial Shadows Manga Resumes After 8 Months",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/daruma-matsuura-steel-of-the-celestial-shadows-manga-resumes-after-8-months/.245112",
+      "description": "Manga went on hiatus after 87th chapter on April 24",
+      "pubDate": "2026-12-23T02:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gYA/cms/news.8/221849/714uapy30xl._sl1500_.jpg"
+    },
+    {
+      "id": "cr-aW5nLXNvbmc",
+      "title": "Aoharu Once More Light Anime Releases New Trailer Featuring Ending Song",
+      "link": "https://crunchyroll.com/news/latest/2026/12/23/aoharu-once-more-light-anime-teaser-trailer-2-ending-song",
+      "description": "The boys' love series will premiere on January 7, 2027",
+      "pubDate": "2026-12-23T01:30:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/204a562cbd/aoharu-once-more-teaser-trailer-2.png"
+    },
+    {
+      "id": "ann-Ny8uMjQ1MTQ0",
+      "title": "Live-Action Midnight Diner Series Gets 7th Season in 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-midnight-diner-series-gets-7th-season-in-2027/.245144",
+      "description": "Kaoru Kobayashi returns as Master after season 6 ended on Tuesday",
+      "pubDate": "2026-12-23T01:22:02.000Z",
+      "source": "Anime News Network",
+      "category": "Live-Action",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJD/cms/news.10/245144/shinyashokudo-season7.jpg"
+    },
+    {
+      "id": "ann-YS8uMjQ1MTA3",
+      "title": "Akira Tōsaka Launches A Devil in Love Tells Lies Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
+      "description": "School rom-com manga debuts on December 29",
+      "pubDate": "2026-12-23T01:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gYI/cms/news.10/245107/hadd3o2auaahyxb.png.jpg"
+    },
+    {
+      "id": "ann-bC8uMjQ1MTQz",
+      "title": "'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
+      "description": "Imagica Infos/Imageworks Studio animate story of fan who enters dating sim's world, tries to change favorite character's fate",
+      "pubDate": "2026-12-23T00:46:39.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLF/youtube/nYgS5EAGDKc.jpg"
+    },
+    {
+      "id": "ann-YS8uMjQ1MTA1",
+      "title": "Haruto Shiota Launches New Kōkyū no Chōki Historical Fantasy Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/haruto-shiota-launches-new-kokyu-no-choki-historical-fantasy-manga/.245105",
+      "description": "Manga adaptation of Rin Touma's novels launched on December 21",
+      "pubDate": "2026-12-23T00:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI7/cms/news.10/245105/hacmu-6bwaaiam.jpg"
+    },
+    {
+      "id": "cr-cmlsLTIwMjc",
+      "title": "My Bias is Obsessed with Me TV Anime Announced for April 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/22/my-bias-is-obsessed-with-me-tv-anime-announced-april-2027",
+      "description": "The series debuted on Line Manga in September 2024",
+      "pubDate": "2026-12-22T23:15:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1948x1040/1683db1840/my-bias-is-obsessed-with-me.png"
+    },
+    {
+      "id": "ann-LjI0NTEzOA",
+      "title": "Misuho Kobota Launches New Isekai FIRE Fantasy Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/misuho-kobota-launches-new-isekai-fire-fantasy-manga/.245138",
+      "description": "Isekai Fire Heimin Shōjo wa Konse koso Nonbiri Inkyo ga Shitai! launched on November 19",
+      "pubDate": "2026-12-22T23:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g21/cms/news.10/245138/hzztkkwakaakvm7.jpg"
+    },
     {
       "id": "ann-LjI0NTEwOQ",
       "title": "Inio Asano, Yoshikazu Yasuhiko Launch New Manga on March 23",
@@ -86,7 +216,7 @@ export const INITIAL_NEWS_DATA = {
       "id": "mal-YXRpb249cnNz",
       "title": "Webtoon 'My Bias is Obsessed with Me' Gets TV Anime in Spring 2027",
       "link": "https://myanimelist.net/news/75081559?_location=rss",
-      "description": "The official X account for Azusa Izumi, Rin Natsukawa, and Aile's My Bias is Obsessed with Me (Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai) webtoon announced a television anime adaptation on Wednesday, revealing a key visual (pictured). The anime series will premiere on MBS and Tokyo MX in April 2027. Izumi originally wrote the fantasy romance story, which was adapted into a webtoon by Natsukawa, with character designs by Aile and artwork by Creative House Pocket. The serie...",
+      "description": "The official X account for Azusa Izumi, Rin Natsukawa, and Aile's My Bias is Obsessed with Me (Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai) webtoon announced a television anime adaptation on Wednesday, revealing the main staff and a key visual (pictured). The anime series will premiere on MBS and Tokyo MX in April 2027. Staff Director: Yuuji_Umoto (Maarui Kanojo to Zannen na Kareshi) Music: Shin Kawamoto (#Kanagawa ni Sunderu Elf) Sound Director: Daiki Yamaki (Otome Kaijuu...",
       "pubDate": "2026-12-22T16:46:33.000Z",
       "source": "MyAnimeList",
       "category": "News",
@@ -340,7 +470,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-21T22:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIJ/cms/news.10/245103/unnamed.png.jpg"
+      "image": null
     },
     {
       "id": "cr-Mi1yZWNhcA",
@@ -360,7 +490,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-21T21:30:00.000Z",
       "source": "Anime News Network",
       "category": "Industry",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIP/cms/news.10/245101/59295-59-ad7c44ef2310d60bb51c833129f8ee99-1049x679.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUwNTg",
@@ -370,7 +500,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-21T21:00:00.000Z",
       "source": "Anime News Network",
       "category": "Industry",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g0G/herald/204101/sockets.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTA5Nw",
@@ -380,7 +510,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-21T20:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gO8/cms/episode-review.5/245097/hello-witch-12.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTA5Ng",
@@ -390,7 +520,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-21T20:00:00.000Z",
       "source": "Anime News Network",
       "category": "Industry",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEA/cms/news.9/230464/animejapan-2025-.jpg"
+      "image": null
     },
     {
       "id": "ann-Mi8uMjQ1MDk1",
@@ -400,7 +530,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-21T19:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHC/cms/episode-review.5/245095/far-away-12.png.jpg"
+      "image": null
     },
     {
       "id": "ann-MC8uMjQ1MDcy",
@@ -410,7 +540,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-21T18:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF0/cms/episode-review.5/245072/dark-item-10.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NDg3Mw",
@@ -420,7 +550,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-21T18:15:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI2/cms/news.6/196210/trillion.jpg"
+      "image": null
     },
     {
       "id": "cr-bC10ZWFzZXI",
@@ -471,136 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Crunchyroll News",
       "category": "Latest News",
       "image": "https://a.storyblok.com/f/178900/1460x821/90a501acd5/from-far-away-second-cour.png"
-    },
-    {
-      "id": "ann-LjI0NTA3MQ",
-      "title": "Devils' Crest ‒ Episode 8",
-      "link": "https://www.animenewsnetwork.com/review/devils-crest/episode-8/.245071",
-      "description": "From the moment our heroes were unable to log out, what was going on was pretty obvious.",
-      "pubDate": "2026-12-21T16:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUwODY",
-      "title": "Voice Actor Keiichi Noda Dies at 83",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/voice-actor-keiichi-noda-dies-at-83/.245086",
-      "description": "Noda died on December 4 due to aortic dissection",
-      "pubDate": "2026-12-21T16:26:26.000Z",
-      "source": "Anime News Network",
-      "category": "People",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTA3OQ",
-      "title": "Japanese Animation TV Ranking, December 7-13",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/japanese-animation-tv-ranking-december-7-13/.245079",
-      "description": "The Apothecary Diaries anime's Itsuwari no Hime to Saigo no Butai special earns 7.3%, ranks 2nd",
-      "pubDate": "2026-12-21T16:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LS8uMjQ1MDY4",
-      "title": "Magic Knight Rayearth Anime's 2nd Part Reveals Promo Video, Cast, Theme Songs by FictionJunction YUUKA, Polkadot Stingray",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/magic-knight-rayearth-anime-2nd-part-reveals-promo-video-cast-theme-songs-by-fictionjunction-yuuka-/.245068",
-      "description": "1st new anime song for Yuki Kajiura, Yuuka Nanri under FictionJunction YUUKA name in almost 20 years",
-      "pubDate": "2026-12-21T15:58:55.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTA2NA",
-      "title": "Blue Box Season 2 ‒ Episode 11",
-      "link": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-11/.245064",
-      "description": "Hina had to confront what is going on between Taiki and Chinatsu sooner or later, though, if for no other reason than to provide a narrative justification for Hina to keep showing up in the anime.",
-      "pubDate": "2026-12-21T15:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-NS8uMjQ1MDc1",
-      "title": "Korean Webtoon Industry Revenue Rises 8.3% in 2025",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/korean-webtoon-industry-revenue-rises-8.3-percent-in-2025/.245075",
-      "description": "2026 Webtoon Industry Survey also reports on AI usage, most common genres, creator workhours & salaries",
-      "pubDate": "2026-12-21T15:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": null
-    },
-    {
-      "id": "cr-LXZvbC04Ng",
-      "title": "Crunchyroll News Puzzles Vol. 86: Blackmail Order and Silver Bells",
-      "link": "https://crunchyroll.com/news/quizzes/2026/12/21/anime-crosswords-puzzles-vol-86",
-      "description": "Test your anime knowledge with our latest puzzle collection!",
-      "pubDate": "2026-12-21T15:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Quizzes",
-      "image": "https://a.storyblok.com/f/178900/1600x900/90b789da29/crunchyroll-news-puzzles-header.png"
-    },
-    {
-      "id": "cr-bWUtc29uZ3M",
-      "title": "Magic Knight Rayearth Cour 2 Anime Trailer, Visual, Cast Additions and Theme Songs Revealed",
-      "link": "https://crunchyroll.com/news/latest/2026/12/21/magic-knight-rayearth-cour-2-anime-trailer-visual-cast-theme-songs",
-      "description": "Latest adaptation continues on January 6",
-      "pubDate": "2026-12-21T14:31:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x539/843e04b1d4/rayearth-cour-2-pv-2.jpg"
-    },
-    {
-      "id": "ann-Mi8uMjQ1MDMz",
-      "title": "Black Clover Season 2 ‒ Episode 182",
-      "link": "https://www.animenewsnetwork.com/review/black-clover-season-2/episode-182/.245033",
-      "description": "The big and epic battle against Lucifero is, well, big. And epic. And about what you expect it to be.",
-      "pubDate": "2026-12-21T14:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDk2NQ",
-      "title": "Sales of Gifted Webtoon Increase 27-Fold Following Live-Action Adaptation's Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/sales-of-gifted-webtoon-increase-27-fold-following-live-action-adaptation-debut/.244965",
-      "description": "Webtoon follows baseball coach who gains ability to see players' natural talents, limits to their potential after accident",
-      "pubDate": "2026-12-21T14:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
-      "image": null
-    },
-    {
-      "id": "cr-bWVtYmVycw",
-      "title": "The Fledgling Demon Lord's Starter Shop Adds 4 Additional Cast Members",
-      "link": "https://crunchyroll.com/news/latest/2026/12/21/the-fledgling-demon-lords-starter-shop-additional-cast-members",
-      "description": "Crunchyroll streams fantasy manga adaptation in January",
-      "pubDate": "2026-12-21T14:01:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/cb38f25fb5/the_fledgling_demon_lords_starter_shop_header.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDQxMjQ",
-      "title": "The Best Anime of Fall 2026",
-      "link": "https://www.animenewsnetwork.com/seasonal/2026/fall/.244124",
-      "description": "This season featured fewer sure-fire hits out of the gate, but there was still plenty to enjoy, especially for fans of magic and romance. Of course, there was one horse we could all place our bets on to keep fans happy.",
-      "pubDate": "2026-12-21T14:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-ZGRpdGlvbnM",
-      "title": "Magical Buffs: The Support Caster is Stronger Than He Realized! Anime Adds 3 More Cast Members",
-      "link": "https://crunchyroll.com/news/latest/2026/12/21/magical-buffs-anime-adds-cast-additions",
-      "description": "Crunchyroll streams fantasy light novel adaptation beginning in January",
-      "pubDate": "2026-12-21T13:52:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/30519c335b/magical_buffs_heidemarie_header.jpg"
     }
   ]
 };
