@@ -1,7 +1,147 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-23T03:45:44.370Z",
+  "lastUpdated": "2026-12-23T12:46:17.643Z",
   "items": [
+    {
+      "id": "cr-Mi10cmFpbGVy",
+      "title": "From Far Away Anime Reveals New Theme Songs in Cour 2 Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/23/from-far-away-anime-releases-cour-2-trailer",
+      "description": "The fantasy shojo series enters its second half on January 3",
+      "pubDate": "2026-12-23T10:23:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/31110ce5ca/from-far-away.jpg"
+    },
+    {
+      "id": "ann-dC8uMjQ1MTM5",
+      "title": "Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139",
+      "description": "Staff also apologizes for being unclear on how earlier film is compilation of TV version",
+      "pubDate": "2026-12-23T10:05:17.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g74/herald/204152/sekiro.png.jpg"
+    },
+    {
+      "id": "cr-LXRyYWlsZXI",
+      "title": "Sekiro: No Defeat Anime Series Premieres January 6, 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/23/sekiro-no-defeat-anime-series-january-6-2027-premiere-main-trailer",
+      "description": "A new trailer was also released announcing the opening, ending theme songs",
+      "pubDate": "2026-12-23T10:02:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/2237x1342/60cb526fe6/sekiro-no-defeat.png"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Manga 'Shikanoko Nokonoko Koshitantan' Ends in Next Chapter",
+      "link": "https://myanimelist.net/news/75084865?_location=rss",
+      "description": "The official X account for the manga author Oshioshio announced on Wednesday that the Shikanoko Nokonoko Koshitantan (My Deer Friend Nokotan) manga will end with its next chapter. The 64th and final chapter is scheduled to be released on Magazine Pocket app and web service on January 20, 2027. In their statement, Oshioshio planned to end the manga with its 10th volume, with memories and thanks to readers to follow after the final chapter. Oshioshio began serializing the school comedy manga in Sh...",
+      "pubDate": "2026-12-23T09:54:52.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798019659-39fe5276ee70080e9b935183af653263.jpeg"
+    },
+    {
+      "id": "ann-LjI0NTE2Mg",
+      "title": "From Far Away Anime's New Video Reveals 2nd Part's Theme Songs",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/from-far-away-anime-new-video-reveals-2nd-part-theme-songs/.245162",
+      "description": "ONE N' ONLY perform the new opening song \"Light the Dark,\" CROWN HEAD perform new ending song \"Hanarenaide\"",
+      "pubDate": "2026-12-23T09:36:41.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/youtube/PJ4aA6R8LNM.jpg"
+    },
+    {
+      "id": "cr-ci12aXN1YWw",
+      "title": "Medalist Anime Film Reveals New Trailer, Tatsuya Kitani Theme Song",
+      "link": "https://crunchyroll.com/news/latest/2026/12/23/medalist-anime-film-tatsuya-kitani-theme-song-trailer-visual",
+      "description": "The film opens in Japanese theaters on February 19, 2027",
+      "pubDate": "2026-12-23T09:30:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/4d783f7a2b/medalist-film.jpg"
+    },
+    {
+      "id": "ann-Zy8uMjQ1MTYx",
+      "title": "Medalist Anime Film's Full Trailer Unveils Tatsuya Kitani's Theme Song",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/medalist-anime-film-full-trailer-unveils-tatsuya-kitani-theme-song/.245161",
+      "description": "Kitani performs \"Yakan Hikō\" for film opening on February 19",
+      "pubDate": "2026-12-23T09:23:23.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGH/youtube/vZ4RVDnM6OI.jpg"
+    },
+    {
+      "id": "cr-cmVtaWVyZQ",
+      "title": "How Not to Summon a Demon Lord ULT Anime Premieres in 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/23/how-not-to-summon-a-demon-lord-season-3-anime-2027-premiere",
+      "description": "Crunchyroll currently streams the first two How Not to Summon a Demon Lord seasons",
+      "pubDate": "2026-12-23T09:01:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/394897f780/how-not-to-summon-a-demon-lord-season-2.jpg"
+    },
+    {
+      "id": "cr-ZXItdmlzdWFs",
+      "title": "Ikki Tousen Archetype Advent Anime Announces 2027 Premiere in Teaser Trailer, Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/12/23/ikki-tousen-archetype-advent-anime-2027-premiere-teaser-trailer-visual",
+      "description": "All of the main Ikki Tousen cast members will reprise their roles",
+      "pubDate": "2026-12-23T06:46:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/a93c67236b/ikki-tousen-archetype-advent-header.jpg"
+    },
+    {
+      "id": "cr-LXByZW1pZXJl",
+      "title": "Kuru Hi mo Neko Me~waku TV Anime Announced for Spring 2027 Premiere",
+      "link": "https://crunchyroll.com/news/latest/2026/12/23/kuru-hi-mo-neko-mewaku-tv-anime-spring-2027-premiere",
+      "description": "The manga's second volume hits Japanese stores today",
+      "pubDate": "2026-12-23T05:20:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/286873fde8/kuru-hi-mo-neko-mewaku-header.jpg"
+    },
+    {
+      "id": "ann-LjI0NTEyNg",
+      "title": "Dress Up Diana in Nissin Cup Noodles in New Pragmata Collaboration",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-22/dress-up-diana-in-nissin-cup-noodles-in-new-pragmata-collaboration/.245126",
+      "description": "Relive your favorite moments wearing Cup Noodles outfits in Regular or Seafood",
+      "pubDate": "2026-12-23T04:59:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHG/youtube/hUkguXjuIjs.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUxMjE",
+      "title": "Norifusa Mita, Osamu Uoto's Makai no Gijō Manga Ends in Next Chapter",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/norifusa-mita-osamu-uoto-makai-no-gijo-manga-ends-in-next-chapter/.245121",
+      "description": "Manga about shut-in man who entered politics for revenge launched in 2025",
+      "pubDate": "2026-12-23T04:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g6B/cms/news.10/245121/infernal.jpg"
+    },
+    {
+      "id": "ann-LjI0NTE0OQ",
+      "title": "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
+      "description": "Anime reinterprets \"Toutaku Arc,\" 1st arc of series covered by original Ikki Tousen anime",
+      "pubDate": "2026-12-23T03:57:02.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEJ/youtube/STUvgOfnVFo.jpg"
+    },
+    {
+      "id": "cr-dHJhaWxlcg",
+      "title": "That Time I Got Reincarnated as a Slime Season 4 Cour 3 and 4 Reveals Back-to-Back Broadcast, Clayman’s Revenge TV Anime Gets 1st Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/23/that-time-i-got-reincarnated-as-a-slime-season-4-cour-3-4-back-to-back-broadcast-clayman-s-revenge-tv-anime-1st-trailer",
+      "description": "The third cour is set to premiere in July 2027",
+      "pubDate": "2026-12-23T03:50:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1076/2263d6a646/that-time-i-got-reincarnated-as-a-slime-clayman-s-revenge-tv-anime-1st-trailer.png"
+    },
     {
       "id": "cr-ZW1lLXNvbmdz",
       "title": "Suikoden: The Anime New Trailer Reveals Cour 2 Theme Songs",
@@ -224,7 +364,7 @@ export const INITIAL_NEWS_DATA = {
     },
     {
       "id": "mal-YXRpb249cnNz",
-      "title": "'Gensou Suikoden' Reveals Additional Cast Pair",
+      "title": "'Gensou Suikoden' Reveals Additional Cast Pair [Update 12/23]",
       "link": "https://myanimelist.net/news/75081533?_location=rss",
       "description": "The official website of Gensou Suikoden (Suikoden: The Anime) revealed an additional cast pair on Tuesday. The anime series adapting Konami's fantasy role-playing game premiered on October 3 and is currently airing on Tokyo MX, Kansai TV, BS Asahi, and 32 other stations. Voice actors Yuuki Kaji (Boku no Hero Academia) and Yui Ogura (Black Clover) are joining the casts as Young Master and Viki, respectively. Yuuzou Satou (Exception) is helming the anime at Konami animation. Michihiro Tsuchiy...",
       "pubDate": "2026-12-22T16:38:06.000Z",
@@ -370,7 +510,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-22T13:15:00.000Z",
       "source": "Anime News Network",
       "category": "Korean",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF3/cms/news.10/245050/images-12.jfif.jpeg"
+      "image": null
     },
     {
       "id": "cr-c2UtZGF0ZQ",
@@ -410,7 +550,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-22T09:54:18.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFE/cms/news.10/245125/typical.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTA5Mg",
@@ -420,7 +560,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-22T04:59:00.000Z",
       "source": "Anime News Network",
       "category": "People",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF6/cms/interest.3/245092/kondo-akihiko-medal-of-honor-dec-2026.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUwNjY",
@@ -430,7 +570,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-22T01:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI5/cms/news.10/245066/71yzzgeetql.sl1200.jpg"
+      "image": null
     },
     {
       "id": "cr-eC1vZmZpY2U",
@@ -450,7 +590,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-22T00:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g41/cms/news.10/245070/amayo.jpg"
+      "image": null
     },
     {
       "id": "ann-eS8uMjQ1MDY1",
@@ -460,147 +600,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-21T23:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG2/cms/news.10/245065/61y4ptkthbl.sl1200.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUxMDM",
-      "title": "BookWalker Expands Catalog with HERO'S INC. Titles",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/bookwalker-expands-catalog-with-hero-inc-titles/.245103",
-      "description": "Idol Liberty, Bitter & Sweet, SWORDGAI, SOUL ReVIVER added",
-      "pubDate": "2026-12-21T22:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
       "image": null
-    },
-    {
-      "id": "cr-Mi1yZWNhcA",
-      "title": "The Apothecary Diaries Season 3, Episode 12 Recap, “The Imperial Brother and the Princess of La”",
-      "link": "https://crunchyroll.com/news/features/2026/12/21/the-apothecary-diaries-season-3-episode-12-recap",
-      "description": "At a crossroads",
-      "pubDate": "2026-12-21T21:30:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Features",
-      "image": "https://a.storyblok.com/f/178900/960x540/dfe0a3278e/the-apothecary-diaries-season-3-episode-12.png"
-    },
-    {
-      "id": "ann-Ly4yNDUxMDE",
-      "title": "Kadokawa Partners with Mantra for Manga AI Translation Tool",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101",
-      "description": "Beta version of service launched on December 9",
-      "pubDate": "2026-12-21T21:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Industry",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUwNTg",
-      "title": "RisingJoy, Sockets Partner to Create &lsquo;Micro-Anime&rsquo;",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
-      "description": "Companies aim to release 1st titles internationally in 2027",
-      "pubDate": "2026-12-21T21:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Industry",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTA5Nw",
-      "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episode 12",
-      "link": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-12/.245097",
-      "description": "Hello, I am a Witch is in many ways a testament to making a twelve-episode anime series out of one novel.",
-      "pubDate": "2026-12-21T20:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTA5Ng",
-      "title": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
-      "description": "Netflix accounted for 62.1% of US$8.1 billion in anime streaming revenue across 10 services analyzed worldwide",
-      "pubDate": "2026-12-21T20:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Industry",
-      "image": null
-    },
-    {
-      "id": "ann-Mi8uMjQ1MDk1",
-      "title": "From Far Away ‒ Episode 12",
-      "link": "https://www.animenewsnetwork.com/review/from-far-away/episode-12/.245095",
-      "description": "Rather than freeing the demon, the Awakening frees the person.",
-      "pubDate": "2026-12-21T19:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-MC8uMjQ1MDcy",
-      "title": "A Certain Dark Item ‒ Episode 10",
-      "link": "https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-10/.245072",
-      "description": "Why does everyone seem to underestimate Mugino?",
-      "pubDate": "2026-12-21T18:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDg3Mw",
-      "title": "Ryōichi Ikegami Launches New Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
-      "description": "Ryo! debuts in summer 2027",
-      "pubDate": "2026-12-21T18:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "cr-bC10ZWFzZXI",
-      "title": "Pui Pui Molcar Shares New Trailer and Visual for Fifth Anniversary Special",
-      "link": "https://crunchyroll.com/news/latest/2026/12/21/pui-pui-molcar-fifth-anniversary-special-visual-teaser",
-      "description": "Tomoki Misato returns to direct special airing on January 10",
-      "pubDate": "2026-12-21T17:39:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1000x562/6a390a99e9/pui-pui-molcar-special-cake-visual.png"
-    },
-    {
-      "id": "ann-LjI0NTA3NA",
-      "title": "Ranma ½ Season 3 ‒ Episode 12",
-      "link": "https://www.animenewsnetwork.com/review/ranma-season-3/episode-12/.245074",
-      "description": "Bringing Shampoo back into the mix only multiplies the insanity tenfold.",
-      "pubDate": "2026-12-21T17:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-My8uMjQ1MDQ2",
-      "title": "Japan's Video Game Rankings, December 7-13",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046",
-      "description": "Professor Layton and The New World of Steam for Switch 2, Switch, debuts at #1, #2; Attack on Titan 3 for Switch 2 debuts at #8",
-      "pubDate": "2026-12-21T17:15:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "ann-OS8uMjQzODI0",
-      "title": "Mushoku Tensei: Jobless Reincarnation Volumes 7-9 Light Novel Review",
-      "link": "https://www.animenewsnetwork.com/review/mushoku-tensei/jobless-reincarnation/volumes-7-9/.243824",
-      "description": "I can’t think of any other isekai fantasy series that spends three entire novel volumes exploring the consequences of non-functional genitalia.",
-      "pubDate": "2026-12-21T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Novels",
-      "image": null
-    },
-    {
-      "id": "cr-ZXJlLWRhdGU",
-      "title": "From Far Away Anime's Second Cour to Start on January 3",
-      "link": "https://crunchyroll.com/news/latest/2026/12/21/from-far-away-anime-second-cour-premiere-date",
-      "description": "Crunchyroll streams the shojo fantasy adaptation",
-      "pubDate": "2026-12-21T16:42:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/90a501acd5/from-far-away-second-cour.png"
     }
   ]
 };
