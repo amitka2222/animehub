@@ -1,7 +1,157 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-24T03:49:52.771Z",
+  "lastUpdated": "2026-12-24T12:52:28.285Z",
   "items": [
+    {
+      "id": "cr-LXRyYWlsZXI",
+      "title": "ARCANADEA Anime Unveils Main Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/24/arcanadea-anime-unveils-main-trailer",
+      "description": "Crunchyroll streams series based on fantasy figure line beginning January 9",
+      "pubDate": "2026-12-24T12:27:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/a7507d6899/arcanadea_ermeda_header.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
+      "link": "https://myanimelist.net/news/75089974?_location=rss",
+      "description": "The official website for the television anime adaptation of Yuu Shimizu and Makoto Aogiri's Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku (Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!) manga announced an additional pair of cast on Thursday. The anime will premiere on January 8, 2027 at 12:30 a.m. on Tokyo MX, followed by Me-Television, MBS, and Gunma TV. Voice actors Makoto Furukawa (Tefuda ga Oome no Victoria) and Ruriko Aoki (Reiwa no Dara-san)...",
+      "pubDate": "2026-12-24T10:43:58.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798108940-545839e0d9b8249cc18ecf22cb39e436.jpeg"
+    },
+    {
+      "id": "ann-Ly4yNDUyMDI",
+      "title": "Arcanadea TV Anime's Main Promotional Video Previews Theme Songs",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
+      "description": "Sou performs \"Dear You\" opening song, SILENT SIREN perform \"Aimuchi\" ending song",
+      "pubDate": "2026-12-24T10:40:14.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHJ/youtube/x5BeCkbyLWs.jpg"
+    },
+    {
+      "id": "ann-LjI0NTIwMQ",
+      "title": "The Demons Are Planning Something Good Anime's Teaser Unveils More Cast & Staff, April Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201",
+      "description": "Hiroyuki Yoshino, Shūichirō Umeda, Hikaru Tōno join anime's cast",
+      "pubDate": "2026-12-24T09:53:12.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDE/cms/news.10/245201/demons.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Ma no Mono-tachi wa Kuwadateru' Reveals Additional Cast, Staff, Teaser Promo for Spring 2027",
+      "link": "https://myanimelist.net/news/75089757?_location=rss",
+      "description": "The official website of the Ma no Mono-tachi wa Kuwadateru (The Demons Are Planning Something Good!) television anime revealed additional cast, staff, and a teaser promotional video on Thursday. The anime series adapting Takuji Katou and Gashigashi's comedy ecchi manga will premiere in April 2027. Cast Hypnoeye: Hiroyuki Yoshino (Inazuma Eleven) Metamoworm: Shuuichirou Umeda (Hikaru ga Shinda Natsu) Shirley: Hikaru Tono (Make Heroine ga Oosugiru!) Staff Sub-character Design, Prop Design: J...",
+      "pubDate": "2026-12-24T09:39:41.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798105136-6d1d61560959c91a1f86c2608b595f04.jpeg"
+    },
+    {
+      "id": "cr-dHJhaWxlcg",
+      "title": "The Demons Are Planning Something Good Anime Reveals April 2027 Broadcast in Teaser Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/24/the-demons-are-planning-something-good-anime-april-2027-broadcast-teaser-trailer",
+      "description": "Three cast additions were also confirmed",
+      "pubDate": "2026-12-24T09:23:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/9366acc1f3/the-demons-are-planning-something-good.jpg"
+    },
+    {
+      "id": "ann-YS8uMjQ1MjAw",
+      "title": "Ghibli Park to Expand With Nausicaä of the Valley of the Wind Area",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/ghibli-park-to-expand-with-nausicaa-of-the-valley-of-the-wind-area/.245200",
+      "description": "New area to inaugurate park's Phase 3 of expansion in 2030 or later",
+      "pubDate": "2026-12-24T09:15:38.000Z",
+      "source": "Anime News Network",
+      "category": "Events",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGI/cms/news.10/245200/ghibli1.jpg"
+    },
+    {
+      "id": "ann-LjI0NTE5NQ",
+      "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Posts 3rd Video",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-posts-3rd-video/.245195",
+      "description": "Series debuts on January 5",
+      "pubDate": "2026-12-24T09:15:12.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gAB/youtube/viFbNCcP2hM.jpg"
+    },
+    {
+      "id": "ann-LjI0NTE4Ng",
+      "title": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186",
+      "description": "Aoki, Furukawa play elf ranger, human cleric",
+      "pubDate": "2026-12-24T09:11:14.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gOL/cms/news.10/245186/selena.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUxMTM",
+      "title": "Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/ryo-koshino-launches-new-hazukashii-byoki-de-wa-arimasen-manga/.245113",
+      "description": "Manga launches on December 27",
+      "pubDate": "2026-12-24T06:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gC7/cms/news.10/245113/hazukashiibyouki.png.jpg"
+    },
+    {
+      "id": "ann-bi8uMjQ1MTk0",
+      "title": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194",
+      "description": "Web shorts about normal high schoolers with paranormal powers launched in 2022",
+      "pubDate": "2026-12-24T05:20:40.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g7G/youtube/r1gQWb8MxTY.jpg"
+    },
+    {
+      "id": "ann-cy8uMjQ1MTU4",
+      "title": "Fumika Minami's Kawaii Dōmei Manga Ends in 2 Chapters",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/fumika-minami-kawaii-domei-manga-ends-in-2-chapters/.245158",
+      "description": "Manga about 2 girls finding shared love of cute things launched in June 2025",
+      "pubDate": "2026-12-24T05:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gSA/cms/news.10/245158/kawaiidoumei.jpg"
+    },
+    {
+      "id": "ann-dC8uMjQ1MTky",
+      "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
+      "description": "New Christmas visual for anime also unveiled",
+      "pubDate": "2026-12-24T04:26:25.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD9/cms/news.10/245192/koiseyo-christmasvisual.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUxOTM",
+      "title": "Shinigami-san wa Yomei Hantoshi Manga Gets TV Anime Next April",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/shinigami-san-wa-yomei-hantoshi-manga-gets-tv-anime-next-april/.245193",
+      "description": "Kurumiya's manga about god of death confronting her own impending end",
+      "pubDate": "2026-12-24T04:21:48.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNK/cms/news.10/245193/shinigami-visual.jpg"
+    },
+    {
+      "id": "ann-LjI0NTE0MQ",
+      "title": "I Was Sacrificed to a Vampire, But He Spoils Me Instead! Manga to End",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/i-was-sacrificed-to-a-vampire-but-he-spoils-me-instead-manga-to-end/.245141",
+      "description": "First part of final chapter posted on Monday",
+      "pubDate": "2026-12-24T04:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY0/cms/news.9/241519/1065.png.jpg"
+    },
     {
       "id": "cr-LXByZW1pZXJl",
       "title": "Fall in Love, You False Angels Anime Confirms April 2027 Premiere",
@@ -310,7 +460,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T15:38:51.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gAG/cms/news.10/245165/latair.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -330,7 +480,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T14:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ5/herald/203890/horrorcollector1.jpg"
+      "image": null
     },
     {
       "id": "cr-dHJhaWxlcg",
@@ -350,7 +500,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T13:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gO0/cms/episode-review.5/245146/nia-listion-ep-12-review-image.png.jpg"
+      "image": null
     },
     {
       "id": "cr-LXRyYWlsZXI",
@@ -380,7 +530,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T10:05:17.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g74/herald/204152/sekiro.png.jpg"
+      "image": null
     },
     {
       "id": "cr-LXRyYWlsZXI",
@@ -410,7 +560,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T09:36:41.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/youtube/PJ4aA6R8LNM.jpg"
+      "image": null
     },
     {
       "id": "cr-ci12aXN1YWw",
@@ -430,7 +580,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T09:23:23.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGH/youtube/vZ4RVDnM6OI.jpg"
+      "image": null
     },
     {
       "id": "cr-cmVtaWVyZQ",
@@ -451,156 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Crunchyroll News",
       "category": "Latest News",
       "image": "https://a.storyblok.com/f/178900/960x540/a93c67236b/ikki-tousen-archetype-advent-header.jpg"
-    },
-    {
-      "id": "cr-LXByZW1pZXJl",
-      "title": "Kuru Hi mo Neko Me~waku TV Anime Announced for Spring 2027 Premiere",
-      "link": "https://crunchyroll.com/news/latest/2026/12/23/kuru-hi-mo-neko-mewaku-tv-anime-spring-2027-premiere",
-      "description": "The manga's second volume hits Japanese stores today",
-      "pubDate": "2026-12-23T05:20:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/286873fde8/kuru-hi-mo-neko-mewaku-header.jpg"
-    },
-    {
-      "id": "ann-LjI0NTEyNg",
-      "title": "Dress Up Diana in Nissin Cup Noodles in New Pragmata Collaboration",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-22/dress-up-diana-in-nissin-cup-noodles-in-new-pragmata-collaboration/.245126",
-      "description": "Relive your favorite moments wearing Cup Noodles outfits in Regular or Seafood",
-      "pubDate": "2026-12-23T04:59:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHG/youtube/hUkguXjuIjs.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUxMjE",
-      "title": "Norifusa Mita, Osamu Uoto's Makai no Gijō Manga Ends in Next Chapter",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/norifusa-mita-osamu-uoto-makai-no-gijo-manga-ends-in-next-chapter/.245121",
-      "description": "Manga about shut-in man who entered politics for revenge launched in 2025",
-      "pubDate": "2026-12-23T04:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g6B/cms/news.10/245121/infernal.jpg"
-    },
-    {
-      "id": "ann-LjI0NTE0OQ",
-      "title": "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
-      "description": "Anime reinterprets \"Toutaku Arc,\" 1st arc of series covered by original Ikki Tousen anime",
-      "pubDate": "2026-12-23T03:57:02.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEJ/youtube/STUvgOfnVFo.jpg"
-    },
-    {
-      "id": "cr-dHJhaWxlcg",
-      "title": "That Time I Got Reincarnated as a Slime Season 4 Cour 3 and 4 Reveals Back-to-Back Broadcast, Clayman’s Revenge TV Anime Gets 1st Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/23/that-time-i-got-reincarnated-as-a-slime-season-4-cour-3-4-back-to-back-broadcast-clayman-s-revenge-tv-anime-1st-trailer",
-      "description": "The third cour is set to premiere in July 2027",
-      "pubDate": "2026-12-23T03:50:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1076/2263d6a646/that-time-i-got-reincarnated-as-a-slime-clayman-s-revenge-tv-anime-1st-trailer.png"
-    },
-    {
-      "id": "cr-ZW1lLXNvbmdz",
-      "title": "Suikoden: The Anime New Trailer Reveals Cour 2 Theme Songs",
-      "link": "https://crunchyroll.com/news/latest/2026/12/23/suikoden-the-anime-new-trailer-cour-2-theme-songs",
-      "description": "The next cour kicks off with Episode 13 on January 5",
-      "pubDate": "2026-12-23T03:15:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/e95e9a05d1/suikoden-the-anime-trailer-4.png"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "New 'Ikkitousen' Anime 'Archetype Advent' Announced for 2027",
-      "link": "https://myanimelist.net/news/75083946?_location=rss",
-      "description": "The official website of the Ikkitousen (Ikki Tousen: Battle Vixens) franchise announced a new anime titled Ikkitousen: Archetype Advent on Wednesday, revealing the main cast, staff, a teaser visual (pictured), and teaser promotional video. The new anime will premiere in 2027. The four-episode anime will adapt the original manga's Dong Zhuo (Chuuei Toutaku) arc, reimagined with a new interpretation by the original creator Yuji Shiozaki. The new anime is commemorating the 20th anniversary of...",
-      "pubDate": "2026-12-23T03:01:32.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797994853-b0caa8213494280b83204a5c51093147.jpeg"
-    },
-    {
-      "id": "ann-LjI0NTEyMg",
-      "title": "Suikoden Anime's New Video Reveals 2nd Part's January 5 Start, New Theme Songs",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
-      "description": "FictionJunction performs new opening, Reini perform new ending by Kōji Nakamura",
-      "pubDate": "2026-12-23T03:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gR4/youtube/pSCc0XjPsl0.jpg"
-    },
-    {
-      "id": "ann-LjI0NTEyNw",
-      "title": "That Time I Got Reincarnated as a Slime Anime Season 4 Reveals Debuts for Parts 4-5; Clayman's Revenge Spinoff Anime Reveals 1st Video, More Cast",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127",
-      "description": "Kazuya Nakai, Aki Toyosaki, Kaede Hondo return in Clayman's Revenge",
-      "pubDate": "2026-12-23T03:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLC/cms/news.10/245127/slime.jpg"
-    },
-    {
-      "id": "cr-ci1zdXBpa2E",
-      "title": "Aikatsu Stars! Anime Film Casts Anna Nagase as New Character Supika",
-      "link": "https://crunchyroll.com/news/latest/2026/12/23/aikatsu-stars-anime-film-anna-nagase-new-character-supika",
-      "description": "The 10th anniversary film opens in Japan on January 22, 2027",
-      "pubDate": "2026-12-23T02:19:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/a4f6714fb3/aikatsu-stars-movie.png"
-    },
-    {
-      "id": "ann-cy8uMjQ1MTEy",
-      "title": "Daruma Matsuura's Steel of the Celestial Shadows Manga Resumes After 8 Months",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/daruma-matsuura-steel-of-the-celestial-shadows-manga-resumes-after-8-months/.245112",
-      "description": "Manga went on hiatus after 87th chapter on April 24",
-      "pubDate": "2026-12-23T02:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "cr-aW5nLXNvbmc",
-      "title": "Aoharu Once More Light Anime Releases New Trailer Featuring Ending Song",
-      "link": "https://crunchyroll.com/news/latest/2026/12/23/aoharu-once-more-light-anime-teaser-trailer-2-ending-song",
-      "description": "The boys' love series will premiere on January 7, 2027",
-      "pubDate": "2026-12-23T01:30:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/204a562cbd/aoharu-once-more-teaser-trailer-2.png"
-    },
-    {
-      "id": "ann-Ny8uMjQ1MTQ0",
-      "title": "Live-Action Midnight Diner Series Gets 7th Season in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-midnight-diner-series-gets-7th-season-in-2027/.245144",
-      "description": "Kaoru Kobayashi returns as Master after season 6 ended on Tuesday",
-      "pubDate": "2026-12-23T01:22:02.000Z",
-      "source": "Anime News Network",
-      "category": "Live-Action",
-      "image": null
-    },
-    {
-      "id": "ann-YS8uMjQ1MTA3",
-      "title": "Akira Tōsaka Launches A Devil in Love Tells Lies Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
-      "description": "School rom-com manga debuts on December 29",
-      "pubDate": "2026-12-23T01:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-bC8uMjQ1MTQz",
-      "title": "'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
-      "description": "Imagica Infos/Imageworks Studio animate story of fan who enters dating sim's world, tries to change favorite character's fate",
-      "pubDate": "2026-12-23T00:46:39.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
     }
   ]
 };
