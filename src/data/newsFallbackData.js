@@ -1,7 +1,147 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-23T22:20:08.523Z",
+  "lastUpdated": "2026-12-24T03:49:52.771Z",
   "items": [
+    {
+      "id": "cr-LXByZW1pZXJl",
+      "title": "Fall in Love, You False Angels Anime Confirms April 2027 Premiere",
+      "link": "https://crunchyroll.com/news/latest/2026/12/24/fall-in-love-you-false-angels-anime-april-2027-premiere",
+      "description": "Yasutomo Okamoto serves as the director at MAPPA",
+      "pubDate": "2026-12-24T03:26:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/10ebc8bd7d/fall-in-love-you-false-angels-header.jpg"
+    },
+    {
+      "id": "ann-bC8uMjQ1MTQy",
+      "title": "Hana Hasumi Launches Manga Adaptation of Takako Midori's Roze to Uso Novel",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/hana-hasumi-launches-manga-adaptation-of-takako-midori-roze-to-uso-novel/.245142",
+      "description": "Roze to Uso ~Daikirai na Kishi-sama wo Techigai de Otoshiteshimaimashita~ manga launched on Monday",
+      "pubDate": "2026-12-24T03:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gO0/cms/news.10/245142/roze.png.jpg"
+    },
+    {
+      "id": "cr-dXRlLWFvaQ",
+      "title": "Voice Actor Nobuhiko Okamoto Shares New Music Video \"Akakute, Aoi\"",
+      "link": "https://crunchyroll.com/news/latest/2026/12/24/voice-actor-nobuhiko-okamoto-new-music-video-akakute-aoi",
+      "description": "Okamoto's 8th mini-album debuted at No. 17 on the daily chart",
+      "pubDate": "2026-12-24T02:17:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/d8a355ea0d/nobuhiko-okamoto-akakute-aoi-mv.jpg"
+    },
+    {
+      "id": "ann-YS8uMjQ1MTQw",
+      "title": "Shiki Yamori, Nana Sorano Launch New Messhing App Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/shiki-yamori-nana-sorano-launch-new-messhing-app-manga/.245140",
+      "description": "Rom-com manga about foodie on matchmaking app debuts on December 28",
+      "pubDate": "2026-12-24T02:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIE/cms/news.10/245140/hzq09r7biaejbjx.png.jpg"
+    },
+    {
+      "id": "ann-LjI0NTEyNA",
+      "title": "2 Jujutsu Kaisen, Chainsaw Man Animators Discuss Making Anime in Generative AI Era",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-23/2-jujutsu-kaisen-chainsaw-man-animators-discuss-making-anime-in-generative-ai-era/.245124",
+      "description": "Yūji Tokuno, Hisaaki Okui comment on those animating manga scenes before official anime",
+      "pubDate": "2026-12-24T01:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "AI",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI9/cms/interest.3/245124/okui-hisaaki-june-2020.jpeg"
+    },
+    {
+      "id": "cr-aS13YXRhbWU",
+      "title": "Tsunomaki Watame Releases Nia Liston: The Merciless Maiden Anime Collab Song Music Video",
+      "link": "https://crunchyroll.com/news/latest/2026/12/24/nia-liston-the-merciless-maiden-anime-collab-song-music-video-tsunomaki-watame",
+      "description": "The CD single \"RESPAWN!!\" debuted at No. 9 on the daily chart",
+      "pubDate": "2026-12-24T01:29:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/fad3eb98c4/tsunomaki-watame-nia-liston-collab-mv.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUxNTY",
+      "title": "Platinum Games Suspends Project G.G. Development",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/platinum-games-suspends-project-g.g-development/.245156",
+      "description": "Game project announced in 2020",
+      "pubDate": "2026-12-24T01:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPI/cms/news.10/245156/platinum.jpg"
+    },
+    {
+      "id": "cr-cmNoLTIwMjc",
+      "title": "Latair the Earth Short Anime Season 2 Slated for March 2027",
+      "link": "https://crunchyroll.com/news/latest/2026/12/24/latair-the-earth-short-anime-season-2-march-2027",
+      "description": "Yukari Tamura and Reo Tanie will reprise their roles",
+      "pubDate": "2026-12-24T00:50:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/8693b0836a/latair-the-earth-header.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUxODU",
+      "title": "Good Smile Company's The God of Combined Series Gets 2nd TV Anime in 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/good-smile-company-the-god-of-combined-series-gets-2nd-tv-anime-in-2027/.245185",
+      "description": "Final episode of 1st TV anime, Dandivine, aired on Thursday",
+      "pubDate": "2026-12-24T00:18:25.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG8/cms/news.9/241701/dandivine-kv.jfif.jpeg"
+    },
+    {
+      "id": "ann-LjI0NTE0NQ",
+      "title": "My Deer Friend Nokotan Manga Ends in Next Chapter",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/my-deer-friend-nokotan-manga-ends-in-next-chapter/.245145",
+      "description": "Surreal comedy manga launched in 2019, inspired 2024 TV anime",
+      "pubDate": "2026-12-24T00:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI9/cms/news.7/208685/nokotan_engvol1.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUxNTc",
+      "title": "The Darwin Incident Manga Ends With 13th Volume",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/the-darwin-incident-manga-ends-with-13th-volume/.245157",
+      "description": "Manga launched in 2020, inspired January 2026 TV anime",
+      "pubDate": "2026-12-23T23:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLD/cms/news.5/181582/darwin.jpeg"
+    },
+    {
+      "id": "ann-LjI0NTE4Mg",
+      "title": "Inazuma Eleven RE Game Delays Release",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/inazuma-eleven-re-game-delays-release/.245182",
+      "description": "Remake game originally slated for release in 2026 for Switch, Switch 2, PS5, PC",
+      "pubDate": "2026-12-23T22:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gBI/cms/news.9/236298/img-logo.png.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Gattai-shin Series' Announces Second Installment for 2027",
+      "link": "https://myanimelist.net/news/75087665?_location=rss",
+      "description": "Good Smile Company announced on Thursday that the second installment of its original mecha anime project, Gattai-shin Series (The God of Combined Series), is scheduled to premiere in 2027. The Gattai-shin Series is a Good Smile Company project launched to mark the company's 25th anniversary. Developed under its Mecha Smile hobby label, the project will feature a new combining robot anime and accompanying toys each year, with a different combining theme for each installment. The first insta...",
+      "pubDate": "2026-12-23T22:12:16.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798063868-510866e569a663b7ea5cee9a020b2e9e.jpeg"
+    },
+    {
+      "id": "ann-Ly4yNDUxMDQ",
+      "title": "North American Anime, Manga Releases, December 20-26",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/north-american-anime-manga-releases-december-20-26/.245104",
+      "description": "Kaguya-sama: Love is War -Stairway to Adulthood-, CITY The Animation anime; I Want to Hold Aono-kun So Badly I Could Die, The Legendary Witch is Reborn as an Oppressed Princess manga ship",
+      "pubDate": "2026-12-23T22:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDC/cms/news.10/245104/kaguya-sama-stairway-to-adulthood-bd.png.jpg"
+    },
     {
       "id": "ann-LjI0NTE1OQ",
       "title": "Cells at Work! Gets Spinoff About Traditional Chinese Medicine",
@@ -420,7 +560,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T02:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gYA/cms/news.8/221849/714uapy30xl._sl1500_.jpg"
+      "image": null
     },
     {
       "id": "cr-aW5nLXNvbmc",
@@ -440,7 +580,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T01:22:02.000Z",
       "source": "Anime News Network",
       "category": "Live-Action",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJD/cms/news.10/245144/shinyashokudo-season7.jpg"
+      "image": null
     },
     {
       "id": "ann-YS8uMjQ1MTA3",
@@ -450,7 +590,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T01:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gYI/cms/news.10/245107/hadd3o2auaahyxb.png.jpg"
+      "image": null
     },
     {
       "id": "ann-bC8uMjQ1MTQz",
@@ -460,147 +600,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T00:46:39.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLF/youtube/nYgS5EAGDKc.jpg"
-    },
-    {
-      "id": "ann-YS8uMjQ1MTA1",
-      "title": "Haruto Shiota Launches New Kōkyū no Chōki Historical Fantasy Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/haruto-shiota-launches-new-kokyu-no-choki-historical-fantasy-manga/.245105",
-      "description": "Manga adaptation of Rin Touma's novels launched on December 21",
-      "pubDate": "2026-12-23T00:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI7/cms/news.10/245105/hacmu-6bwaaiam.jpg"
-    },
-    {
-      "id": "cr-cmlsLTIwMjc",
-      "title": "My Bias is Obsessed with Me TV Anime Announced for April 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/22/my-bias-is-obsessed-with-me-tv-anime-announced-april-2027",
-      "description": "The series debuted on Line Manga in September 2024",
-      "pubDate": "2026-12-22T23:15:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1948x1040/1683db1840/my-bias-is-obsessed-with-me.png"
-    },
-    {
-      "id": "ann-LjI0NTEzOA",
-      "title": "Misuho Kobota Launches New Isekai FIRE Fantasy Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/misuho-kobota-launches-new-isekai-fire-fantasy-manga/.245138",
-      "description": "Isekai Fire Heimin Shōjo wa Konse koso Nonbiri Inkyo ga Shitai! launched on November 19",
-      "pubDate": "2026-12-22T23:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g21/cms/news.10/245138/hzztkkwakaakvm7.jpg"
-    },
-    {
-      "id": "ann-LjI0NTEwOQ",
-      "title": "Inio Asano, Yoshikazu Yasuhiko Launch New Manga on March 23",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/inio-asano-yoshikazu-yasuhiko-launch-new-manga-on-march-23/.245109",
-      "description": "Both manga write new manga for Kodansha, PARCO's new joint magazine On the Corner",
-      "pubDate": "2026-12-22T21:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gSC/cms/news.9/233005/mujinainthedeep_engvol1.jpg"
-    },
-    {
-      "id": "ann-LjI0NTEwOA",
-      "title": "Live-Action My Noisy Roommate Series Reveals 2 More Cast Members",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-my-noisy-roommate-series-reveals-2-more-cast-members/.245108",
-      "description": "Yūki Hayama, Rintaraō Hinotsu join cast",
-      "pubDate": "2026-12-22T21:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Live-Action",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH6/cms/news.10/245108/ryuutoyamamoto-sousukeogata.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUxMzc",
-      "title": "Mari Okazaki Launches New Kowloon Walled City Spinoff Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
-      "description": "Kowloon Jyōsai: Tatsuki Dai Ittō debuts on December 23",
-      "pubDate": "2026-12-22T20:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g70/cms/news.10/245137/20261218144314.jpg"
-    },
-    {
-      "id": "ann-NS8uMjQ1MTA2",
-      "title": "Yaiba: Samurai Legend Season 2 Anime to Stream on Hulu on January 9, Netflix on May 15",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
-      "description": "Hulu to also release English dub on February 27",
-      "pubDate": "2026-12-22T19:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
       "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUxMjg",
-      "title": "Aikatsu Stars 10th Anniversary Film Casts Anna Nagase",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/aikatsu-stars-10th-anniversary-film-casts-anna-nagase/.245128",
-      "description": "Nagase voices new character Spica",
-      "pubDate": "2026-12-22T19:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUxMzI",
-      "title": "Aoharu Once More Light Anime's 2nd Teaser Promo Video Reveals Ending Theme Song",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/aoharu-once-more-light-anime-2nd-teaser-promo-video-reveals-ending-theme-song/.245132",
-      "description": "Main voice actors Tasuku Kaito, Kazuki Ura perform ending theme by music producer Tonbi",
-      "pubDate": "2026-12-22T18:00:05.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDM5NjI",
-      "title": "A Livid Lady's Guide to Getting Even Anime Series Review",
-      "link": "https://www.animenewsnetwork.com/review/a-livid-lady-guide-to-getting-even/anime-series/.243962",
-      "description": "Elizabeth's revenge goes far beyond what was done to her, and she doesn't seem to realize this.",
-      "pubDate": "2026-12-22T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Webtoon 'My Bias is Obsessed with Me' Gets TV Anime in Spring 2027",
-      "link": "https://myanimelist.net/news/75081559?_location=rss",
-      "description": "The official X account for Azusa Izumi, Rin Natsukawa, and Aile's My Bias is Obsessed with Me (Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai) webtoon announced a television anime adaptation on Wednesday, revealing the main staff and a key visual (pictured). The anime series will premiere on MBS and Tokyo MX in April 2027. Staff Director: Yuuji_Umoto (Maarui Kanojo to Zannen na Kareshi) Music: Shin Kawamoto (#Kanagawa ni Sunderu Elf) Sound Director: Daiki Yamaki (Otome Kaijuu...",
-      "pubDate": "2026-12-22T16:46:33.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797957938-c659fbaf86789e14b8e1aaf132979191.jpeg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Gensou Suikoden' Reveals Additional Cast Pair [Update 12/23]",
-      "link": "https://myanimelist.net/news/75081533?_location=rss",
-      "description": "The official website of Gensou Suikoden (Suikoden: The Anime) revealed an additional cast pair on Tuesday. The anime series adapting Konami's fantasy role-playing game premiered on October 3 and is currently airing on Tokyo MX, Kansai TV, BS Asahi, and 32 other stations. Voice actors Yuuki Kaji (Boku no Hero Academia) and Yui Ogura (Black Clover) are joining the casts as Young Master and Viki, respectively. Yuuzou Satou (Exception) is helming the anime at Konami animation. Michihiro Tsuchiy...",
-      "pubDate": "2026-12-22T16:38:06.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797957401-54896d092faed39a646ee3ed37c03294.jpeg"
-    },
-    {
-      "id": "cr-LXZpc3VhbA",
-      "title": "Nia Liston: The Merciless Maiden Anime Shares High-Flying Second Cour Visual",
-      "link": "https://crunchyroll.com/news/latest/2026/12/22/nia-liston-the-merciless-maiden-anime-second-cour-visual",
-      "description": "The new cour kicks off on January 5",
-      "pubDate": "2026-12-22T16:34:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x539/d11e0fad13/nia-liston-ed.jpg"
-    },
-    {
-      "id": "cr-b25nLXZpZGVv",
-      "title": "Chitose Is in the Ramune Bottle Anime Shares New \"Kiseki\" Cover Song Video",
-      "link": "https://crunchyroll.com/news/latest/2026/12/22/chitose-is-in-the-ramune-bottle-anime-kiseki-cover-song-video",
-      "description": "The anime released its final Episode 24 of the second cour on December 22",
-      "pubDate": "2026-12-22T16:24:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1280x720/420efc8f4d/chitose_is_in_the_ramune_bottle_kiseki_cover_header.jpg"
     }
   ]
 };
