@@ -1,7 +1,107 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-25T03:33:54.099Z",
+  "lastUpdated": "2026-12-25T12:43:35.096Z",
   "items": [
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume",
+      "link": "https://myanimelist.net/news/75093902?_location=rss",
+      "description": "Yuushi Ukai's Shibou Yuugi de Meshi wo Kuu. (Playing Death Games to Put Food on the Table) light novel ended its main story with 11th volume on Friday. Ukai began penning the action suspense novel under the MF Bunko J imprint with illustrations by Necometal in November 2022. Kadokawa published the tenth volume on June 25. Monthly Comp Ace began serializing a manga adaptation by Banzai Kotobuki Daienkai in April 2023. Kadokawa released the sixth volume on July 23. Yen Press licensed the ligh...",
+      "pubDate": "2026-12-25T12:12:17.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798200032-b441dfd26b5fa2f929f423cb2c796102.jpeg"
+    },
+    {
+      "id": "cr-LXZpc3VhbA",
+      "title": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too 2nd Season Anime Releases New Key Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/12/25/i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too-2nd-season-anime-key-visual",
+      "description": "The new season will stream on Crunchyroll as it airs",
+      "pubDate": "2026-12-25T11:25:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/018401e2d1/i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too-2nd-season.jpg"
+    },
+    {
+      "id": "cr-dHJhaWxlcg",
+      "title": "Promise Me the Spotlight Anime Takes Center Stage in New Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/25/promise-me-the-spotlight-anime-trailer",
+      "description": "Seiji Kishi directs the romance series at studio TEAM TillDawn",
+      "pubDate": "2026-12-25T10:50:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/43c5aff5bb/promise-me-the-spotlight.jpg"
+    },
+    {
+      "id": "cr-eS12aXN1YWw",
+      "title": "The Cat and the Dragon Season 2 Anime Releases New Key Visual",
+      "link": "https://crunchyroll.com/news/latest/2026/12/25/the-cat-and-the-dragon-season-2-anime-key-visual",
+      "description": "Crunchyroll will stream the new series when it airs",
+      "pubDate": "2026-12-25T10:10:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1460x821/51582d9753/the-cat-and-the-dragon-season-2.jpg"
+    },
+    {
+      "id": "cr-LXRyYWlsZXI",
+      "title": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now Anime Previews Ending Theme Song in New Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/25/i-lost-my-adventurers-license-but-its-fine-because-i-have-an-adorable-daughter-now-anime-ending-theme-song-trailer",
+      "description": "Crunchyroll will stream the fantasy slice-of-life series as it airs",
+      "pubDate": "2026-12-25T09:40:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/760c5575a6/i-lost-my-adventurers-license-but-its-fine-because-i-have-an-adorable-daughter-now.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUyMTg",
+      "title": "Booty Royale: Never Go Down Without a Fight! Anime's Video Previews Theme Song",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-25/booty-royale-never-go-down-without-a-fight-anime-video-previews-theme-song/.245218",
+      "description": "The official website for the television anime of Rui Takatō's Booty Royale: Never Go Down Without a Fight! (Hagure Idol Jigokuhen) manga began streaming...",
+      "pubDate": "2026-12-25T06:50:11.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE8/youtube/plPW5GA1HOQ.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Manga 'Ninja to Koroshiya no Futarigurashi' Concludes Serialization",
+      "link": "https://myanimelist.net/news/75093239?_location=rss",
+      "description": "The February 2027 issue of monthly Comic Dengeki Daioh \"g\" magazine published the 60th and final chapter of Hundred Burger's Ninja to Koroshiya no Futarigurashi (A Ninja and an Assassin Under One Roof) manga on Friday, marking the end of its over six-year serialization. Hundred Burger began drawing the slice of life comedy manga in Comic Dengeki Daioh \"g\" magazine in February 2021. Kadokawa published the sixth volume in December 2025, with the seventh volume scheduled fo...",
+      "pubDate": "2026-12-25T05:34:23.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798176798-b896c37aee31770a6cb2c8c4fe302592.jpeg"
+    },
+    {
+      "id": "ann-Ly4yNDUyMDc",
+      "title": "Merry Christmas 2026 From Around the Anime World, Part I",
+      "link": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-i/.245207",
+      "description": "Featuring Medalist, Bleach, Mashle, Isshiki-san Wants to Know Love,  Solo Leveling, Persona, Street Fighter, Heidi, Sega, & more!",
+      "pubDate": "2026-12-25T05:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Just for Fun",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK7/cms/interest.3/245207/medalist-christmas-2026.jpg"
+    },
+    {
+      "id": "cr-cy10aXRsZXM",
+      "title": "Seven Seas Entertainment Reveals New Manga, Light Novels and More in Licensing Event",
+      "link": "https://crunchyroll.com/news/latest/2026/12/25/seven-seas-entertainment-12-days-of-licenses-titles",
+      "description": "12 Days of Licenses has officially come to a close",
+      "pubDate": "2026-12-25T03:54:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/9a33f309d1/seven-seas-logo.jpg"
+    },
+    {
+      "id": "ann-by8uMjQ1MTk2",
+      "title": "Promise Me the Spotlight Anime Streams 1st Promo Video",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/promise-me-the-spotlight-anime-streams-1st-promo-video/.245196",
+      "description": "Haruna Mikawa, Taihi Kimura, Mai Kanno, Yukari Anzai star in studio Team TillDawn's anime",
+      "pubDate": "2026-12-25T03:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY6/cms/news.10/243469/spotkv.jpg"
+    },
     {
       "id": "cr-bWUtc29uZ3M",
       "title": "Mera × Death: The Strange Love Between Me and the Reaper Anime Releases New Trailer Featuring Theme Songs",
@@ -390,7 +490,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T20:00:00.000Z",
       "source": "Anime News Network",
       "category": "Industry",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/cms/news.10/245147/corocoroichiban.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTE3OA",
@@ -400,7 +500,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T19:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gXS/cms/news.10/244173/historie-kv2.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUxNzA",
@@ -410,7 +510,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-23T18:29:51.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGB/youtube/NzKObqtSoKs.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -498,106 +598,6 @@ export const INITIAL_NEWS_DATA = {
       "link": "https://www.animenewsnetwork.com/news/2026-12-23/ghost-end-of-night-anime-film-new-video-clip-highlights-cg/.245163",
       "description": "Video highlights starry sky, flower elements created by CG visual programmer Kezzardrix",
       "pubDate": "2026-12-23T16:30:10.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUxNjQ",
-      "title": "How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/how-not-to-summon-a-demon-lord-ult-anime-reveals-returning-cast-staff-2027-debut/.245164",
-      "description": "Anime gets new browser game in 2027",
-      "pubDate": "2026-12-23T16:04:59.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-aW4tYW5pbWU",
-      "title": "10 Hobbies I Never Thought I'd Be Interested In Until I Watched Anime",
-      "link": "https://crunchyroll.com/news/features/2026/12/23/10-hobbies-in-anime",
-      "description": "Your next favorite hobby is a binge away",
-      "pubDate": "2026-12-23T16:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Features",
-      "image": "https://a.storyblok.com/f/178900/960x540/6177285ac2/the-drops-of-god.png"
-    },
-    {
-      "id": "ann-Ly4yNDUxNjU",
-      "title": "Latair the Earth Anime Gets 2nd Season",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
-      "description": "1st season cast members Yukari Tamura, Reo Tanie return as Latair, Kanade, respectively",
-      "pubDate": "2026-12-23T15:38:51.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Tensei shitara Ken deshita' Third Season in Production",
-      "link": "https://myanimelist.net/news/75084686?_location=rss",
-      "description": "Production company Nikkatsu announced a third season for the Tensei shitara Ken deshita (Reincarnated as a Sword) anime series on Thursday, revealing an announcement commercial and a commemorative illustration (pictured above). Produced by animation studio C2C, the first season adapting Yuu Tanaka's action fantasy light novel aired in 12 episodes in Fall 2022. The second season premiered on October 8 and ended with 12 episodes on December 17. Sentai Filmworks licensed the anime in North Am...",
-      "pubDate": "2026-12-23T15:30:02.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798013544-a44a949244f49a00a88e9bdc3c8dfd00.jpeg"
-    },
-    {
-      "id": "ann-Ly4yNDQxMjU",
-      "title": "The Worst Anime of Fall 2026",
-      "link": "https://www.animenewsnetwork.com/seasonal/2026/fall/.244125",
-      "description": "Does director Yuki Inaba actually curse every production he touches?",
-      "pubDate": "2026-12-23T14:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-dHJhaWxlcg",
-      "title": "Isshiki-san Wants to Know Love Anime Previews Ending Theme Song in New Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/23/isshiki-san-wants-to-know-love-anime-ending-theme-song-trailer",
-      "description": "Crunchyroll will stream the police rom-com as it airs",
-      "pubDate": "2026-12-23T13:36:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/5739ab4973/isshiki-san-wants-to-know-love.jpg"
-    },
-    {
-      "id": "ann-Mi8uMjQ1MTQ2",
-      "title": "Nia Liston: The Merciless Maiden ‒ Episode 12",
-      "link": "https://www.animenewsnetwork.com/review/nia-liston-the-merciless-maiden/episode-12/.245146",
-      "description": "This anime is a slower experience, and it’s nice to feel like I’m living in this show every time I tune in to it.",
-      "pubDate": "2026-12-23T13:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-LXRyYWlsZXI",
-      "title": "Sonic Racing: CrossWorlds Evangelion Crossover Dated in New Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/23/sonic-racing-crossworlds-evangelion-crossover-release-date-trailer",
-      "description": "New course, Rei and Asuka racers and more arrive on January 12",
-      "pubDate": "2026-12-23T13:13:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x537/cbbe4bd0b3/sonic-evangelion-rei.jpg"
-    },
-    {
-      "id": "cr-Mi10cmFpbGVy",
-      "title": "From Far Away Anime Reveals New Theme Songs in Cour 2 Trailer",
-      "link": "https://crunchyroll.com/news/latest/2026/12/23/from-far-away-anime-releases-cour-2-trailer",
-      "description": "The fantasy shojo series enters its second half on January 3",
-      "pubDate": "2026-12-23T10:23:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/31110ce5ca/from-far-away.jpg"
-    },
-    {
-      "id": "ann-dC8uMjQ1MTM5",
-      "title": "Sekiro: No Defeat TV Anime's New Video Reveals Opening Song, January 6 Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139",
-      "description": "Staff also apologizes for being unclear on how earlier film is compilation of TV version",
-      "pubDate": "2026-12-23T10:05:17.000Z",
       "source": "Anime News Network",
       "category": "Anime",
       "image": null
