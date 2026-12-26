@@ -1,6 +1,6 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-26T03:31:09.428Z",
+  "lastUpdated": "2026-12-26T11:59:44.386Z",
   "items": [
     {
       "id": "cr-cmEtc3BpY2E",
