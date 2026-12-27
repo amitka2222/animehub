@@ -1,7 +1,47 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-27T02:59:16.762Z",
+  "lastUpdated": "2026-12-27T12:13:06.966Z",
   "items": [
+    {
+      "id": "cr-dC10cmFpbGVy",
+      "title": "Millennium Family Anime Reveals April 2027 Broadcast in New Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/27/millennium-family-anime-april-2027-broadcast-trailer",
+      "description": "Studio PartsCraft is producing the series' animation",
+      "pubDate": "2026-12-27T09:23:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/64145ae9a9/millennium-family.jpg"
+    },
+    {
+      "id": "ann-dC8uMjQ1MjUw",
+      "title": "Millennium Family Anime's 1st Promo Video Unveils More Staff, April 2027 Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
+      "description": "Rikuya Yasuda, Katsuyuki Konishi, Lynn, more star in anime",
+      "pubDate": "2026-12-27T09:01:37.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG0/cms/news.10/245250/mill.jpeg"
+    },
+    {
+      "id": "ann-LjI0NTI2MA",
+      "title": "Blue Box Anime Gets 3rd Season, Confirms 2 New Cast Members",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260",
+      "description": "Yūsuke Kobayashi, Konomi Kohara performed in season 2 finale on Sunday",
+      "pubDate": "2026-12-27T08:50:02.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gAC/youtube/Q3SMtJcp0RA.jpg"
+    },
+    {
+      "id": "cr-bm5vdW5jZWQ",
+      "title": "Blue Box Season 3 Anime Announced",
+      "link": "https://crunchyroll.com/news/latest/2026/12/27/blue-box-season-3-anime-announced",
+      "description": "The sports romance series' second season concluded today",
+      "pubDate": "2026-12-27T08:20:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/b914e0e54f/blue-box-season-3.jpg"
+    },
     {
       "id": "ann-Ly4yNDUyNDU",
       "title": "Merry Christmas 2026 From Around the Anime World, Part X",
@@ -13,6 +53,16 @@ export const INITIAL_NEWS_DATA = {
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI2/cms/interest.3/245245/pragmata-christmas-2026.jpg"
     },
     {
+      "id": "ann-Ly4yNDUyNDY",
+      "title": "Horror Manga Creator Hideshi Hino Dies at 80",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-26/horror-manga-creator-hideshi-hino-dies-at-80/.245246",
+      "description": "Creator of Panorama of Hell, Red Snake, The Town of Pigs manga was diagnosed with pancreatic cancer",
+      "pubDate": "2026-12-26T18:47:33.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG9/cms/news.10/245246/hideshi-hino.png.jpg"
+    },
+    {
       "id": "ann-Ly4yNDQ3OTk",
       "title": "Nia Liston: The Merciless Maiden Volumes 9-11 Light Novel Review",
       "link": "https://www.animenewsnetwork.com/review/nia-liston/the-merciless-maiden/volumes-9-11/.244799",
@@ -21,26 +71,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Novels",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD3/cms/review.2/244799/nia-liston-the-merciless-maiden-volume-11-cover-art.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Horror Manga Creator Hideshi Hino Dies at 80",
-      "link": "https://myanimelist.net/news/75097842?_location=rss",
-      "description": "Hideshi Hino, the manga creator known for Zouroku no Kibyou and Jigokuhen, died on December 21. He was 80. Hino's daughter, Naoko Hoshino, announced his death on a statement, writing, \"He has departed to be with his beloved wife.\" She explained that the family held a private funeral in accordance with his wishes, which delayed the announcement. She also declined condolence gifts and visits, while expressing her gratitude to everyone who had shown her father kindness and support du...",
-      "pubDate": "2026-12-26T16:52:00.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798304562-9475ae29e763695c8e43f84fb3862267.jpeg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Black Clover' Final Season in Production",
-      "link": "https://myanimelist.net/news/75097560?_location=rss",
-      "description": "The 12th and final episode of Black Clover 2nd Season ended with an announcement on Saturday that a final season is in production. The official website also revealed additional cast and a teaser visual (pictured). Cast Lucius Zogratis: Toshiyuki Morikawa (Black Torch) Lilith, Nahamah: Satsuki Kokubu (Chainsaw Man) Megicula: Nozomi (Mizu Zokusei no Mahoutsukai) Lucifero: Takehito Koyasu (Yomi no Tsugai) Adrammelech: Souichirou Hoshi (Fate/strange Fake) Allen Fiarain: Gakuto Kajiwara (Kill Ao) Pro...",
-      "pubDate": "2026-12-26T15:41:27.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798299623-01c2e1c350cf95e256b541faf032c124.jpeg"
     },
     {
       "id": "ann-bi8uMjQ1MjQx",
@@ -103,16 +133,6 @@ export const INITIAL_NEWS_DATA = {
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPD/youtube/eWtO67-0leE.jpg"
     },
     {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season",
-      "link": "https://myanimelist.net/news/75097229?_location=rss",
-      "description": "The 13th and final episode of Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu (A Tale of the Secret Saint) ended with an announcement on Saturday that a second season is in production. Produced by Felix Film, the first anime season began airing on October 3. Crunchyroll streamed the anime with subtitles in multiple languages. Touya began penning the adventure fantasy series on the Shousetsuka ni Narou website in January 2019. Earth Star Entertainment began publishing the novel in June...",
-      "pubDate": "2026-12-26T14:01:32.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798293665-10a0fd1ea1f92a9b596cd88a1edf0b68.jpeg"
-    },
-    {
       "id": "cr-bm5vdW5jZWQ",
       "title": "A Tale of the Secret Saint Season 2 Anime Announced",
       "link": "https://crunchyroll.com/news/latest/2026/12/26/a-tale-of-the-secret-saint-season-2-anime-announced",
@@ -133,16 +153,6 @@ export const INITIAL_NEWS_DATA = {
       "image": "https://a.storyblok.com/f/178900/1920x1080/1415f14e63/from-far-away-ending-hero.png"
     },
     {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Spin-off Manga 'Chou Kaguya Meshi!' Gets Anime Adaptation",
-      "link": "https://myanimelist.net/news/75097208?_location=rss",
-      "description": "The Tsukuyomi Kansha-sai: Mecha Uma Pancake Party online event announced that an anime adaptation of Teruya's Chou Kaguya Meshi! spin-off manga on Saturday, revealing a commemorative illustration (pictured right) by creator and promotional video. Introduction Set a decade after the events of the movie, the story revolves around Kaguya and her friends enjoying their everyday lives through delicious food. The staff behind Chou Kaguya-hime! (Cosmic Princess Kaguya!) movie will reunite for the...",
-      "pubDate": "2026-12-26T13:43:03.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798292548-bc0536d6e9b990b534c8d2ead33640ea.jpeg"
-    },
-    {
       "id": "cr-dC1kZXRhaWxz",
       "title": "Mobile Suit Gundam RG XARX-ZERO Anime Shares New Trailer, Cast and Mobile Suit Details",
       "link": "https://crunchyroll.com/news/latest/2026/12/26/mobile-suit-gundam-rg-xarx-zero-anime-trailer-cast-mobile-suit-details",
@@ -161,16 +171,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Anime",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFD/youtube/kG4Yq2kWhpY.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Kidou Senshi Gundam RG: XARX-ZERO' Reveals Additional Cast, Second Promo",
-      "link": "https://myanimelist.net/news/75097102?_location=rss",
-      "description": "The Gunchan Year-End Special 2026 livestream event revealed additional cast and second promotional video for the Kidou Senshi Gundam RG: XARX-ZERO (Mobile Suit Gundam RG: XARX-ZERO) television anime on Saturday. The anime is scheduled to premiere on Fuji TV network in April 2027. Cast Axel Chakil: Yuuichi Nakamura (Koukaku Kidoutai (TV)) Lily Frendly: Ayane Sakura (Gnosia) Thea Relativ: Yui Ishikawa (Kidou Senshi Gundam: GQuuuuuuX) Kenji Kamiyama (Koukaku Kidoutai: Stand Alone Complex) is direct...",
-      "pubDate": "2026-12-26T12:50:18.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798289286-9720fe9978d04ed8c1afc2dc520c076b.jpeg"
     },
     {
       "id": "cr-dXN0cmF0aW9u",
@@ -303,16 +303,6 @@ export const INITIAL_NEWS_DATA = {
       "image": "https://a.storyblok.com/f/178900/1460x821/8fd0f3f16d/the-_vermillion_mask_firestarter_collab_music_video_header.jpg"
     },
     {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
-      "link": "https://myanimelist.net/news/75094328?_location=rss",
-      "description": "The 12th and final episode of Hotaru no Yomeiri (Firefly Wedding) ended with an announcement on Saturday that a second season is in production. The official website also revealed the returning main cast, staff, a teaser visual (pictured), and an announcement promotional video. The second season is scheduled to premiere on Fuji TV network in 2027. Voice actors Lynn (Bukiyou na Senpai.) and Kouki Uchiyama (Horimiya) are starring as Satoko Kirigaya and Shinpei Gotou, respectively. Staff Director: T...",
-      "pubDate": "2026-12-25T15:30:34.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798212462-f2469a90028635e33f48aaaf7a542187.jpeg"
-    },
-    {
       "id": "cr-ci12aXN1YWw",
       "title": "Sometimes Even Reality Is a Lie! Anime Reveals Teaser Visual",
       "link": "https://crunchyroll.com/news/latest/2026/12/25/sometimes-even-reality-is-a-lie-anime-teaser-visual",
@@ -351,16 +341,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Crunchyroll News",
       "category": "Latest News",
       "image": "https://a.storyblok.com/f/178900/1064x599/dddad9ceba/even-the-student-council-has-its-holes-holiday-art-2026.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume",
-      "link": "https://myanimelist.net/news/75093902?_location=rss",
-      "description": "Yuushi Ukai's Shibou Yuugi de Meshi wo Kuu. (Playing Death Games to Put Food on the Table) light novel ended its main story with 11th volume on Friday. Ukai began penning the action suspense novel under the MF Bunko J imprint with illustrations by Necometal in November 2022. Kadokawa published the tenth volume on June 25. Monthly Comp Ace began serializing a manga adaptation by Banzai Kotobuki Daienkai in April 2023. Kadokawa released the sixth volume on July 23. Yen Press licensed the ligh...",
-      "pubDate": "2026-12-25T12:12:17.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798200032-b441dfd26b5fa2f929f423cb2c796102.jpeg"
     },
     {
       "id": "cr-LXZpc3VhbA",
@@ -411,16 +391,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Anime",
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE8/youtube/plPW5GA1HOQ.jpg"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Manga 'Ninja to Koroshiya no Futarigurashi' Concludes Serialization",
-      "link": "https://myanimelist.net/news/75093239?_location=rss",
-      "description": "The February 2027 issue of monthly Comic Dengeki Daioh \"g\" magazine published the 60th and final chapter of Hundred Burger's Ninja to Koroshiya no Futarigurashi (A Ninja and an Assassin Under One Roof) manga on Friday, marking the end of its over six-year serialization. Hundred Burger began drawing the slice of life comedy manga in Comic Dengeki Daioh \"g\" magazine in February 2021. Kadokawa published the sixth volume in December 2025, with the seventh volume scheduled fo...",
-      "pubDate": "2026-12-25T05:34:23.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798176798-b896c37aee31770a6cb2c8c4fe302592.jpeg"
     },
     {
       "id": "cr-cy10aXRsZXM",
@@ -500,7 +470,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-24T13:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIF/cms/episode-review.5/245188/strongest-witch-episode-12-review-image.png.jpg"
+      "image": null
     },
     {
       "id": "cr-dC1tZW1iZXJz",
@@ -523,16 +493,6 @@ export const INITIAL_NEWS_DATA = {
       "image": "https://a.storyblok.com/f/178900/1460x821/a7507d6899/arcanadea_ermeda_header.jpg"
     },
     {
-      "id": "mal-YXRpb249cnNz",
-      "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
-      "link": "https://myanimelist.net/news/75089974?_location=rss",
-      "description": "The official website for the television anime adaptation of Yuu Shimizu and Makoto Aogiri's Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku (Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!) manga announced an additional pair of cast on Thursday. The anime will premiere on January 8, 2027 at 12:30 a.m. on Tokyo MX, followed by Me-Television, MBS, and Gunma TV. Voice actors Makoto Furukawa (Tefuda ga Oome no Victoria) and Ruriko Aoki (Reiwa no Dara-san)...",
-      "pubDate": "2026-12-24T10:43:58.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798108940-545839e0d9b8249cc18ecf22cb39e436.jpeg"
-    },
-    {
       "id": "ann-Ly4yNDUyMDI",
       "title": "Arcanadea TV Anime's Main Promotional Video Previews Theme Songs",
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
@@ -540,7 +500,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-24T10:40:14.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHJ/youtube/x5BeCkbyLWs.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTIwMQ",
@@ -551,16 +511,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "Anime News Network",
       "category": "Anime",
       "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Ma no Mono-tachi wa Kuwadateru' Reveals Additional Cast, Staff, Teaser Promo for Spring 2027",
-      "link": "https://myanimelist.net/news/75089757?_location=rss",
-      "description": "The official website of the Ma no Mono-tachi wa Kuwadateru (The Demons Are Planning Something Good!) television anime revealed additional cast, staff, and a teaser promotional video on Thursday. The anime series adapting Takuji Katou and Gashigashi's comedy ecchi manga will premiere in April 2027. Cast Hypnoeye: Hiroyuki Yoshino (Inazuma Eleven) Metamoworm: Shuuichirou Umeda (Hikaru ga Shinda Natsu) Shirley: Hikaru Tono (Make Heroine ga Oosugiru!) Staff Sub-character Design, Prop Design: J...",
-      "pubDate": "2026-12-24T09:39:41.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798105136-6d1d61560959c91a1f86c2608b595f04.jpeg"
     },
     {
       "id": "cr-dHJhaWxlcg",
@@ -598,6 +548,56 @@ export const INITIAL_NEWS_DATA = {
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186",
       "description": "Aoki, Furukawa play elf ranger, human cleric",
       "pubDate": "2026-12-24T09:11:14.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": null
+    },
+    {
+      "id": "ann-Ly4yNDUxMTM",
+      "title": "Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/ryo-koshino-launches-new-hazukashii-byoki-de-wa-arimasen-manga/.245113",
+      "description": "Manga launches on December 27",
+      "pubDate": "2026-12-24T06:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": null
+    },
+    {
+      "id": "ann-bi8uMjQ1MTk0",
+      "title": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194",
+      "description": "Web shorts about normal high schoolers with paranormal powers launched in 2022",
+      "pubDate": "2026-12-24T05:20:40.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": null
+    },
+    {
+      "id": "ann-cy8uMjQ1MTU4",
+      "title": "Fumika Minami's Kawaii Dōmei Manga Ends in 2 Chapters",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/fumika-minami-kawaii-domei-manga-ends-in-2-chapters/.245158",
+      "description": "Manga about 2 girls finding shared love of cute things launched in June 2025",
+      "pubDate": "2026-12-24T05:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": null
+    },
+    {
+      "id": "ann-dC8uMjQ1MTky",
+      "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
+      "description": "New Christmas visual for anime also unveiled",
+      "pubDate": "2026-12-24T04:26:25.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": null
+    },
+    {
+      "id": "ann-Ly4yNDUxOTM",
+      "title": "Shinigami-san wa Yomei Hantoshi Manga Gets TV Anime Next April",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/shinigami-san-wa-yomei-hantoshi-manga-gets-tv-anime-next-april/.245193",
+      "description": "Kurumiya's manga about god of death confronting her own impending end",
+      "pubDate": "2026-12-24T04:21:48.000Z",
       "source": "Anime News Network",
       "category": "Anime",
       "image": null
