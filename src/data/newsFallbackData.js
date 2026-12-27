@@ -1,7 +1,67 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-27T12:13:06.966Z",
+  "lastUpdated": "2026-12-27T21:37:19.779Z",
   "items": [
+    {
+      "id": "ann-bS8uMjQ1MjYy",
+      "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
+      "description": "Series ended with 12th episode on Saturday",
+      "pubDate": "2026-12-27T17:15:25.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/cms/news.9/239985/class.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUyNjc",
+      "title": "Spirit Circle TV Anime Unveils More Cast, Ending Theme Song Artist",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-27/spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist/.245267",
+      "description": "Susumu Chiba, Yōji Ueda, Sachiko Kojima, Fūka Izumi, Nobutoshi Canna join cast",
+      "pubDate": "2026-12-27T17:04:18.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHG/youtube/lVKP0JqRi9E.jpg"
+    },
+    {
+      "id": "ann-LjI0NDM3MA",
+      "title": "The Remarried Empress Live-Action Series Season 1 Review",
+      "link": "https://www.animenewsnetwork.com/review/the-remarried-empress/live-action-series-season-1/.244370",
+      "description": "Whether you see The Remarried Empress as the flip side of fairy tales or as the embodiment of Ava Max’s song \"Kings and Queens,\" this is a stellar adaptation.",
+      "pubDate": "2026-12-27T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Korean",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE3/cms/review.2/244370/remarried-empress-tv.jpg"
+    },
+    {
+      "id": "ann-by8uMjQ1MjYz",
+      "title": "Charisma TV Anime Streams Main Promotional Video",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
+      "description": "Series debuts on January 7",
+      "pubDate": "2026-12-27T16:53:59.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI0/youtube/RXbEqZ3CzIQ.jpg"
+    },
+    {
+      "id": "cr-Zy12aWRlbw",
+      "title": "Spirit Circle Anime Shares New Cast Additions, Creditless Ending Video",
+      "link": "https://crunchyroll.com/news/latest/2026/12/27/spirit-circle-anime-new-cast-additions-creditless-ending-video",
+      "description": "The first seven episodes are now streaming on Crunchyroll",
+      "pubDate": "2026-12-27T14:47:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/d808dbe73e/spirit-circle-hero.png"
+    },
+    {
+      "id": "cr-LXRyYWlsZXI",
+      "title": "Charisma Anime Shares Main Trailer",
+      "link": "https://crunchyroll.com/news/latest/2026/12/27/charisma-anime-main-trailer",
+      "description": "The media mix adaptation premieres on January 7",
+      "pubDate": "2026-12-27T14:16:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1920x1080/00c408d4de/charisma-anime-main-trailer.png"
+    },
     {
       "id": "cr-dC10cmFpbGVy",
       "title": "Millennium Family Anime Reveals April 2027 Broadcast in New Trailer",
@@ -440,7 +500,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-24T17:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHP/cms/review.2/243926/lullaby-from-hell-1.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTE2MA",
@@ -450,7 +510,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-24T15:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ5/cms/this-week-in-anime/245160/sylvia31.jpg"
+      "image": null
     },
     {
       "id": "ann-bC8uMjQ1MTk3",
@@ -460,7 +520,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-24T14:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI3/cms/feature/245197/green-yuri.png.jpg"
+      "image": null
     },
     {
       "id": "ann-Mi8uMjQ1MTg4",
@@ -538,66 +598,6 @@ export const INITIAL_NEWS_DATA = {
       "link": "https://www.animenewsnetwork.com/news/2026-12-24/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-posts-3rd-video/.245195",
       "description": "Series debuts on January 5",
       "pubDate": "2026-12-24T09:15:12.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTE4Ng",
-      "title": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186",
-      "description": "Aoki, Furukawa play elf ranger, human cleric",
-      "pubDate": "2026-12-24T09:11:14.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUxMTM",
-      "title": "Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-24/ryo-koshino-launches-new-hazukashii-byoki-de-wa-arimasen-manga/.245113",
-      "description": "Manga launches on December 27",
-      "pubDate": "2026-12-24T06:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-bi8uMjQ1MTk0",
-      "title": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194",
-      "description": "Web shorts about normal high schoolers with paranormal powers launched in 2022",
-      "pubDate": "2026-12-24T05:20:40.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-cy8uMjQ1MTU4",
-      "title": "Fumika Minami's Kawaii Dōmei Manga Ends in 2 Chapters",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-24/fumika-minami-kawaii-domei-manga-ends-in-2-chapters/.245158",
-      "description": "Manga about 2 girls finding shared love of cute things launched in June 2025",
-      "pubDate": "2026-12-24T05:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-dC8uMjQ1MTky",
-      "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
-      "description": "New Christmas visual for anime also unveiled",
-      "pubDate": "2026-12-24T04:26:25.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUxOTM",
-      "title": "Shinigami-san wa Yomei Hantoshi Manga Gets TV Anime Next April",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/shinigami-san-wa-yomei-hantoshi-manga-gets-tv-anime-next-april/.245193",
-      "description": "Kurumiya's manga about god of death confronting her own impending end",
-      "pubDate": "2026-12-24T04:21:48.000Z",
       "source": "Anime News Network",
       "category": "Anime",
       "image": null
