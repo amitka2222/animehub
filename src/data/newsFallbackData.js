@@ -1,7 +1,127 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-29T14:03:42.129Z",
+  "lastUpdated": "2026-12-29T22:53:57.506Z",
   "items": [
+    {
+      "id": "ann-LjI0NTI4Mw",
+      "title": "Gundam Wing 0.5 Point Half Preventer-7 Manga Ends",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/gundam-wing-0.5-point-half-preventer-7-manga-ends/.245283",
+      "description": "Manga gets epilogue chapter in February",
+      "pubDate": "2026-12-29T22:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE5/cms/news.10/245283/preventer-7.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUyOTM",
+      "title": "Toaru Anbu no Item Manga Ends",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/toaru-anbu-no-item-manga-ends/.245293",
+      "description": "Manga launched in October 2023",
+      "pubDate": "2026-12-29T21:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHC/cms/news.10/245293/item-mangavol01.jpg"
+    },
+    {
+      "id": "cr-c2VydmljZQ",
+      "title": "Mobile Suit Gundam Battle Operation 2 Announces End of Service",
+      "link": "https://crunchyroll.com/news/latest/2026/12/29/mobile-suit-gundam-battle-operation-2-announces-end-of-service",
+      "description": "Offline version to follow after service ends next year",
+      "pubDate": "2026-12-29T20:03:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/f11a4c07bd/battle-operation-2.png"
+    },
+    {
+      "id": "ann-YS8uMjQ1Mjk0",
+      "title": "Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294",
+      "description": "Manga about cute boy that wants to be cool, along with his beautiful older neighbor",
+      "pubDate": "2026-12-29T20:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA8/cms/news.10/245294/yuasan.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUzMzU",
+      "title": "Psyren ‒ Episode 10",
+      "link": "https://www.animenewsnetwork.com/review/psyren/episode-10/.245335",
+      "description": "The Psyren anime's only real merit as an adaptation, is as a stark reminder that anime isn't an inherently superior medium to manga.",
+      "pubDate": "2026-12-29T19:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHC/cms/episode-review.5/245335/psyren-1-1.png.jpg"
+    },
+    {
+      "id": "ann-LjI0NTMxMw",
+      "title": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
+      "description": "Otherworld fantasy BL story debuts on February 25",
+      "pubDate": "2026-12-29T19:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/245313/hahntfbbuaaucs7.jpg"
+    },
+    {
+      "id": "ann-LjI0NTMxNA",
+      "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
+      "description": "Legal rom-com manga debuts on January 28",
+      "pubDate": "2026-12-29T18:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gED/cms/news.10/245314/hamswlibmaa7tof.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Mou Ippon!' Creator Begins New Manga 'Hoshikuzu Cross' in January 2027",
+      "link": "https://myanimelist.net/news/75109594?_location=rss",
+      "description": "Manga creator Yuu Muraoka announced on his official X account on Monday that he will launch a new manga titled Hoshikuzu Cross (Stardust Cross) on MangaONE platform on January 10, 2027. The series will follow a biweekly Sunday release schedule. Muraoka is best known for the sports manga Mou Ippon! (\"Ippon\" Again!), which began serialization in Weekly Shounen Champion magazine in October 2018. The manga transferred to the Manga Cross web service in April 2023 and concluded on the renewe...",
+      "pubDate": "2026-12-29T17:17:04.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798564587-68736e8849a51819fe19a8764a0dde41.jpeg"
+    },
+    {
+      "id": "cr-bmV3cy0yMDI2",
+      "title": "Year in Review: Our Favorite Anime, Donghua, Moments & More From 2026",
+      "link": "https://crunchyroll.com/news/features/2026/12/29/favorite-anime-donghua-crunchyroll-news-2026",
+      "description": "Our yearly favorite anime roundup is here!",
+      "pubDate": "2026-12-29T17:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Features",
+      "image": "https://a.storyblok.com/f/178900/960x540/64a79572d2/witch-hat-atelier-episode-8.jpg"
+    },
+    {
+      "id": "ann-LjI0NDM4Mg",
+      "title": "Witch and Mercenary Volumes 5-6 Light Novel Review",
+      "link": "https://www.animenewsnetwork.com/review/witch-and-mercenary-volumes-5-6/light-novel/.244382",
+      "description": "Our Witch and Mercenary are settling in just fine on the Unknown Continent, but they’re about to face their greatest battle yet: getting separated. And is the writing on the wall for their developing partnership?",
+      "pubDate": "2026-12-29T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Novels",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g40/cms/review.2/244382/witchandmercenaryvol5.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUzMjA",
+      "title": "Gintama: Smartphone Battle Chronicle Game Ends Service on February 24",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/gintama-smartphone-battle-chronicle-game-ends-service-on-february-24/.245320",
+      "description": "Game launched on February 4 earlier this year",
+      "pubDate": "2026-12-29T17:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gT3/cms/news.10/245320/gintamagame.png.jpg"
+    },
+    {
+      "id": "ann-OC8uMjQ1MzE4",
+      "title": "New Konosuba Game Launches for Smartphones, PC on February 28",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
+      "description": "Trailer previews game's theme song by Machico",
+      "pubDate": "2026-12-29T16:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNM/youtube/gJJAgj2K2r8.jpg"
+    },
     {
       "id": "cr-bWUtc29uZ3M",
       "title": "Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs",
@@ -270,7 +390,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T18:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHS/cms/news.10/242696/opm-3pt2-kv.png.jpg"
+      "image": null
     },
     {
       "id": "ann-MS8uMjQ1Mjg1",
@@ -280,7 +400,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T18:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGB/cms/episode-review.5/245285/dark-item-11.jpg"
+      "image": null
     },
     {
       "id": "ann-ZS8uMjQ1MTg3",
@@ -290,7 +410,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T18:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/cms/news.10/242682/zombie-kv.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -310,7 +430,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T17:31:44.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE8/youtube/WMi8t4szhok.jpg"
+      "image": null
     },
     {
       "id": "ann-My8uMjQ1Mjg0",
@@ -320,7 +440,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T17:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/cms/episode-review.5/245284/black-clover-s2-e13.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTMwMg",
@@ -330,7 +450,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T17:13:56.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g0F/cms/news.10/245302/psyren-new-cast.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDQyODc",
@@ -340,7 +460,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T17:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF9/cms/review.2/244287/poupelle-of-chimney-town-promo.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTI3OQ",
@@ -350,7 +470,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T16:30:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHF/cms/episode-review.5/245279/devilscrest-9a.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUyOTk",
@@ -360,7 +480,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T16:05:58.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJK/youtube/_S5xozPB4t8.jpg"
+      "image": null
     },
     {
       "id": "mal-YXRpb249cnNz",
@@ -480,126 +600,6 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T12:33:40.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-bi1zdGFmZg",
-      "title": "RuriDragon Anime Gets 1st Teaser Trailer, Fall 2027 Premiere",
-      "link": "https://crunchyroll.com/news/latest/2026/12/28/ruridragon-anime-1st-teaser-trailer-fall-2027-premiere-ruri-casting-kyoto-animation-staff",
-      "description": "Takuya Yamamura (Tsurune) directs at Kyoto Animation",
-      "pubDate": "2026-12-28T10:52:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1076/b4ac84e4e0/ruridragon-anime-teaser-trailer.png"
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Ruri Dragon' Reveals Lead Cast, Main Staff, Teaser Promo, Fall 2027 Premiere",
-      "link": "https://myanimelist.net/news/75105070?_location=rss",
-      "description": "Production company Shochiku opened an official website for the Ruri Dragon television anime on Monday, revealing the lead cast, main staff, teaser visual (pictured right), and teaser promotional video. Produced by Kyoto Animation, the anime adapting Masaoki Shindou's supernatural comedy manga, will premiere in Fall 2027. Voice actress Chiaki Omigawa (Hanasaku Iroha, Soul Eater) is starring the anime as Ruri Aoki. Staff Director: Takuya Yamamura (Tsurune: Kazemai Koukou Kyuudou-bu) Series C...",
-      "pubDate": "2026-12-28T10:27:09.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798453573-ac9d1d6ac75460c564e3f18cbed18d60.jpeg"
-    },
-    {
-      "id": "ann-LjI0NTI5MQ",
-      "title": "Voice Actor Ruriko Aoki Announces Marriage",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-28/voice-actor-ruriko-aoki-announces-marriage/.245291",
-      "description": "Voice of Idolm@ster Cinderella Girls' Riina Tada & Uma Musume's Air Groove posts letter to her fans & colleagues",
-      "pubDate": "2026-12-28T07:23:53.000Z",
-      "source": "Anime News Network",
-      "category": "People",
-      "image": null
-    },
-    {
-      "id": "ann-di8uMjQ1Mjcy",
-      "title": "Merry Christmas 2026 From Around the Anime World, Part XV",
-      "link": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xv/.245272",
-      "description": "Featuring Death Note, Kuromi, Shoko Nakagawa, Minori Chihara, Rumi Okubo, Sayuri Hara, I Want to Love You Till Your Dying Day, Food for the Soul, My Stepmother and Stepsisters Aren't Wicked, Atashin'chi, Everyday Host, & more!",
-      "pubDate": "2026-12-28T02:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Just for Fun",
-      "image": null
-    },
-    {
-      "id": "cr-dHJhdGlvbg",
-      "title": "Ace of the Diamond Manga Author Celebrates act II -Second Season- Cour 2 Anime Finale with Special Illustration",
-      "link": "https://crunchyroll.com/news/latest/2026/12/28/ace-of-the-diamond-anime-finale-manga-author-special-illustration",
-      "description": "The finale aired on December 27",
-      "pubDate": "2026-12-28T01:53:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/2ac0b3df45/ace-of-the-diamond.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUyNzU",
-      "title": "Under Ninja Manga Goes on 3-Month Hiatus to Prepare for Final Arc",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-27/under-ninja-manga-goes-on-3-month-hiatus-to-prepare-for-final-arc/.245275",
-      "description": "Manga returns on March 29",
-      "pubDate": "2026-12-28T01:29:57.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "cr-c2ljLXZpZGVv",
-      "title": "New Voice Actor Unit UNiTiUM Releases Debut Song \"IOLITE\" Music Video",
-      "link": "https://crunchyroll.com/news/latest/2026/12/28/unitium-new-voice-actor-unit-debut-song-iolite-music-video",
-      "description": "The duo revealed their identities at the event on December 27",
-      "pubDate": "2026-12-28T00:55:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/5cb63d6b7c/unitium-header.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUyNzY",
-      "title": "Spirit Circle Episodes 1-7 Anime Review",
-      "link": "https://www.animenewsnetwork.com/review/spirit-circle-episodes-1-7-anime/.245276",
-      "description": "It’s heartening that director Tatsuo Sato’s final anime series should be such a high point for his career to end on.",
-      "pubDate": "2026-12-28T00:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-eS1hdC04MA",
-      "title": "Hideshi Hino, Legendary Horror Manga Author, Passes Away at 80",
-      "link": "https://crunchyroll.com/news/latest/2026/12/27/hideshi-hino-horror-manga-author-passes-away-at-80",
-      "description": "Hino’s career in manga started back in 1967",
-      "pubDate": "2026-12-27T23:55:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/960x540/9550d8bfef/hideshi-hino.jpg"
-    },
-    {
-      "id": "ann-bS8uMjQ1MjYy",
-      "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
-      "description": "Series ended with 12th episode on Saturday",
-      "pubDate": "2026-12-27T17:15:25.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUyNjc",
-      "title": "Spirit Circle TV Anime Unveils More Cast, Ending Theme Song Artist",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-27/spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist/.245267",
-      "description": "Susumu Chiba, Yōji Ueda, Sachiko Kojima, Fūka Izumi, Nobutoshi Canna join cast",
-      "pubDate": "2026-12-27T17:04:18.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDM3MA",
-      "title": "The Remarried Empress Live-Action Series Season 1 Review",
-      "link": "https://www.animenewsnetwork.com/review/the-remarried-empress/live-action-series-season-1/.244370",
-      "description": "Whether you see The Remarried Empress as the flip side of fairy tales or as the embodiment of Ava Max’s song \"Kings and Queens,\" this is a stellar adaptation.",
-      "pubDate": "2026-12-27T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Korean",
       "image": null
     }
   ]
