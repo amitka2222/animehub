@@ -1,7 +1,57 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-29T22:53:57.506Z",
+  "lastUpdated": "2026-12-30T03:52:26.556Z",
   "items": [
+    {
+      "id": "ann-LjI0NTIzNA",
+      "title": "Takuma Morishige's Ō ga Neko ni Natta Manga Ends",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/takuma-morishige-o-ga-neko-ni-natta-manga-ends/.245234",
+      "description": "My Neighbor Seki creator's fantasy manga launched in February 2025",
+      "pubDate": "2026-12-30T03:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKK/cms/news.10/245234/ghdn2cdagaaatxl.jpg"
+    },
+    {
+      "id": "ann-cy8uMjQ1Mjcw",
+      "title": "Chihiro Orihi, Mushihara's Jūji Tonbo wa Sora o Tobanai Manga Ends",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/chihiro-orihi-mushihara-juji-tonbo-wa-sora-o-tobanai-manga-ends/.245270",
+      "description": "Final volume ships on February 26",
+      "pubDate": "2026-12-30T02:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI3/cms/news.10/245270/81v9ejr-lnl.sl1500.jpg"
+    },
+    {
+      "id": "ann-YS8uMjQ1Mjcz",
+      "title": "Before You Go Extinct Manga Duo Launch New Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
+      "description": "Tomodachi ga Zombie ni Natta debuted on December 24",
+      "pubDate": "2026-12-30T01:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.10/245273/harcexnaeaasdus.jpg"
+    },
+    {
+      "id": "ann-cy8uMjQ1MjY5",
+      "title": "Let Me Listen to Your Heartbeat Manga Ends",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/let-me-listen-to-your-heartbeat-manga-ends/.245269",
+      "description": "Final volume ships on February 22",
+      "pubDate": "2026-12-30T00:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g98/cms/news.10/244035/where-the-waves-lead-v1-cnf.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUyNzQ",
+      "title": "Fall in Love Like a Comic's Chitose Yagami Launches New Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
+      "description": "Kuroba Jin ni wa Koishinai? debuts on February 3",
+      "pubDate": "2026-12-29T23:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK5/cms/news.10/245274/fall-in-love-like-a-comic.jpg"
+    },
     {
       "id": "ann-LjI0NTI4Mw",
       "title": "Gundam Wing 0.5 Point Half Preventer-7 Manga Ends",
@@ -330,7 +380,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T21:30:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJP/cms/news.10/245183/halc0okxwaaur0o.jpg"
+      "image": null
     },
     {
       "id": "ann-LS8uMjQ1MzA0",
@@ -340,7 +390,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T21:04:05.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/news.9/242234/mera-death.png.jpg"
+      "image": null
     },
     {
       "id": "ann-LS8uMjQ1MjEx",
@@ -350,7 +400,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T20:00:00.000Z",
       "source": "Anime News Network",
       "category": "Live-Action",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/243996/this-world-is-worth-fighting-for.jpg"
+      "image": null
     },
     {
       "id": "cr-LTI4LTIwMjc",
@@ -370,7 +420,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T19:15:01.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gED/cms/news.10/243744/tsugumiproject-kv2.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTI5NQ",
@@ -380,7 +430,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-28T19:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g74/cms/news.10/245295/flip.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTI3Nw",
@@ -548,56 +598,6 @@ export const INITIAL_NEWS_DATA = {
       "link": "https://www.animenewsnetwork.com/review/im-looking-for-a-zombie/episode-12/.245251",
       "description": "Maybe the real story starts after all of this, but who knows if I'll turn into a decrepit zombie before I get a chance to see what that looks like.",
       "pubDate": "2026-12-28T14:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NDEyNw",
-      "title": "The Best Anime of 2026",
-      "link": "https://www.animenewsnetwork.com/feature/2026-12-28/the-best-anime-of-2026/.244127",
-      "description": "Without a doubt, 2026 was the Year of the Witch.",
-      "pubDate": "2026-12-28T14:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUwNTc",
-      "title": "This Week in Mobile Games - We Have Animal Crossing At Phone",
-      "link": "https://www.animenewsnetwork.com/this-week-in-mobile-games/2026-12-28/.245057",
-      "description": "What better way to wrap up the year than with a look at the cozy gacha game Petit Planet?",
-      "pubDate": "2026-12-28T14:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUyNDc",
-      "title": "Suikoden: The Anime ‒ Episode 12",
-      "link": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episode-12/.245247",
-      "description": "The fact that the team chose to animate scenes of the party from a top-down view with a treasure chest in the dungeon with the peculiarities of that semi-flat viewpoint classic RPGs are known for is a cute nod to that effect.",
-      "pubDate": "2026-12-28T13:30:00.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "cr-bm5vdW5jZWQ",
-      "title": "NEXT GRIDMAN PROJECT Anime Announced",
-      "link": "https://crunchyroll.com/news/latest/2026/12/28/next-gridman-project-anime-announced",
-      "description": "Main staff, concept art and announcement video revealed",
-      "pubDate": "2026-12-28T13:14:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1460x821/623cdec284/next_gridman_project_anime_concept_art.jpg"
-    },
-    {
-      "id": "ann-Ny8uMjQ1MjQ0",
-      "title": "The Ramparts of Ice Season 2 ‒ Episode 27",
-      "link": "https://www.animenewsnetwork.com/review/the-ramparts-of-ice-season-2/episode-27/.245244",
-      "description": "Now that I can look back on the show as a whole, this finale acts as a perfect representation of my problems with this season.",
-      "pubDate": "2026-12-28T12:33:40.000Z",
       "source": "Anime News Network",
       "category": "Anime",
       "image": null
