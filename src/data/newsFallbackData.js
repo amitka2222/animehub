@@ -1,7 +1,37 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2026-12-31T03:58:59.514Z",
+  "lastUpdated": "2026-12-31T13:33:26.925Z",
   "items": [
+    {
+      "id": "cr-bm9nYXRhcmk",
+      "title": "MONOGATARI Series OFF & MONSTER Season Anime Announces Yoimonogatari: Mayoi Snail Special Episode",
+      "link": "https://crunchyroll.com/news/latest/2026/12/31/monogatari-series-off-monster-season-anime-special-episode-yoimonogatari",
+      "description": "Teaser streams for next installment",
+      "pubDate": "2026-12-31T13:30:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x539/389456bdac/yoimonogarari-mayoi-snail.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "'Monogatari Series: Off & Monster Season' New Episode 'Yoimonogatari: Mayoi Snail' in Production",
+      "link": "https://myanimelist.net/news/75116406?_location=rss",
+      "description": "Production company Aniplex announced a new episode for the Monogatari Series: Off &amp; Monster Season anime series on Thursday, subtitled Yoimonogatari: Mayoi Snail. A teaser trailer for the episode was simultaneously unveiled following the Wazamonogatari: Karen Ogre television special's broadcast. The sequel will adapt the titular first chapter of the second volume in NisiOisiN's Monster Season light novel, Yoimonogatari. The Off &amp; Monster Season anime series streamed in 14 epis...",
+      "pubDate": "2026-12-31T13:00:03.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798703223-0f3288fd7a78a95775dc21df7dca7129.jpeg"
+    },
+    {
+      "id": "ann-LjI0NTM1MQ",
+      "title": "Monogatari Off & Monster Season Anime Gets New 'Yoimonogatari' Episode",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-31/monogatari-off-and-monster-season-anime-gets-new-yoimonogatari-episode/.245351",
+      "description": "\"Yoimonogatari: Mayoi Snail\" unveils teaser trailer",
+      "pubDate": "2026-12-31T13:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHA/cms/news.10/244241/monogatari-kv.png.jpg"
+    },
     {
       "id": "ann-LjI0NTM1MA",
       "title": "Yaiba: Samurai Legend Makes International Space Station Debut",
@@ -340,7 +370,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-29T17:00:00.000Z",
       "source": "Anime News Network",
       "category": "Games",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gT3/cms/news.10/245320/gintamagame.png.jpg"
+      "image": null
     },
     {
       "id": "ann-OC8uMjQ1MzE4",
@@ -568,36 +598,6 @@ export const INITIAL_NEWS_DATA = {
       "link": "https://www.animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304",
       "description": "1st 2 episodes stream on Tuesday ahead of series' debut on January 5",
       "pubDate": "2026-12-28T21:04:05.000Z",
-      "source": "Anime News Network",
-      "category": "Anime",
-      "image": null
-    },
-    {
-      "id": "ann-LS8uMjQ1MjEx",
-      "title": "Live-Action This World is Worth Fighting For Series' Trailer Reveals Theme Song by Asian Kung-fu Generation, January 7 Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/live-action-this-world-is-worth-fighting-for-series-trailer-reveals-theme-song-by-asian-kung-fu-/.245211",
-      "description": "Asian Kung-fu Generation perform theme song \"Watashi o Mamoranaide/Don't Fix Me\"",
-      "pubDate": "2026-12-28T20:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Live-Action",
-      "image": null
-    },
-    {
-      "id": "cr-LTI4LTIwMjc",
-      "title": "PSYREN Anime Announces 3 Episode Broadcast on March 28, 2027",
-      "link": "https://crunchyroll.com/news/latest/2026/12/28/psyren-anime-kagetora-rescue-arc-3-episode-airing-march-28-2027",
-      "description": "The series will air three episodes back-to-back with the “Kagetora Rescue Arc”",
-      "pubDate": "2026-12-28T19:19:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/4cb0eff37a/psyren_episode10_header.jpg"
-    },
-    {
-      "id": "ann-Ly4yNDUzMDY",
-      "title": "HIDIVE to Stream Tsugumi Project Anime",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306",
-      "description": "Anime debuts on January 7",
-      "pubDate": "2026-12-28T19:15:01.000Z",
       "source": "Anime News Network",
       "category": "Anime",
       "image": null
