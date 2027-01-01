@@ -1,7 +1,137 @@
 // Auto-generated news seed data for instant 0ms load
 export const INITIAL_NEWS_DATA = {
-  "lastUpdated": "2027-01-01T04:14:14.060Z",
+  "lastUpdated": "2027-01-01T14:00:45.347Z",
   "items": [
+    {
+      "id": "cr-LXJvdW5kdXA",
+      "title": "ROUNDUP: Ram into 2027 with Over 100 Anime New Year's Visuals and Illustrations",
+      "link": "https://crunchyroll.com/news/latest/2027/1/1/2027-anime-new-year-illustrations-roundup",
+      "description": "All the way from A Reincarnated Witch Spells Doom to Witch on the Holy Night!",
+      "pubDate": "2027-01-01T14:00:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/1064x752/295bcd0ace/the-guy-she-was-interested-in-wasn-t-a-guy-at-all-new-years-artwork-2027.jpg"
+    },
+    {
+      "id": "ann-ci8uMjQ0ODI3",
+      "title": "The Winter 2027 Anime Preview Guide",
+      "link": "https://www.animenewsnetwork.com/preview-guide/2027/winter/.244827",
+      "description": "It's the Winter 2027 Anime Preview Guide! We're starting off with a bang with the much-anticipated adaptation of Spirit Circle, plus the returns of Shangri-La Frontier, Disney Twisted Wonderland, and Mashle!",
+      "pubDate": "2027-01-01T14:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": null
+    },
+    {
+      "id": "ann-Ly4yNDUzNzg",
+      "title": "Happy New Year From Around the Anime World: Counting Sheep Part V",
+      "link": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-v/.245378",
+      "description": "Featuring CLAMP, That Time I Got Reincarnated as a Slime, Shangri-La Frontier, Slayers, Takopi's Original Sin, Sgt. Frog, Dara-san of Reiwa, Kamen Rider, Akari Kito, Visual Arts/Key, Kouji Seo, & more!",
+      "pubDate": "2027-01-01T14:00:00.000Z",
+      "source": "Anime News Network",
+      "category": "Just for Fun",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHL/cms/interest.3/245378/reincarnated-as-a-slime-new-years-2027.jpg"
+    },
+    {
+      "id": "cr-MjctdmlzdWFs",
+      "title": "Mushoku Tensei: Jobless Reincarnation Season 3 Cour 2 Anime Premieres in July 2027",
+      "link": "https://crunchyroll.com/news/latest/2027/1/1/mushoku-tensei-jobless-reincarnation-season-3-cour-2-anime-july-2027-visual",
+      "description": "New visual debuts ahead of this summer's premiere",
+      "pubDate": "2027-01-01T13:35:00.000Z",
+      "source": "Crunchyroll News",
+      "category": "Latest News",
+      "image": "https://a.storyblok.com/f/178900/960x540/9f323843b1/mushoku-tensei-s3-c2-date.jpg"
+    },
+    {
+      "id": "ann-Ly4yNDUzNzk",
+      "title": "Laid-Back Camp Season 4's Updated Visual Unveils April 1 Debut",
+      "link": "https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379",
+      "description": "The official website for the television anime of Afro's Laid-Back Camp manga updated the main visual for the anime's fourth season on Friday. The visual...",
+      "pubDate": "2027-01-01T13:29:56.000Z",
+      "source": "Anime News Network",
+      "category": "Anime",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY9/cms/daily-briefs/245379/visual2-1-pc.webp"
+    },
+    {
+      "id": "ann-Ly4yNDUyMjE",
+      "title": "Kakao Ent. to Spin Off Webtoon & Web Novel Business, Sell It to Kakao piccoma",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/kakao-ent-to-spin-off-webtoon-and-web-novel-business-sell-it-to-kakao-piccoma/.245221",
+      "description": "New company is tentatively named KakaoPage",
+      "pubDate": "2027-01-01T13:15:00.000Z",
+      "source": "Anime News Network",
+      "category": "Korean",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/news.8/224338/kakaoentlogo.svg.png.jpg"
+    },
+    {
+      "id": "ann-dC8uMjQ1Mzcz",
+      "title": "The Quintessential Quintuplets Franchise Reveals 10th Anniversary Visual, New Game in Development",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373",
+      "description": "Game titled Gotōbun no Hanayome: Quintet Memorial is in development",
+      "pubDate": "2027-01-01T12:19:36.000Z",
+      "source": "Anime News Network",
+      "category": "Manga",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gM4/cms/news.10/245373/the-quintessential-quintupletsevent-main-visual.jpg"
+    },
+    {
+      "id": "ann-LjI0NTM0Mw",
+      "title": "Japan's Video Game Rankings, December 14-20",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/japan-video-game-rankings-december-14-20/.245343",
+      "description": "Rhythm Heaven Groove returns to #1",
+      "pubDate": "2027-01-01T08:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Games",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ4/cms/news.10/245343/rhythmheavengroove.jpg"
+    },
+    {
+      "id": "ann-Ny8uMjQ1MzIz",
+      "title": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
+      "description": "Chiikawa the Movie drops to #10",
+      "pubDate": "2027-01-01T07:30:00.000Z",
+      "source": "Anime News Network",
+      "category": "Live-Action",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.9/239226/the-apothecary-diaries-movie.jpg"
+    },
+    {
+      "id": "ann-cy8uMjQ1MzY3",
+      "title": "Comiket 109 Draws 410,000 Attendees Across 3 Days",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/comiket-109-draws-410000-attendees-across-3-days/.245367",
+      "description": "Event ran for 3 days from Tuesday to Thursday",
+      "pubDate": "2027-01-01T06:35:39.000Z",
+      "source": "Anime News Network",
+      "category": "Events",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLP/cms/news.6/198677/comiket.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Voice Actress Lynn Announces Marriage",
+      "link": "https://myanimelist.net/news/75120016?_location=rss",
+      "description": "Voice actress Lynn announced her marriage on her official social media account on Friday. In a handwritten message that doubled as a New Year's greeting, Lynn reported that she had recently been blessed with a good match. She also pledged to keep working hard as she balances her career and home life. \"From now on, I will do my best while balancing work and family. I sincerely appreciate your continued support,\" she wrote. Lynn was born in Yokosuka, Kanagawa Prefecture, and raised...",
+      "pubDate": "2027-01-01T05:19:12.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798780693-b01d358600414a0c1ddc31e0f7d1179b.jpeg"
+    },
+    {
+      "id": "ann-Ly4yNDUxNTE",
+      "title": "In Memoriam",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-31/in-memoriam/.245151",
+      "description": "To those who left us in 2026",
+      "pubDate": "2027-01-01T04:50:00.000Z",
+      "source": "Anime News Network",
+      "category": "People",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/245151/depositphotos-644419636-l.jpg"
+    },
+    {
+      "id": "mal-YXRpb249cnNz",
+      "title": "Voice Actress Maki Kawase Announces Marriage",
+      "link": "https://myanimelist.net/news/75119938?_location=rss",
+      "description": "Voice actress Maki Kawase announced her marriage on her social media account on Friday. In her announcement, Kawase shared the news through a written message, stating, \"On a personal note, I would like to share that I have recently gotten married.\" She continued by expressing her gratitude to everyone who has supported her and reaffirmed her commitment to her profession. \"I will continue to approach my cherished work as a voice actress with sincerity, always striving to grow even...",
+      "pubDate": "2027-01-01T04:47:05.000Z",
+      "source": "MyAnimeList",
+      "category": "News",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798778789-7d6ba54994d0f99b4b2731ce7b782901.jpeg"
+    },
     {
       "id": "mal-YXRpb249cnNz",
       "title": "Voice Actor Junya Enoki Announces Marriage",
@@ -260,7 +390,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T15:00:42.000Z",
       "source": "Anime News Network",
       "category": "Industry",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDO/cms/news.6/196121/k-manga_icon.jpg"
+      "image": null
     },
     {
       "id": "ann-ZS8uMjQ1Mjg2",
@@ -270,7 +400,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T14:00:00.000Z",
       "source": "Anime News Network",
       "category": "Anime",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJG/cms/interview/245286/grotesqqque-2.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTI4MA",
@@ -280,7 +410,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T09:38:22.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/cms/news.10/245280/ansatsuyuusha.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTI5Mg",
@@ -290,7 +420,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T09:32:38.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD9/cms/news.10/245292/jiraiglico-mangavol01.jpg"
+      "image": null
     },
     {
       "id": "ann-Yy8uMjQ1MzQx",
@@ -300,7 +430,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T09:26:25.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFF/cms/news.10/245341/doushishoujoyo.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUzNDA",
@@ -310,7 +440,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T09:19:41.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ3/cms/news.8/221143/the-fed-up-office-lady.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUyMzI",
@@ -320,7 +450,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T05:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA5/cms/news.10/245232/9781647296582.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTIwMw",
@@ -330,7 +460,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T04:59:00.000Z",
       "source": "Anime News Network",
       "category": "Just for Fun",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIA/youtube/L9kGm6rdBDY.jpg"
+      "image": null
     },
     {
       "id": "ann-cy8uMjQ1MjMz",
@@ -340,7 +470,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T04:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF4/cms/news.7/207477/322307001167.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTIzNA",
@@ -350,7 +480,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T03:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKK/cms/news.10/245234/ghdn2cdagaaatxl.jpg"
+      "image": null
     },
     {
       "id": "ann-cy8uMjQ1Mjcw",
@@ -360,7 +490,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T02:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI3/cms/news.10/245270/81v9ejr-lnl.sl1500.jpg"
+      "image": null
     },
     {
       "id": "ann-YS8uMjQ1Mjcz",
@@ -370,7 +500,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T01:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news.10/245273/harcexnaeaasdus.jpg"
+      "image": null
     },
     {
       "id": "ann-cy8uMjQ1MjY5",
@@ -380,7 +510,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-30T00:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g98/cms/news.10/244035/where-the-waves-lead-v1-cnf.jpg"
+      "image": null
     },
     {
       "id": "ann-Ly4yNDUyNzQ",
@@ -390,7 +520,7 @@ export const INITIAL_NEWS_DATA = {
       "pubDate": "2026-12-29T23:00:00.000Z",
       "source": "Anime News Network",
       "category": "Manga",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK5/cms/news.10/245274/fall-in-love-like-a-comic.jpg"
+      "image": null
     },
     {
       "id": "ann-LjI0NTI4Mw",
@@ -471,136 +601,6 @@ export const INITIAL_NEWS_DATA = {
       "source": "MyAnimeList",
       "category": "News",
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798564587-68736e8849a51819fe19a8764a0dde41.jpeg"
-    },
-    {
-      "id": "cr-bmV3cy0yMDI2",
-      "title": "Year in Review: Our Favorite Anime, Donghua, Moments & More From 2026",
-      "link": "https://crunchyroll.com/news/features/2026/12/29/favorite-anime-donghua-crunchyroll-news-2026",
-      "description": "Our yearly favorite anime roundup is here!",
-      "pubDate": "2026-12-29T17:00:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Features",
-      "image": "https://a.storyblok.com/f/178900/960x540/64a79572d2/witch-hat-atelier-episode-8.jpg"
-    },
-    {
-      "id": "ann-LjI0NDM4Mg",
-      "title": "Witch and Mercenary Volumes 5-6 Light Novel Review",
-      "link": "https://www.animenewsnetwork.com/review/witch-and-mercenary-volumes-5-6/light-novel/.244382",
-      "description": "Our Witch and Mercenary are settling in just fine on the Unknown Continent, but they’re about to face their greatest battle yet: getting separated. And is the writing on the wall for their developing partnership?",
-      "pubDate": "2026-12-29T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Novels",
-      "image": null
-    },
-    {
-      "id": "ann-Ly4yNDUzMjA",
-      "title": "Gintama: Smartphone Battle Chronicle Game Ends Service on February 24",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/gintama-smartphone-battle-chronicle-game-ends-service-on-february-24/.245320",
-      "description": "Game launched on February 4 earlier this year",
-      "pubDate": "2026-12-29T17:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "ann-OC8uMjQ1MzE4",
-      "title": "New Konosuba Game Launches for Smartphones, PC on February 28",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
-      "description": "Trailer previews game's theme song by Machico",
-      "pubDate": "2026-12-29T16:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Games",
-      "image": null
-    },
-    {
-      "id": "cr-bWUtc29uZ3M",
-      "title": "Nia Liston: The Merciless Maiden Cour 2 Anime Trailer Arrives with Cast Additions, New Theme Songs",
-      "link": "https://crunchyroll.com/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-anime-trailer-cast-theme-songs",
-      "description": "Second cour begins on January 5",
-      "pubDate": "2026-12-29T13:47:00.000Z",
-      "source": "Crunchyroll News",
-      "category": "Latest News",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/5363f6be19/nia-liston-the-merciless-maiden-cour-2-hero-2.png"
-    },
-    {
-      "id": "ann-YS8uMjQ1MzI4",
-      "title": "'Ippon' Again! Creator Yu Muraoka Launches Lacrosse Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328",
-      "description": "Hoshikuzu Cross launches on January 10",
-      "pubDate": "2026-12-29T10:12:23.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-cy8uMjQ1MzI5",
-      "title": "Nia Liston: The Merciless Maiden Anime's New Video Reveals More Cast, New Theme Songs",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
-      "description": "Ryōta Ōsaka, Jun Kasama, Mariya Ise, Daisuke Hirakawa join cast in 2nd part",
-      "pubDate": "2026-12-29T10:10:53.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTMyNw",
-      "title": "Yū Ōhashi, Teito Yuzuriha to Launch Topman Manga on January 12",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327",
-      "description": "Manga about legendary hitman forced to topple corrupt government",
-      "pubDate": "2026-12-29T10:01:46.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "mal-YXRpb249cnNz",
-      "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
-      "link": "https://myanimelist.net/news/75108513?_location=rss",
-      "description": "The official website for the television anime adaptation of Umikaze Minamino's Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei naru Musouroku (Nia Liston: The Merciless Maiden) light novel unveiled supporting cast, the theme songs, and third promotional video for the second cour on Tuesday. The second half will begin with episode 13 on January 5 at 9:25 p.m. on Tokyo MX, followed by BS Nippon TV and MBS. Cast Gasing Garde: Daisuke Hirakawa (Noblesse)...",
-      "pubDate": "2026-12-29T09:44:34.000Z",
-      "source": "MyAnimeList",
-      "category": "News",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798537430-dc90daf92b1f4016312c92508e6b5b88.jpeg"
-    },
-    {
-      "id": "ann-Ly4yNDUzMjY",
-      "title": "Silent Hill f Manga About Fox Mask Delayed to February 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326",
-      "description": "Manga originally slated for late 2026",
-      "pubDate": "2026-12-29T09:38:53.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTMwMw",
-      "title": "Moriarty the Patriot Manga Takes 1-Issue Break",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303",
-      "description": "Series returns on February 4",
-      "pubDate": "2026-12-29T05:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTMwOA",
-      "title": "The Happiest In The World! Manga Ends in Next Chapter",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
-      "description": "Series debuted on January 26",
-      "pubDate": "2026-12-29T04:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
-    },
-    {
-      "id": "ann-LjI0NTE4OQ",
-      "title": "Heavenly Delusion Manga Enters Final Arc",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189",
-      "description": "Manga skips 1 issue, returns in February 2027",
-      "pubDate": "2026-12-29T03:00:00.000Z",
-      "source": "Anime News Network",
-      "category": "Manga",
-      "image": null
     }
   ]
 };
